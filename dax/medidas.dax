@@ -1,0 +1,106 @@
+// ============================================================
+// Dashboard de Vendas — Power BI
+// Medidas DAX do modelo (tabela fato: Vendas | dimensão: Calendario)
+// Cole cada medida em Modelagem > Nova medida
+// ============================================================
+
+// ---------- KPIs principais ----------
+Receita Total =
+SUM ( Vendas[receita] )
+
+Lucro Bruto =
+SUM ( Vendas[lucro] )
+
+Margem % =
+DIVIDE ( [Lucro Bruto], [Receita Total] )
+
+Pedidos =
+COUNTROWS ( Vendas )
+
+Quantidade Vendida =
+SUM ( Vendas[quantidade] )
+
+Ticket Medio =
+DIVIDE ( [Receita Total], [Pedidos] )
+
+Preco Medio =
+DIVIDE ( [Receita Total], [Quantidade Vendida] )
+
+// ---------- Comparação com período anterior ----------
+Receita Mes Anterior =
+CALCULATE (
+    [Receita Total],
+    DATEADD ( Calendario[Data], -1, MONTH )
+)
+
+Variacao Receita MoM % =
+DIVIDE ( [Receita Total] - [Receita Mes Anterior], [Receita Mes Anterior] )
+
+Receita Ano Anterior =
+CALCULATE (
+    [Receita Total],
+    SAMEPERIODLASTYEAR ( Calendario[Data] )
+)
+
+Variacao Receita YoY % =
+DIVIDE ( [Receita Total] - [Receita Ano Anterior], [Receita Ano Anterior] )
+
+// ---------- Acumulados e médias móveis ----------
+Receita Acumulada Ano =
+CALCULATE (
+    [Receita Total],
+    DATESYTD ( Calendario[Data] )
+)
+
+Receita Media Movel 3M =
+AVERAGEX (
+    DATESINPERIOD ( Calendario[Data], MAX ( Calendario[Data] ), -3, MONTH ),
+    CALCULATE ( [Receita Total] )
+)
+
+// ---------- Participação e ranking ----------
+Participacao Receita % =
+DIVIDE (
+    [Receita Total],
+    CALCULATE ( [Receita Total], ALLSELECTED ( Vendas[categoria] ) )
+)
+
+Ranking Vendedor =
+RANKX (
+    ALLSELECTED ( Vendas[vendedor] ),
+    [Receita Total],
+    ,
+    DESC,
+    DENSE
+)
+
+Ranking Produto =
+RANKX (
+    ALLSELECTED ( Vendas[produto] ),
+    [Receita Total],
+    ,
+    DESC,
+    DENSE
+)
+
+// ---------- Meta ----------
+Meta Receita =
+// Meta mensal de exemplo: ajuste para a realidade da empresa
+500000
+
+Atingimento Meta % =
+DIVIDE ( [Receita Total], [Meta Receita] )
+
+Falta para Meta =
+MAX ( [Meta Receita] - [Receita Total], 0 )
+
+// ---------- Tabela calendário (Nova tabela) ----------
+// Calendario =
+// ADDCOLUMNS (
+//     CALENDAR ( DATE ( 2026, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+//     "Ano", YEAR ( [Date] ),
+//     "Mes", MONTH ( [Date] ),
+//     "Mes Nome", FORMAT ( [Date], "mmm", "pt-BR" ),
+//     "Ano Mes", FORMAT ( [Date], "yyyy-MM" ),
+//     "Trimestre", "T" & FORMAT ( [Date], "q" )
+// )

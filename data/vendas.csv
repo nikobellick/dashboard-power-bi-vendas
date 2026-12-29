@@ -1,0 +1,1801 @@
+id_venda,data,produto,categoria,vendedor,canal,regiao,quantidade,preco_unitario,custo_unitario,receita,lucro
+647,2026-01-01,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Sul,2,91.15,33.97,182.3,114.36
+1421,2026-01-01,Teclado mecânico,Informática,Ana Souza,Loja física,Sudeste,1,384.19,182.03,384.19,202.16
+193,2026-01-02,Notebook,Informática,Diego Rocha,WhatsApp,Sul,3,3437.0,2014.73,10311.0,4266.81
+222,2026-01-02,Suporte de notebook,Acessórios,Diego Rocha,E-commerce,Nordeste,2,100.59,36.28,201.18,128.62
+561,2026-01-02,Mouse sem fio,Informática,Carla Mendes,Marketplace,Norte,3,109.39,57.02,328.17,157.11
+870,2026-01-02,Teclado mecânico,Informática,Ana Souza,E-commerce,Centro-Oeste,2,318.82,176.3,637.64,285.04
+1008,2026-01-02,Impressora,Informática,Bruno Lima,Marketplace,Centro-Oeste,4,1246.25,785.33,4985.0,1843.68
+1525,2026-01-02,Notebook,Informática,Diego Rocha,Loja física,Norte,1,3550.24,2041.1,3550.24,1509.14
+1784,2026-01-02,Teclado mecânico,Informática,Carla Mendes,Marketplace,Sudeste,4,312.23,173.66,1248.92,554.28
+755,2026-01-03,Caixa de som,Áudio,Elisa Prado,E-commerce,Nordeste,2,438.45,201.1,876.9,474.7
+1388,2026-01-03,Impressora,Informática,Ana Souza,E-commerce,Nordeste,3,1371.25,813.08,4113.75,1674.51
+1481,2026-01-03,Mesa de escritório,Móveis,Ana Souza,Marketplace,Centro-Oeste,4,704.93,437.48,2819.72,1069.8
+153,2026-01-04,Notebook,Informática,Bruno Lima,Loja física,Sudeste,5,3529.43,2067.42,17647.15,7310.05
+380,2026-01-04,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Sudeste,1,887.78,450.24,887.78,437.54
+513,2026-01-04,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Centro-Oeste,4,734.93,431.33,2939.72,1214.4
+1110,2026-01-04,Monitor 24pol,Informática,Ana Souza,WhatsApp,Nordeste,2,990.28,574.48,1980.56,831.6
+975,2026-01-05,Caixa de som,Áudio,Elisa Prado,WhatsApp,Centro-Oeste,1,457.21,204.98,457.21,252.23
+1109,2026-01-05,Notebook,Informática,Elisa Prado,Marketplace,Norte,2,2903.9,2057.94,5807.8,1691.92
+302,2026-01-06,Headset,Áudio,Diego Rocha,Loja física,Norte,4,259.71,127.44,1038.84,529.08
+1434,2026-01-06,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Nordeste,2,1165.38,634.89,2330.76,1060.98
+36,2026-01-07,Impressora,Informática,Diego Rocha,Loja física,Sudeste,3,1157.17,787.02,3471.51,1110.45
+160,2026-01-07,Headset,Áudio,Ana Souza,Marketplace,Centro-Oeste,3,297.62,136.21,892.86,484.23
+486,2026-01-07,Notebook,Informática,Elisa Prado,Marketplace,Norte,4,2825.99,2176.35,11303.96,2598.56
+494,2026-01-07,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sul,3,923.24,557.03,2769.72,1098.63
+616,2026-01-07,Headset,Áudio,Bruno Lima,Marketplace,Sul,2,250.4,133.97,500.8,232.86
+1115,2026-01-07,Monitor 24pol,Informática,Ana Souza,Loja física,Sudeste,2,906.5,604.89,1813.0,603.22
+1449,2026-01-07,Notebook,Informática,Bruno Lima,Loja física,Nordeste,3,3399.21,2011.56,10197.63,4162.95
+1653,2026-01-07,Teclado mecânico,Informática,Bruno Lima,Marketplace,Sul,1,314.07,186.05,314.07,128.02
+499,2026-01-08,Caixa de som,Áudio,Elisa Prado,WhatsApp,Nordeste,2,447.75,200.43,895.5,494.64
+558,2026-01-08,Monitor 24pol,Informática,Bruno Lima,Loja física,Sudeste,2,896.45,592.24,1792.9,608.42
+664,2026-01-08,Caixa de som,Áudio,Elisa Prado,Marketplace,Nordeste,4,379.78,208.07,1519.12,686.84
+314,2026-01-09,Notebook,Informática,Diego Rocha,Loja física,Sul,3,2967.38,2142.34,8902.14,2475.12
+617,2026-01-09,Monitor 24pol,Informática,Ana Souza,E-commerce,Norte,1,1003.22,592.77,1003.22,410.45
+735,2026-01-10,Cadeira gamer,Móveis,Bruno Lima,Loja física,Sudeste,3,1178.01,662.25,3534.03,1547.28
+805,2026-01-10,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Norte,1,382.69,175.25,382.69,207.44
+1462,2026-01-10,Teclado mecânico,Informática,Carla Mendes,Marketplace,Sul,2,325.39,187.79,650.78,275.2
+1760,2026-01-10,Notebook,Informática,Elisa Prado,WhatsApp,Sul,3,3090.57,2047.33,9271.71,3129.72
+91,2026-01-11,Caixa de som,Áudio,Ana Souza,Marketplace,Norte,4,406.12,207.82,1624.48,793.2
+210,2026-01-12,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Sudeste,5,94.92,34.89,474.6,300.15
+1126,2026-01-12,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sul,4,804.48,422.92,3217.92,1526.24
+1166,2026-01-12,Cadeira gamer,Móveis,Diego Rocha,Loja física,Sul,1,1145.7,661.24,1145.7,484.46
+1207,2026-01-12,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Centro-Oeste,4,81.75,34.38,327.0,189.48
+1748,2026-01-12,Headset,Áudio,Carla Mendes,Loja física,Centro-Oeste,4,311.97,126.76,1247.88,740.84
+773,2026-01-13,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Sudeste,3,782.6,449.73,2347.8,998.61
+984,2026-01-13,Impressora,Informática,Bruno Lima,Loja física,Nordeste,4,1306.39,780.47,5225.56,2103.68
+1215,2026-01-13,Headset,Áudio,Elisa Prado,Loja física,Norte,1,276.41,130.47,276.41,145.94
+1328,2026-01-13,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Norte,1,852.42,417.63,852.42,434.79
+1600,2026-01-13,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Nordeste,4,1156.47,639.76,4625.88,2066.84
+1795,2026-01-13,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Nordeste,4,99.18,34.72,396.72,257.84
+2,2026-01-14,Monitor 24pol,Informática,Diego Rocha,Loja física,Norte,4,851.93,556.26,3407.72,1182.68
+851,2026-01-14,Suporte de notebook,Acessórios,Ana Souza,E-commerce,Centro-Oeste,2,90.07,35.76,180.14,108.62
+1210,2026-01-14,Headset,Áudio,Elisa Prado,Marketplace,Sudeste,5,283.78,128.0,1418.9,778.9
+1359,2026-01-14,Mouse sem fio,Informática,Diego Rocha,Marketplace,Sul,3,118.12,56.48,354.36,184.92
+357,2026-01-15,Monitor 24pol,Informática,Elisa Prado,Loja física,Sul,2,1039.57,567.39,2079.14,944.36
+478,2026-01-15,Impressora,Informática,Ana Souza,WhatsApp,Sudeste,5,1317.13,845.2,6585.65,2359.65
+624,2026-01-15,Suporte de notebook,Acessórios,Diego Rocha,E-commerce,Sudeste,1,92.18,34.43,92.18,57.75
+1265,2026-01-15,Suporte de notebook,Acessórios,Ana Souza,Loja física,Nordeste,5,90.36,33.62,451.8,283.7
+1667,2026-01-15,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sul,2,322.39,187.82,644.78,269.14
+829,2026-01-16,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Sul,4,742.46,431.97,2969.84,1241.96
+1587,2026-01-16,Impressora,Informática,Elisa Prado,Marketplace,Centro-Oeste,1,1246.92,850.32,1246.92,396.6
+379,2026-01-17,Notebook,Informática,Ana Souza,Loja física,Sudeste,5,2993.89,2085.4,14969.45,4542.45
+530,2026-01-17,Impressora,Informática,Elisa Prado,WhatsApp,Sudeste,2,1295.0,796.7,2590.0,996.6
+996,2026-01-17,Headset,Áudio,Bruno Lima,Marketplace,Centro-Oeste,1,290.33,125.56,290.33,164.77
+120,2026-01-18,Teclado mecânico,Informática,Ana Souza,Marketplace,Norte,2,361.82,187.38,723.64,348.88
+176,2026-01-18,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sudeste,2,110.23,56.55,220.46,107.36
+511,2026-01-18,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sudeste,1,913.68,582.55,913.68,331.13
+574,2026-01-18,Teclado mecânico,Informática,Ana Souza,Marketplace,Sudeste,2,313.31,183.31,626.62,260.0
+1440,2026-01-18,Caixa de som,Áudio,Bruno Lima,Marketplace,Sudeste,2,388.92,207.15,777.84,363.54
+1557,2026-01-18,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Sul,4,351.47,171.8,1405.88,718.68
+1610,2026-01-18,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Nordeste,5,738.25,414.96,3691.25,1616.45
+321,2026-01-19,Notebook,Informática,Diego Rocha,WhatsApp,Centro-Oeste,4,3511.19,2193.44,14044.76,5271.0
+428,2026-01-19,Notebook,Informática,Diego Rocha,Marketplace,Sudeste,1,3133.19,2141.27,3133.19,991.92
+1349,2026-01-19,Teclado mecânico,Informática,Ana Souza,E-commerce,Nordeste,5,381.38,182.97,1906.9,992.05
+1377,2026-01-19,Monitor 24pol,Informática,Carla Mendes,E-commerce,Sul,5,923.2,574.15,4616.0,1745.25
+1083,2026-01-20,Teclado mecânico,Informática,Elisa Prado,Marketplace,Nordeste,5,325.46,181.73,1627.3,718.65
+146,2026-01-21,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,1,1230.43,664.58,1230.43,565.85
+9,2026-01-22,Headset,Áudio,Carla Mendes,Marketplace,Nordeste,1,297.78,130.95,297.78,166.83
+74,2026-01-22,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Norte,3,123.89,53.07,371.67,212.46
+274,2026-01-22,Mesa de escritório,Móveis,Ana Souza,E-commerce,Sudeste,3,790.99,408.95,2372.97,1146.12
+300,2026-01-22,Teclado mecânico,Informática,Diego Rocha,E-commerce,Centro-Oeste,3,383.34,171.45,1150.02,635.67
+1141,2026-01-22,Monitor 24pol,Informática,Ana Souza,Marketplace,Sul,3,1013.0,570.13,3039.0,1328.61
+1433,2026-01-22,Monitor 24pol,Informática,Diego Rocha,Loja física,Sul,1,915.61,555.17,915.61,360.44
+1668,2026-01-22,Impressora,Informática,Carla Mendes,Loja física,Centro-Oeste,1,1329.38,837.26,1329.38,492.12
+311,2026-01-23,Monitor 24pol,Informática,Carla Mendes,E-commerce,Sul,4,866.35,588.17,3465.4,1112.72
+1268,2026-01-23,Teclado mecânico,Informática,Elisa Prado,Marketplace,Sudeste,2,321.97,181.82,643.94,280.3
+1430,2026-01-23,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Sul,2,1094.5,643.47,2189.0,902.06
+1438,2026-01-23,Notebook,Informática,Elisa Prado,Loja física,Sudeste,5,2957.37,2182.01,14786.85,3876.8
+1552,2026-01-23,Headset,Áudio,Carla Mendes,WhatsApp,Nordeste,5,299.7,128.5,1498.5,856.0
+1656,2026-01-23,Impressora,Informática,Diego Rocha,Loja física,Norte,2,1282.8,859.71,2565.6,846.18
+118,2026-01-25,Headset,Áudio,Diego Rocha,E-commerce,Sudeste,3,289.71,128.58,869.13,483.39
+1561,2026-01-25,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Norte,4,1140.81,640.29,4563.24,2002.08
+141,2026-01-26,Teclado mecânico,Informática,Ana Souza,E-commerce,Nordeste,2,367.43,179.12,734.86,376.62
+236,2026-01-26,Impressora,Informática,Ana Souza,Marketplace,Sul,2,1318.7,847.49,2637.4,942.42
+1740,2026-01-26,Suporte de notebook,Acessórios,Carla Mendes,E-commerce,Centro-Oeste,2,82.51,34.41,165.02,96.2
+1763,2026-01-26,Notebook,Informática,Bruno Lima,Loja física,Sudeste,3,3424.74,1995.13,10274.22,4288.83
+324,2026-01-27,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Nordeste,5,868.22,442.34,4341.1,2129.4
+468,2026-01-27,Notebook,Informática,Carla Mendes,Marketplace,Sul,5,3050.69,2121.45,15253.45,4646.2
+632,2026-01-27,Mouse sem fio,Informática,Carla Mendes,Marketplace,Sul,3,111.78,55.85,335.34,167.79
+820,2026-01-27,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sul,3,758.13,430.55,2274.39,982.74
+883,2026-01-27,Cadeira gamer,Móveis,Diego Rocha,Loja física,Nordeste,2,1147.63,637.27,2295.26,1020.72
+918,2026-01-27,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Sudeste,4,85.95,34.18,343.8,207.08
+1576,2026-01-27,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Sul,1,1030.93,668.25,1030.93,362.68
+596,2026-01-28,Impressora,Informática,Elisa Prado,E-commerce,Sul,2,1332.72,810.0,2665.44,1045.44
+1201,2026-01-28,Notebook,Informática,Bruno Lima,Loja física,Norte,4,3547.15,2204.75,14188.6,5369.6
+620,2026-02-01,Teclado mecânico,Informática,Ana Souza,WhatsApp,Sul,3,367.5,182.34,1102.5,555.48
+741,2026-02-01,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Sudeste,4,854.64,586.61,3418.56,1072.12
+60,2026-02-02,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Norte,2,981.26,606.65,1962.52,749.22
+383,2026-02-02,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Nordeste,2,1102.31,644.03,2204.62,916.56
+433,2026-02-02,Notebook,Informática,Bruno Lima,E-commerce,Sudeste,4,3424.01,2142.3,13696.04,5126.84
+1156,2026-02-02,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Nordeste,3,1123.56,627.74,3370.68,1487.46
+1729,2026-02-02,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sul,4,943.52,597.84,3774.08,1382.72
+559,2026-02-03,Mouse sem fio,Informática,Elisa Prado,Marketplace,Nordeste,2,109.88,54.09,219.76,111.58
+694,2026-02-03,Notebook,Informática,Elisa Prado,WhatsApp,Nordeste,2,3099.34,2085.84,6198.68,2027.0
+1119,2026-02-03,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Norte,5,85.24,33.86,426.2,256.9
+21,2026-02-04,Cadeira gamer,Móveis,Bruno Lima,Loja física,Sul,3,1163.45,648.61,3490.35,1544.52
+417,2026-02-04,Impressora,Informática,Diego Rocha,E-commerce,Nordeste,2,1388.69,856.97,2777.38,1063.44
+507,2026-02-04,Mouse sem fio,Informática,Diego Rocha,E-commerce,Sudeste,5,111.76,54.37,558.8,286.95
+839,2026-02-04,Cadeira gamer,Móveis,Ana Souza,E-commerce,Norte,4,1212.84,641.16,4851.36,2286.72
+861,2026-02-04,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Nordeste,3,1113.21,638.74,3339.63,1423.41
+1415,2026-02-05,Caixa de som,Áudio,Carla Mendes,Marketplace,Sudeste,1,400.73,208.14,400.73,192.59
+1736,2026-02-05,Impressora,Informática,Bruno Lima,Marketplace,Sul,5,1231.02,781.93,6155.1,2245.45
+702,2026-02-06,Teclado mecânico,Informática,Bruno Lima,E-commerce,Norte,2,329.73,182.6,659.46,294.26
+849,2026-02-06,Headset,Áudio,Diego Rocha,E-commerce,Sudeste,3,254.09,131.22,762.27,368.61
+913,2026-02-06,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,4,1134.47,677.94,4537.88,1826.12
+1774,2026-02-06,Notebook,Informática,Elisa Prado,E-commerce,Sudeste,5,2955.28,2132.67,14776.4,4113.05
+1498,2026-02-07,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Centro-Oeste,1,1070.04,664.18,1070.04,405.86
+1569,2026-02-07,Impressora,Informática,Elisa Prado,E-commerce,Norte,2,1347.79,807.74,2695.58,1080.1
+453,2026-02-08,Teclado mecânico,Informática,Carla Mendes,Loja física,Norte,4,355.48,182.83,1421.92,690.6
+552,2026-02-08,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Centro-Oeste,2,872.75,413.36,1745.5,918.78
+672,2026-02-08,Headset,Áudio,Ana Souza,Marketplace,Norte,1,256.68,134.86,256.68,121.82
+845,2026-02-08,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,5,281.3,130.23,1406.5,755.35
+1516,2026-02-08,Teclado mecânico,Informática,Bruno Lima,WhatsApp,Sul,3,334.8,179.6,1004.4,465.6
+449,2026-02-09,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Sudeste,2,838.63,427.51,1677.26,822.24
+649,2026-02-09,Headset,Áudio,Elisa Prado,WhatsApp,Nordeste,3,306.56,132.51,919.68,522.15
+726,2026-02-09,Monitor 24pol,Informática,Ana Souza,Marketplace,Centro-Oeste,1,895.94,561.58,895.94,334.36
+1204,2026-02-09,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Sul,2,1103.64,678.51,2207.28,850.26
+1336,2026-02-09,Caixa de som,Áudio,Diego Rocha,Marketplace,Sul,4,374.73,208.12,1498.92,666.44
+1708,2026-02-09,Notebook,Informática,Ana Souza,Marketplace,Sul,2,2952.13,2140.51,5904.26,1623.24
+180,2026-02-10,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Centro-Oeste,4,1216.14,651.76,4864.56,2257.52
+1158,2026-02-10,Notebook,Informática,Carla Mendes,WhatsApp,Sudeste,4,2918.79,2085.68,11675.16,3332.44
+1550,2026-02-10,Caixa de som,Áudio,Ana Souza,Marketplace,Nordeste,3,382.06,217.82,1146.18,492.72
+1554,2026-02-10,Teclado mecânico,Informática,Elisa Prado,E-commerce,Sudeste,3,364.21,173.72,1092.63,571.47
+808,2026-02-11,Notebook,Informática,Carla Mendes,Marketplace,Centro-Oeste,1,3477.42,2079.63,3477.42,1397.79
+1461,2026-02-11,Suporte de notebook,Acessórios,Elisa Prado,E-commerce,Centro-Oeste,1,81.42,36.61,81.42,44.81
+1500,2026-02-11,Cadeira gamer,Móveis,Bruno Lima,Loja física,Sudeste,1,1035.85,636.61,1035.85,399.24
+131,2026-02-12,Monitor 24pol,Informática,Elisa Prado,Marketplace,Centro-Oeste,5,1008.41,560.21,5042.05,2241.0
+233,2026-02-12,Caixa de som,Áudio,Bruno Lima,WhatsApp,Norte,2,403.06,214.96,806.12,376.2
+817,2026-02-12,Notebook,Informática,Carla Mendes,Loja física,Nordeste,2,3259.6,2031.32,6519.2,2456.56
+821,2026-02-12,Mesa de escritório,Móveis,Carla Mendes,Loja física,Norte,3,726.95,416.23,2180.85,932.16
+889,2026-02-12,Headset,Áudio,Bruno Lima,E-commerce,Sul,2,282.84,135.45,565.68,294.78
+1757,2026-02-12,Caixa de som,Áudio,Elisa Prado,Marketplace,Sul,4,416.34,214.52,1665.36,807.28
+116,2026-02-13,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,5,256.79,130.44,1283.95,631.75
+517,2026-02-13,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Sudeste,3,80.88,35.8,242.64,135.24
+1251,2026-02-13,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Nordeste,1,796.12,411.47,796.12,384.65
+1742,2026-02-13,Monitor 24pol,Informática,Elisa Prado,Marketplace,Sudeste,4,869.15,586.49,3476.6,1130.64
+1755,2026-02-13,Headset,Áudio,Bruno Lima,WhatsApp,Sudeste,5,313.12,127.02,1565.6,930.5
+668,2026-02-14,Teclado mecânico,Informática,Bruno Lima,Loja física,Sudeste,2,363.44,171.45,726.88,383.98
+793,2026-02-14,Headset,Áudio,Diego Rocha,Marketplace,Centro-Oeste,3,266.02,125.02,798.06,423.0
+1226,2026-02-14,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Nordeste,3,854.2,438.37,2562.6,1247.49
+791,2026-02-15,Mouse sem fio,Informática,Diego Rocha,Loja física,Sudeste,1,130.76,54.5,130.76,76.26
+1053,2026-02-15,Caixa de som,Áudio,Ana Souza,E-commerce,Centro-Oeste,1,419.28,219.77,419.28,199.51
+1743,2026-02-15,Caixa de som,Áudio,Diego Rocha,WhatsApp,Norte,5,432.58,208.03,2162.9,1122.75
+1769,2026-02-15,Mouse sem fio,Informática,Elisa Prado,E-commerce,Nordeste,3,107.94,53.43,323.82,163.53
+77,2026-02-16,Impressora,Informática,Carla Mendes,WhatsApp,Sul,4,1251.22,803.42,5004.88,1791.2
+841,2026-02-16,Notebook,Informática,Bruno Lima,WhatsApp,Nordeste,4,3483.78,2132.83,13935.12,5403.8
+1341,2026-02-16,Impressora,Informática,Elisa Prado,E-commerce,Nordeste,3,1294.51,819.36,3883.53,1425.45
+68,2026-02-17,Caixa de som,Áudio,Bruno Lima,Loja física,Norte,4,469.79,207.62,1879.16,1048.68
+134,2026-02-17,Cadeira gamer,Móveis,Diego Rocha,Loja física,Nordeste,1,1135.99,640.89,1135.99,495.1
+748,2026-02-17,Mouse sem fio,Informática,Carla Mendes,Marketplace,Nordeste,4,115.4,54.28,461.6,244.48
+980,2026-02-17,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Centro-Oeste,3,130.32,53.91,390.96,229.23
+1046,2026-02-17,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Nordeste,1,124.26,52.74,124.26,71.52
+1102,2026-02-17,Impressora,Informática,Diego Rocha,WhatsApp,Sul,2,1376.27,843.05,2752.54,1066.44
+1396,2026-02-17,Teclado mecânico,Informática,Bruno Lima,E-commerce,Centro-Oeste,3,374.32,184.22,1122.96,570.3
+518,2026-02-18,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Centro-Oeste,1,842.71,436.38,842.71,406.33
+666,2026-02-18,Mouse sem fio,Informática,Ana Souza,WhatsApp,Norte,2,134.13,57.31,268.26,153.64
+831,2026-02-18,Headset,Áudio,Diego Rocha,WhatsApp,Nordeste,1,266.36,131.63,266.36,134.73
+854,2026-02-18,Caixa de som,Áudio,Elisa Prado,E-commerce,Norte,2,386.85,205.93,773.7,361.84
+1422,2026-02-18,Notebook,Informática,Bruno Lima,Marketplace,Nordeste,4,2847.52,2197.07,11390.08,2601.8
+5,2026-02-19,Teclado mecânico,Informática,Ana Souza,Loja física,Norte,2,339.28,180.86,678.56,316.84
+403,2026-02-19,Notebook,Informática,Diego Rocha,WhatsApp,Centro-Oeste,4,3534.13,2142.2,14136.52,5567.72
+435,2026-02-19,Mouse sem fio,Informática,Elisa Prado,Loja física,Sul,2,112.34,55.52,224.68,113.64
+93,2026-02-20,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Sudeste,4,1129.07,675.77,4516.28,1813.2
+343,2026-02-20,Notebook,Informática,Bruno Lima,WhatsApp,Centro-Oeste,5,3117.49,2094.91,15587.45,5112.9
+1565,2026-02-20,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Sudeste,4,1129.42,629.83,4517.68,1998.36
+1663,2026-02-20,Impressora,Informática,Bruno Lima,E-commerce,Nordeste,2,1453.7,828.73,2907.4,1249.94
+205,2026-02-21,Impressora,Informática,Ana Souza,WhatsApp,Sudeste,4,1210.23,791.44,4840.92,1675.16
+1297,2026-02-21,Monitor 24pol,Informática,Ana Souza,E-commerce,Norte,5,956.98,564.14,4784.9,1964.2
+1423,2026-02-21,Teclado mecânico,Informática,Ana Souza,WhatsApp,Nordeste,2,345.19,179.11,690.38,332.16
+1584,2026-02-21,Headset,Áudio,Bruno Lima,Marketplace,Nordeste,1,262.05,135.43,262.05,126.62
+774,2026-02-22,Caixa de som,Áudio,Elisa Prado,Loja física,Sudeste,1,419.8,208.58,419.8,211.22
+299,2026-02-23,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Nordeste,4,1042.54,643.72,4170.16,1595.28
+316,2026-02-23,Caixa de som,Áudio,Ana Souza,WhatsApp,Centro-Oeste,3,468.41,211.34,1405.23,771.21
+441,2026-02-23,Headset,Áudio,Diego Rocha,WhatsApp,Sul,3,285.56,133.94,856.68,454.86
+1713,2026-02-23,Mesa de escritório,Móveis,Carla Mendes,Loja física,Sudeste,1,752.81,449.56,752.81,303.25
+129,2026-02-24,Teclado mecânico,Informática,Ana Souza,WhatsApp,Sul,3,373.32,180.21,1119.96,579.33
+492,2026-02-24,Notebook,Informática,Ana Souza,WhatsApp,Sudeste,5,3224.01,2000.8,16120.05,6116.05
+578,2026-02-24,Mouse sem fio,Informática,Elisa Prado,Marketplace,Centro-Oeste,4,119.22,57.51,476.88,246.84
+721,2026-02-24,Teclado mecânico,Informática,Elisa Prado,E-commerce,Centro-Oeste,5,378.63,173.9,1893.15,1023.65
+1579,2026-02-24,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Centro-Oeste,3,118.81,55.07,356.43,191.22
+923,2026-02-25,Notebook,Informática,Carla Mendes,WhatsApp,Sudeste,2,2989.77,2063.17,5979.54,1853.2
+390,2026-02-26,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Centro-Oeste,5,831.53,448.23,4157.65,1916.5
+612,2026-02-26,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Nordeste,1,1130.73,669.93,1130.73,460.8
+724,2026-02-26,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Nordeste,1,892.33,415.28,892.33,477.05
+968,2026-02-26,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sul,4,887.63,418.96,3550.52,1874.68
+53,2026-02-27,Notebook,Informática,Carla Mendes,E-commerce,Nordeste,4,3484.57,2135.81,13938.28,5395.04
+422,2026-02-27,Headset,Áudio,Elisa Prado,Loja física,Nordeste,3,254.61,135.5,763.83,357.33
+477,2026-02-27,Impressora,Informática,Bruno Lima,WhatsApp,Nordeste,3,1212.14,816.53,3636.42,1186.83
+544,2026-02-27,Teclado mecânico,Informática,Elisa Prado,E-commerce,Sul,4,374.36,175.56,1497.44,795.2
+921,2026-02-27,Headset,Áudio,Bruno Lima,WhatsApp,Sul,5,302.12,130.21,1510.6,859.55
+1037,2026-02-27,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Sul,2,81.1,36.34,162.2,89.52
+1146,2026-02-27,Headset,Áudio,Diego Rocha,Loja física,Norte,1,267.88,135.47,267.88,132.41
+1236,2026-02-27,Caixa de som,Áudio,Carla Mendes,E-commerce,Sul,5,378.36,199.89,1891.8,892.35
+1256,2026-02-27,Impressora,Informática,Elisa Prado,E-commerce,Sul,2,1401.17,825.45,2802.34,1151.44
+1513,2026-02-27,Monitor 24pol,Informática,Ana Souza,WhatsApp,Sul,2,908.72,551.82,1817.44,713.8
+1625,2026-02-27,Teclado mecânico,Informática,Bruno Lima,Loja física,Sudeste,4,312.38,188.17,1249.52,496.84
+1789,2026-02-27,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Nordeste,3,707.47,443.19,2122.41,792.84
+751,2026-02-28,Notebook,Informática,Bruno Lima,WhatsApp,Centro-Oeste,2,3092.76,2139.87,6185.52,1905.78
+1023,2026-02-28,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sudeste,4,967.03,601.82,3868.12,1460.84
+1476,2026-02-28,Headset,Áudio,Elisa Prado,Marketplace,Norte,1,301.58,135.54,301.58,166.04
+1721,2026-02-28,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sul,1,121.65,53.95,121.65,67.7
+97,2026-03-01,Caixa de som,Áudio,Ana Souza,E-commerce,Centro-Oeste,1,397.8,206.88,397.8,190.92
+127,2026-03-01,Caixa de som,Áudio,Diego Rocha,WhatsApp,Sul,5,469.0,209.27,2345.0,1298.65
+318,2026-03-01,Mouse sem fio,Informática,Carla Mendes,Marketplace,Sul,1,127.9,56.87,127.9,71.03
+500,2026-03-01,Notebook,Informática,Ana Souza,E-commerce,Sul,4,3397.47,2016.8,13589.88,5522.68
+1090,2026-03-02,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Sul,2,764.79,447.82,1529.58,633.94
+1344,2026-03-02,Notebook,Informática,Elisa Prado,Loja física,Sul,5,3132.24,2118.67,15661.2,5067.85
+112,2026-03-03,Suporte de notebook,Acessórios,Elisa Prado,Marketplace,Sudeste,3,90.27,33.87,270.81,169.2
+242,2026-03-03,Cadeira gamer,Móveis,Ana Souza,Marketplace,Nordeste,5,1075.74,664.41,5378.7,2056.65
+415,2026-03-03,Notebook,Informática,Elisa Prado,E-commerce,Centro-Oeste,5,3197.81,1997.98,15989.05,5999.15
+840,2026-03-03,Monitor 24pol,Informática,Ana Souza,WhatsApp,Sul,3,888.74,564.25,2666.22,973.47
+1095,2026-03-03,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Sudeste,2,1143.65,623.13,2287.3,1041.04
+1553,2026-03-03,Caixa de som,Áudio,Bruno Lima,WhatsApp,Norte,4,424.17,210.52,1696.68,854.6
+1559,2026-03-03,Cadeira gamer,Móveis,Ana Souza,Loja física,Norte,1,972.08,673.07,972.08,299.01
+655,2026-03-04,Teclado mecânico,Informática,Carla Mendes,Loja física,Norte,5,374.94,173.25,1874.7,1008.45
+818,2026-03-04,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Nordeste,3,84.64,35.05,253.92,148.77
+847,2026-03-04,Caixa de som,Áudio,Bruno Lima,Loja física,Nordeste,3,373.32,211.37,1119.96,485.85
+908,2026-03-04,Caixa de som,Áudio,Ana Souza,Loja física,Sul,1,415.25,218.78,415.25,196.47
+1001,2026-03-04,Impressora,Informática,Ana Souza,WhatsApp,Sul,3,1234.68,823.31,3704.04,1234.11
+1271,2026-03-04,Monitor 24pol,Informática,Ana Souza,E-commerce,Sudeste,5,935.99,562.05,4679.95,1869.7
+1398,2026-03-04,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Centro-Oeste,5,876.02,438.52,4380.1,2187.5
+1413,2026-03-04,Caixa de som,Áudio,Carla Mendes,Loja física,Nordeste,5,386.49,209.27,1932.45,886.1
+1450,2026-03-04,Notebook,Informática,Bruno Lima,Marketplace,Nordeste,2,3511.48,2003.05,7022.96,3016.86
+363,2026-03-05,Notebook,Informática,Carla Mendes,WhatsApp,Nordeste,5,3405.2,2013.87,17026.0,6956.65
+1299,2026-03-05,Notebook,Informática,Elisa Prado,Loja física,Nordeste,3,3350.76,2072.87,10052.28,3833.67
+92,2026-03-07,Mouse sem fio,Informática,Diego Rocha,E-commerce,Nordeste,3,127.66,53.32,382.98,223.02
+266,2026-03-07,Mesa de escritório,Móveis,Elisa Prado,Loja física,Centro-Oeste,5,821.27,420.4,4106.35,2004.35
+411,2026-03-07,Monitor 24pol,Informática,Diego Rocha,E-commerce,Nordeste,5,984.71,605.08,4923.55,1898.15
+1540,2026-03-07,Impressora,Informática,Elisa Prado,Marketplace,Sudeste,4,1319.14,854.03,5276.56,1860.44
+15,2026-03-08,Mouse sem fio,Informática,Bruno Lima,Marketplace,Nordeste,2,105.95,56.82,211.9,98.26
+150,2026-03-08,Notebook,Informática,Carla Mendes,E-commerce,Centro-Oeste,2,3541.53,2151.69,7083.06,2779.68
+263,2026-03-08,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Nordeste,3,810.88,429.63,2432.64,1143.75
+284,2026-03-08,Mesa de escritório,Móveis,Ana Souza,Loja física,Nordeste,3,756.89,409.91,2270.67,1040.94
+1389,2026-03-08,Notebook,Informática,Carla Mendes,Marketplace,Nordeste,1,3478.29,2114.53,3478.29,1363.76
+227,2026-03-09,Monitor 24pol,Informática,Ana Souza,Loja física,Nordeste,3,849.52,583.06,2548.56,799.38
+434,2026-03-09,Teclado mecânico,Informática,Ana Souza,Marketplace,Norte,1,343.62,182.24,343.62,161.38
+799,2026-03-09,Suporte de notebook,Acessórios,Ana Souza,Marketplace,Norte,5,98.05,34.7,490.25,316.75
+904,2026-03-09,Impressora,Informática,Bruno Lima,Loja física,Sudeste,4,1395.95,849.65,5583.8,2185.2
+1052,2026-03-09,Teclado mecânico,Informática,Carla Mendes,Loja física,Norte,1,366.53,174.83,366.53,191.7
+1486,2026-03-09,Monitor 24pol,Informática,Diego Rocha,E-commerce,Sul,4,889.27,553.45,3557.08,1343.28
+115,2026-03-10,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Sudeste,1,743.05,442.7,743.05,300.35
+121,2026-03-10,Teclado mecânico,Informática,Ana Souza,WhatsApp,Centro-Oeste,2,351.78,187.66,703.56,328.24
+1014,2026-03-10,Mesa de escritório,Móveis,Ana Souza,Marketplace,Centro-Oeste,4,745.24,431.57,2980.96,1254.68
+1331,2026-03-10,Notebook,Informática,Diego Rocha,WhatsApp,Norte,3,3044.52,2073.1,9133.56,2914.26
+1506,2026-03-10,Mesa de escritório,Móveis,Elisa Prado,Loja física,Centro-Oeste,1,721.31,409.8,721.31,311.51
+1612,2026-03-10,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Sul,2,134.33,53.66,268.66,161.34
+42,2026-03-11,Headset,Áudio,Elisa Prado,WhatsApp,Centro-Oeste,1,294.93,123.75,294.93,171.18
+1223,2026-03-11,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Nordeste,2,718.72,422.17,1437.44,593.1
+1647,2026-03-11,Impressora,Informática,Ana Souza,Marketplace,Nordeste,4,1239.7,852.61,4958.8,1548.36
+1692,2026-03-11,Caixa de som,Áudio,Bruno Lima,E-commerce,Norte,1,432.98,207.08,432.98,225.9
+75,2026-03-12,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Sudeste,4,873.78,443.41,3495.12,1721.48
+99,2026-03-12,Caixa de som,Áudio,Diego Rocha,Loja física,Centro-Oeste,4,372.65,208.13,1490.6,658.08
+293,2026-03-12,Monitor 24pol,Informática,Elisa Prado,E-commerce,Nordeste,2,1000.72,572.86,2001.44,855.72
+451,2026-03-12,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Nordeste,5,873.34,449.8,4366.7,2117.7
+535,2026-03-12,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Nordeste,2,87.57,36.35,175.14,102.44
+1108,2026-03-12,Headset,Áudio,Ana Souza,Loja física,Centro-Oeste,5,258.58,128.46,1292.9,650.6
+1404,2026-03-12,Headset,Áudio,Bruno Lima,Loja física,Norte,3,260.8,130.38,782.4,391.26
+1704,2026-03-12,Suporte de notebook,Acessórios,Ana Souza,Loja física,Centro-Oeste,1,98.97,33.88,98.97,65.09
+94,2026-03-13,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Sudeste,1,83.8,36.66,83.8,47.14
+133,2026-03-13,Notebook,Informática,Carla Mendes,WhatsApp,Sul,2,3304.89,2053.42,6609.78,2502.94
+627,2026-03-13,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Norte,2,85.01,36.41,170.02,97.2
+945,2026-03-13,Monitor 24pol,Informática,Diego Rocha,E-commerce,Sudeste,4,1043.13,575.98,4172.52,1868.6
+1352,2026-03-13,Impressora,Informática,Elisa Prado,WhatsApp,Norte,3,1439.65,814.87,4318.95,1874.34
+1799,2026-03-13,Headset,Áudio,Diego Rocha,WhatsApp,Sudeste,5,272.08,136.45,1360.4,678.15
+747,2026-03-14,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Norte,1,1042.35,655.57,1042.35,386.78
+867,2026-03-14,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Sul,3,99.3,34.12,297.9,195.54
+1501,2026-03-14,Notebook,Informática,Carla Mendes,WhatsApp,Centro-Oeste,5,3316.34,2136.76,16581.7,5897.9
+1519,2026-03-14,Impressora,Informática,Elisa Prado,WhatsApp,Nordeste,3,1429.02,782.37,4287.06,1939.95
+1662,2026-03-14,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,1,98.94,35.77,98.94,63.17
+95,2026-03-15,Notebook,Informática,Bruno Lima,Marketplace,Sul,3,3378.73,2204.48,10136.19,3522.75
+1357,2026-03-16,Impressora,Informática,Diego Rocha,Loja física,Norte,1,1395.58,797.71,1395.58,597.87
+69,2026-03-17,Mouse sem fio,Informática,Elisa Prado,Marketplace,Sudeste,3,133.04,52.98,399.12,240.18
+283,2026-03-17,Mouse sem fio,Informática,Ana Souza,Loja física,Norte,4,129.31,55.62,517.24,294.76
+501,2026-03-17,Impressora,Informática,Diego Rocha,Loja física,Sudeste,3,1177.01,843.53,3531.03,1000.44
+1291,2026-03-17,Impressora,Informática,Elisa Prado,WhatsApp,Sudeste,4,1210.95,839.05,4843.8,1487.6
+1484,2026-03-17,Teclado mecânico,Informática,Elisa Prado,Marketplace,Centro-Oeste,4,366.23,179.95,1464.92,745.12
+1595,2026-03-17,Headset,Áudio,Diego Rocha,E-commerce,Sudeste,5,294.21,135.71,1471.05,792.5
+1739,2026-03-17,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Sudeste,4,129.13,54.51,516.52,298.48
+16,2026-03-18,Notebook,Informática,Bruno Lima,Loja física,Centro-Oeste,3,3284.34,2061.91,9853.02,3667.29
+80,2026-03-18,Mouse sem fio,Informática,Elisa Prado,E-commerce,Sudeste,1,114.8,54.28,114.8,60.52
+317,2026-03-18,Caixa de som,Áudio,Carla Mendes,Marketplace,Sul,3,370.44,218.81,1111.32,454.89
+341,2026-03-18,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Norte,3,1198.67,661.02,3596.01,1612.95
+359,2026-03-18,Notebook,Informática,Bruno Lima,Marketplace,Nordeste,1,3307.44,2188.81,3307.44,1118.63
+880,2026-03-18,Impressora,Informática,Ana Souza,E-commerce,Centro-Oeste,5,1172.08,854.43,5860.4,1588.25
+932,2026-03-18,Caixa de som,Áudio,Diego Rocha,Loja física,Nordeste,3,406.45,216.7,1219.35,569.25
+1301,2026-03-18,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Centro-Oeste,4,1013.3,552.8,4053.2,1842.0
+1652,2026-03-18,Headset,Áudio,Ana Souza,WhatsApp,Norte,1,264.69,131.91,264.69,132.78
+397,2026-03-19,Impressora,Informática,Elisa Prado,Marketplace,Nordeste,3,1162.01,793.63,3486.03,1105.14
+565,2026-03-19,Notebook,Informática,Bruno Lima,Marketplace,Norte,2,2898.86,2128.13,5797.72,1541.46
+757,2026-03-19,Mouse sem fio,Informática,Ana Souza,E-commerce,Sul,5,111.71,54.1,558.55,288.05
+1152,2026-03-19,Caixa de som,Áudio,Carla Mendes,Loja física,Centro-Oeste,3,438.96,210.38,1316.88,685.74
+1643,2026-03-19,Mouse sem fio,Informática,Ana Souza,Loja física,Centro-Oeste,4,120.78,56.26,483.12,258.08
+562,2026-03-20,Caixa de som,Áudio,Diego Rocha,WhatsApp,Nordeste,5,450.76,215.28,2253.8,1177.4
+621,2026-03-20,Mouse sem fio,Informática,Carla Mendes,Loja física,Centro-Oeste,3,124.97,57.58,374.91,202.17
+1227,2026-03-20,Teclado mecânico,Informática,Ana Souza,Loja física,Norte,1,338.89,181.56,338.89,157.33
+1575,2026-03-20,Mesa de escritório,Móveis,Bruno Lima,Loja física,Sudeste,5,733.94,422.22,3669.7,1558.6
+154,2026-03-21,Notebook,Informática,Ana Souza,Marketplace,Sul,1,3351.3,2149.72,3351.3,1201.58
+170,2026-03-21,Cadeira gamer,Móveis,Diego Rocha,Loja física,Sudeste,1,1042.13,675.04,1042.13,367.09
+610,2026-03-21,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Nordeste,1,1218.62,626.95,1218.62,591.67
+794,2026-03-21,Cadeira gamer,Móveis,Ana Souza,Loja física,Centro-Oeste,4,1048.17,657.96,4192.68,1560.84
+1626,2026-03-21,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Centro-Oeste,1,728.83,416.97,728.83,311.86
+699,2026-03-22,Notebook,Informática,Diego Rocha,Marketplace,Sul,2,3326.56,2088.73,6653.12,2475.66
+842,2026-03-22,Monitor 24pol,Informática,Ana Souza,Marketplace,Norte,5,941.74,578.27,4708.7,1817.35
+1177,2026-03-22,Headset,Áudio,Elisa Prado,Marketplace,Sul,1,258.68,124.54,258.68,134.14
+1416,2026-03-22,Monitor 24pol,Informática,Elisa Prado,Loja física,Nordeste,2,1019.82,577.06,2039.64,885.52
+1509,2026-03-22,Impressora,Informática,Bruno Lima,Marketplace,Sudeste,4,1197.32,814.76,4789.28,1530.24
+1511,2026-03-22,Impressora,Informática,Elisa Prado,E-commerce,Nordeste,3,1283.83,855.54,3851.49,1284.87
+1776,2026-03-22,Impressora,Informática,Diego Rocha,WhatsApp,Centro-Oeste,2,1230.33,851.62,2460.66,757.42
+1790,2026-03-22,Mesa de escritório,Móveis,Diego Rocha,Loja física,Nordeste,3,750.75,443.46,2252.25,921.87
+189,2026-03-23,Cadeira gamer,Móveis,Diego Rocha,Loja física,Norte,2,1108.13,665.72,2216.26,884.82
+412,2026-03-23,Mesa de escritório,Móveis,Ana Souza,Loja física,Centro-Oeste,5,831.47,439.86,4157.35,1958.05
+763,2026-03-23,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sul,5,374.02,182.95,1870.1,955.35
+779,2026-03-23,Notebook,Informática,Bruno Lima,Marketplace,Sul,1,3403.66,2046.31,3403.66,1357.35
+1560,2026-03-23,Monitor 24pol,Informática,Carla Mendes,E-commerce,Norte,4,963.74,582.25,3854.96,1525.96
+377,2026-03-24,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,3,993.75,628.47,2981.25,1095.84
+674,2026-03-24,Impressora,Informática,Elisa Prado,E-commerce,Norte,3,1183.43,808.09,3550.29,1126.02
+833,2026-03-24,Headset,Áudio,Ana Souza,E-commerce,Sudeste,1,310.69,124.57,310.69,186.12
+1135,2026-03-24,Mouse sem fio,Informática,Carla Mendes,E-commerce,Norte,2,118.03,56.86,236.06,122.34
+181,2026-03-25,Monitor 24pol,Informática,Diego Rocha,E-commerce,Sul,1,1020.58,587.79,1020.58,432.79
+281,2026-03-25,Monitor 24pol,Informática,Elisa Prado,E-commerce,Norte,5,965.28,601.53,4826.4,1818.75
+309,2026-03-25,Impressora,Informática,Ana Souza,E-commerce,Nordeste,2,1313.71,799.47,2627.42,1028.48
+577,2026-03-25,Monitor 24pol,Informática,Bruno Lima,WhatsApp,Norte,4,997.4,572.02,3989.6,1701.52
+950,2026-03-25,Cadeira gamer,Móveis,Elisa Prado,Loja física,Sul,3,1052.67,644.29,3158.01,1225.14
+1303,2026-03-25,Headset,Áudio,Elisa Prado,Loja física,Sul,3,264.37,130.0,793.11,403.11
+1427,2026-03-25,Caixa de som,Áudio,Carla Mendes,E-commerce,Sul,3,418.3,210.05,1254.9,624.75
+1473,2026-03-25,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Norte,5,1034.45,668.37,5172.25,1830.4
+1782,2026-03-25,Impressora,Informática,Ana Souza,Loja física,Nordeste,4,1269.36,808.96,5077.44,1841.6
+684,2026-03-26,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Norte,3,952.11,557.46,2856.33,1183.95
+895,2026-03-26,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Norte,1,1123.62,671.16,1123.62,452.46
+1360,2026-03-26,Notebook,Informática,Ana Souza,Loja física,Nordeste,4,3534.27,2115.1,14137.08,5676.68
+1487,2026-03-26,Monitor 24pol,Informática,Diego Rocha,Marketplace,Centro-Oeste,2,843.73,597.15,1687.46,493.16
+231,2026-03-27,Notebook,Informática,Carla Mendes,E-commerce,Centro-Oeste,2,2875.74,2124.92,5751.48,1501.64
+244,2026-03-27,Monitor 24pol,Informática,Elisa Prado,Loja física,Nordeste,3,844.36,591.73,2533.08,757.89
+1289,2026-03-27,Mouse sem fio,Informática,Carla Mendes,E-commerce,Sul,3,117.21,56.45,351.63,182.28
+687,2026-03-28,Mouse sem fio,Informática,Elisa Prado,Marketplace,Sudeste,2,112.32,55.47,224.64,113.7
+1241,2026-03-28,Mouse sem fio,Informática,Ana Souza,E-commerce,Centro-Oeste,2,107.49,57.23,214.98,100.52
+1515,2026-03-28,Monitor 24pol,Informática,Elisa Prado,Loja física,Sudeste,5,1002.45,599.85,5012.25,2013.0
+516,2026-04-01,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sudeste,1,836.7,417.5,836.7,419.2
+785,2026-04-01,Cadeira gamer,Móveis,Ana Souza,E-commerce,Centro-Oeste,1,1196.98,671.19,1196.98,525.79
+890,2026-04-01,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Nordeste,4,898.4,554.28,3593.6,1376.48
+1078,2026-04-01,Monitor 24pol,Informática,Bruno Lima,Loja física,Norte,5,893.83,578.43,4469.15,1577.0
+44,2026-04-02,Mouse sem fio,Informática,Diego Rocha,Marketplace,Centro-Oeste,2,113.39,52.96,226.78,120.86
+144,2026-04-02,Teclado mecânico,Informática,Bruno Lima,E-commerce,Centro-Oeste,1,309.04,180.92,309.04,128.12
+639,2026-04-02,Cadeira gamer,Móveis,Carla Mendes,Loja física,Centro-Oeste,2,1010.52,682.28,2021.04,656.48
+1094,2026-04-02,Monitor 24pol,Informática,Bruno Lima,Loja física,Sudeste,5,1001.06,563.31,5005.3,2188.75
+1485,2026-04-02,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Sudeste,2,837.03,424.31,1674.06,825.44
+1723,2026-04-02,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Norte,4,1160.89,642.95,4643.56,2071.76
+1770,2026-04-02,Monitor 24pol,Informática,Ana Souza,Loja física,Sudeste,2,910.94,572.59,1821.88,676.7
+226,2026-04-03,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Sul,5,87.69,34.82,438.45,264.35
+711,2026-04-03,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Norte,5,1095.78,656.54,5478.9,2196.2
+866,2026-04-03,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Nordeste,2,1227.98,620.32,2455.96,1215.32
+1537,2026-04-03,Mouse sem fio,Informática,Elisa Prado,Marketplace,Sul,1,118.76,56.94,118.76,61.82
+1611,2026-04-03,Headset,Áudio,Bruno Lima,Loja física,Norte,5,285.57,131.93,1427.85,768.2
+1623,2026-04-03,Monitor 24pol,Informática,Bruno Lima,Loja física,Sudeste,2,986.08,557.5,1972.16,857.16
+667,2026-04-04,Caixa de som,Áudio,Ana Souza,WhatsApp,Sul,4,426.32,208.91,1705.28,869.64
+739,2026-04-04,Impressora,Informática,Bruno Lima,E-commerce,Centro-Oeste,5,1157.16,815.81,5785.8,1706.75
+1272,2026-04-04,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sudeste,5,361.02,173.52,1805.1,937.5
+1503,2026-04-04,Mouse sem fio,Informática,Carla Mendes,Loja física,Nordeste,5,115.44,57.45,577.2,289.95
+957,2026-04-05,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Norte,4,728.27,444.2,2913.08,1136.28
+1280,2026-04-05,Headset,Áudio,Bruno Lima,Marketplace,Centro-Oeste,5,274.51,129.27,1372.55,726.2
+1371,2026-04-05,Monitor 24pol,Informática,Ana Souza,WhatsApp,Sudeste,4,943.7,588.14,3774.8,1422.24
+191,2026-04-06,Caixa de som,Áudio,Bruno Lima,Marketplace,Centro-Oeste,5,430.04,214.93,2150.2,1075.55
+708,2026-04-06,Impressora,Informática,Elisa Prado,Loja física,Sul,2,1241.98,831.01,2483.96,821.94
+941,2026-04-06,Teclado mecânico,Informática,Carla Mendes,Loja física,Sul,2,340.82,179.44,681.64,322.76
+1076,2026-04-06,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Nordeste,1,1110.38,619.31,1110.38,491.07
+1521,2026-04-06,Notebook,Informática,Ana Souza,Loja física,Nordeste,4,3397.38,2132.53,13589.52,5059.4
+1664,2026-04-06,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Nordeste,4,84.7,35.0,338.8,198.8
+291,2026-04-07,Impressora,Informática,Ana Souza,Marketplace,Sudeste,4,1232.48,798.45,4929.92,1736.12
+331,2026-04-07,Mouse sem fio,Informática,Carla Mendes,Loja física,Sul,5,127.2,53.47,636.0,368.65
+465,2026-04-07,Caixa de som,Áudio,Bruno Lima,Marketplace,Sudeste,5,414.98,217.08,2074.9,989.5
+716,2026-04-07,Impressora,Informática,Ana Souza,Marketplace,Nordeste,2,1254.23,845.62,2508.46,817.22
+767,2026-04-07,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Centro-Oeste,4,364.07,174.39,1456.28,758.72
+1354,2026-04-07,Monitor 24pol,Informática,Elisa Prado,Marketplace,Norte,1,860.34,603.68,860.34,256.66
+1369,2026-04-07,Suporte de notebook,Acessórios,Ana Souza,WhatsApp,Centro-Oeste,3,94.11,34.34,282.33,179.31
+1448,2026-04-07,Cadeira gamer,Móveis,Carla Mendes,Loja física,Sudeste,1,1099.2,655.29,1099.2,443.91
+1555,2026-04-07,Notebook,Informática,Ana Souza,Loja física,Sudeste,3,3479.62,2069.18,10438.86,4231.32
+190,2026-04-08,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sul,2,119.23,55.31,238.46,127.84
+262,2026-04-08,Notebook,Informática,Elisa Prado,WhatsApp,Sudeste,2,3209.56,2075.47,6419.12,2268.18
+108,2026-04-09,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Sul,3,1035.07,634.42,3105.21,1201.95
+164,2026-04-09,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Centro-Oeste,4,877.03,430.05,3508.12,1787.92
+356,2026-04-09,Teclado mecânico,Informática,Carla Mendes,E-commerce,Sudeste,5,309.94,173.96,1549.7,679.9
+372,2026-04-09,Notebook,Informática,Carla Mendes,WhatsApp,Nordeste,4,3001.72,2069.4,12006.88,3729.28
+787,2026-04-09,Caixa de som,Áudio,Carla Mendes,E-commerce,Sul,5,424.31,202.34,2121.55,1109.85
+958,2026-04-09,Teclado mecânico,Informática,Bruno Lima,Marketplace,Sudeste,4,308.51,178.16,1234.04,521.4
+970,2026-04-09,Teclado mecânico,Informática,Carla Mendes,E-commerce,Norte,2,380.8,173.0,761.6,415.6
+1144,2026-04-09,Notebook,Informática,Diego Rocha,Loja física,Centro-Oeste,5,2946.06,2198.38,14730.3,3738.4
+1387,2026-04-09,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Nordeste,2,1044.35,646.82,2088.7,795.06
+109,2026-04-10,Monitor 24pol,Informática,Carla Mendes,E-commerce,Norte,5,878.92,554.76,4394.6,1620.8
+288,2026-04-10,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Sul,4,98.11,34.95,392.44,252.64
+506,2026-04-10,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sudeste,3,732.38,434.58,2197.14,893.4
+930,2026-04-10,Impressora,Informática,Elisa Prado,Marketplace,Sudeste,5,1351.34,826.55,6756.7,2623.95
+979,2026-04-10,Caixa de som,Áudio,Ana Souza,WhatsApp,Norte,2,407.71,204.32,815.42,406.78
+1073,2026-04-10,Suporte de notebook,Acessórios,Ana Souza,E-commerce,Norte,4,97.63,36.65,390.52,243.92
+1467,2026-04-10,Notebook,Informática,Diego Rocha,Loja física,Sul,1,3120.42,2130.17,3120.42,990.25
+1607,2026-04-10,Impressora,Informática,Ana Souza,WhatsApp,Norte,5,1409.59,831.41,7047.95,2890.9
+1753,2026-04-10,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Nordeste,4,87.74,35.54,350.96,208.8
+852,2026-04-11,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Sudeste,1,788.4,443.48,788.4,344.92
+965,2026-04-11,Monitor 24pol,Informática,Elisa Prado,Marketplace,Sudeste,1,984.8,595.8,984.8,389.0
+1091,2026-04-11,Headset,Áudio,Bruno Lima,Marketplace,Nordeste,1,268.45,123.81,268.45,144.64
+1125,2026-04-11,Monitor 24pol,Informática,Ana Souza,WhatsApp,Centro-Oeste,1,960.29,597.4,960.29,362.89
+1338,2026-04-12,Mouse sem fio,Informática,Bruno Lima,Loja física,Sul,5,117.5,55.31,587.5,310.95
+1496,2026-04-12,Caixa de som,Áudio,Diego Rocha,WhatsApp,Norte,3,393.02,216.57,1179.06,529.35
+124,2026-04-13,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Sul,5,82.58,34.51,412.9,240.35
+174,2026-04-13,Headset,Áudio,Diego Rocha,Loja física,Norte,2,263.2,129.01,526.4,268.38
+179,2026-04-13,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Norte,1,971.51,644.71,971.51,326.8
+490,2026-04-13,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Norte,2,86.84,35.55,173.68,102.58
+696,2026-04-13,Impressora,Informática,Elisa Prado,Marketplace,Nordeste,3,1408.54,828.36,4225.62,1740.54
+107,2026-04-14,Teclado mecânico,Informática,Elisa Prado,Loja física,Nordeste,4,360.11,183.13,1440.44,707.92
+194,2026-04-14,Notebook,Informática,Carla Mendes,Marketplace,Centro-Oeste,2,3076.05,2175.95,6152.1,1800.2
+939,2026-04-14,Monitor 24pol,Informática,Bruno Lima,E-commerce,Nordeste,1,932.84,581.75,932.84,351.09
+991,2026-04-14,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Centro-Oeste,3,94.64,34.05,283.92,181.77
+1276,2026-04-14,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Nordeste,2,906.34,604.88,1812.68,602.92
+1361,2026-04-14,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Centro-Oeste,3,846.19,437.81,2538.57,1225.14
+809,2026-04-15,Monitor 24pol,Informática,Carla Mendes,E-commerce,Norte,2,872.32,595.23,1744.64,554.18
+1526,2026-04-15,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Norte,1,1033.2,655.83,1033.2,377.37
+70,2026-04-16,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Centro-Oeste,4,708.77,408.65,2835.08,1200.48
+132,2026-04-16,Teclado mecânico,Informática,Bruno Lima,Marketplace,Nordeste,2,357.72,182.09,715.44,351.26
+1071,2026-04-16,Mouse sem fio,Informática,Diego Rocha,E-commerce,Nordeste,1,106.02,52.5,106.02,53.52
+1564,2026-04-16,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Norte,1,115.14,56.42,115.14,58.72
+257,2026-04-17,Mouse sem fio,Informática,Carla Mendes,Loja física,Nordeste,1,118.09,57.48,118.09,60.61
+338,2026-04-17,Mouse sem fio,Informática,Ana Souza,Marketplace,Sudeste,5,132.9,56.22,664.5,383.4
+386,2026-04-17,Notebook,Informática,Bruno Lima,E-commerce,Sudeste,3,3348.73,2148.3,10046.19,3601.29
+601,2026-04-17,Impressora,Informática,Bruno Lima,Loja física,Centro-Oeste,2,1216.43,793.34,2432.86,846.18
+749,2026-04-17,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Centro-Oeste,3,818.26,434.23,2454.78,1152.09
+1253,2026-04-17,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Nordeste,3,770.38,432.26,2311.14,1014.36
+1391,2026-04-17,Impressora,Informática,Bruno Lima,Loja física,Norte,4,1145.61,854.66,4582.44,1163.8
+381,2026-04-18,Teclado mecânico,Informática,Ana Souza,Marketplace,Centro-Oeste,2,361.19,180.82,722.38,360.74
+466,2026-04-18,Teclado mecânico,Informática,Diego Rocha,Loja física,Nordeste,4,363.55,186.27,1454.2,709.12
+1761,2026-04-18,Suporte de notebook,Acessórios,Elisa Prado,Marketplace,Centro-Oeste,2,84.22,36.73,168.44,94.98
+731,2026-04-19,Impressora,Informática,Ana Souza,Loja física,Nordeste,2,1454.52,820.71,2909.04,1267.62
+855,2026-04-19,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Centro-Oeste,3,1085.92,664.67,3257.76,1263.75
+943,2026-04-19,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Norte,4,805.69,423.12,3222.76,1530.28
+1432,2026-04-19,Notebook,Informática,Ana Souza,WhatsApp,Centro-Oeste,3,3518.14,2151.17,10554.42,4100.91
+1658,2026-04-19,Notebook,Informática,Carla Mendes,Marketplace,Nordeste,2,3395.03,2083.04,6790.06,2623.98
+88,2026-04-20,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Nordeste,1,970.76,637.1,970.76,333.66
+614,2026-04-20,Mesa de escritório,Móveis,Ana Souza,Marketplace,Centro-Oeste,5,812.54,445.36,4062.7,1835.9
+1541,2026-04-20,Mouse sem fio,Informática,Ana Souza,Loja física,Norte,3,122.08,55.54,366.24,199.62
+1778,2026-04-20,Headset,Áudio,Diego Rocha,Loja física,Nordeste,2,308.85,134.83,617.7,348.04
+479,2026-04-21,Caixa de som,Áudio,Bruno Lima,E-commerce,Norte,3,466.84,210.64,1400.52,768.6
+585,2026-04-21,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Norte,3,1068.5,672.08,3205.5,1189.26
+600,2026-04-21,Headset,Áudio,Carla Mendes,E-commerce,Sul,4,250.04,133.56,1000.16,465.92
+911,2026-04-21,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Centro-Oeste,2,751.58,438.19,1503.16,626.78
+972,2026-04-21,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Norte,1,107.89,52.84,107.89,55.05
+1024,2026-04-21,Mouse sem fio,Informática,Ana Souza,E-commerce,Centro-Oeste,2,121.58,54.04,243.16,135.08
+1304,2026-04-21,Headset,Áudio,Carla Mendes,WhatsApp,Sul,3,258.01,133.72,774.03,372.87
+1543,2026-04-21,Headset,Áudio,Ana Souza,E-commerce,Norte,4,278.61,123.54,1114.44,620.28
+1788,2026-04-21,Caixa de som,Áudio,Ana Souza,Marketplace,Norte,2,381.14,208.88,762.28,344.52
+178,2026-04-22,Caixa de som,Áudio,Ana Souza,Marketplace,Sudeste,2,409.16,215.52,818.32,387.28
+446,2026-04-22,Mouse sem fio,Informática,Diego Rocha,Marketplace,Sudeste,3,124.7,57.22,374.1,202.44
+472,2026-04-22,Teclado mecânico,Informática,Ana Souza,E-commerce,Norte,1,385.66,172.2,385.66,213.46
+665,2026-04-22,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sul,3,746.74,425.73,2240.22,963.03
+1480,2026-04-22,Notebook,Informática,Diego Rocha,E-commerce,Sul,2,3000.18,2050.93,6000.36,1898.5
+1583,2026-04-22,Mouse sem fio,Informática,Ana Souza,Marketplace,Sudeste,3,124.95,54.05,374.85,212.7
+365,2026-04-23,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Norte,4,95.69,35.97,382.76,238.88
+713,2026-04-23,Impressora,Informática,Bruno Lima,WhatsApp,Nordeste,3,1267.58,797.37,3802.74,1410.63
+1229,2026-04-23,Notebook,Informática,Carla Mendes,Loja física,Nordeste,2,3435.59,2050.84,6871.18,2769.5
+1294,2026-04-23,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Sudeste,4,84.79,34.92,339.16,199.48
+1684,2026-04-23,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Sul,3,1188.19,649.03,3564.57,1617.48
+1687,2026-04-23,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Norte,2,1227.0,646.76,2454.0,1160.48
+207,2026-04-24,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Nordeste,2,99.13,34.53,198.26,129.2
+260,2026-04-24,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Centro-Oeste,1,1163.47,636.17,1163.47,527.3
+651,2026-04-24,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sudeste,5,133.14,55.96,665.7,385.9
+962,2026-04-24,Teclado mecânico,Informática,Bruno Lima,WhatsApp,Sul,1,319.64,180.11,319.64,139.53
+1219,2026-04-24,Notebook,Informática,Bruno Lima,E-commerce,Norte,1,2929.5,2105.75,2929.5,823.75
+1436,2026-04-24,Mouse sem fio,Informática,Elisa Prado,Loja física,Nordeste,1,114.74,53.79,114.74,60.95
+540,2026-04-25,Caixa de som,Áudio,Diego Rocha,Loja física,Norte,3,372.8,203.23,1118.4,508.71
+568,2026-04-25,Notebook,Informática,Carla Mendes,WhatsApp,Nordeste,3,3451.13,2145.42,10353.39,3917.13
+1060,2026-04-25,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Centro-Oeste,1,1224.27,664.97,1224.27,559.3
+1105,2026-04-25,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Sudeste,5,112.94,54.93,564.7,290.05
+110,2026-04-26,Impressora,Informática,Ana Souza,Loja física,Centro-Oeste,1,1347.84,860.26,1347.84,487.58
+563,2026-04-26,Notebook,Informática,Elisa Prado,E-commerce,Sul,1,3431.93,2014.78,3431.93,1417.15
+814,2026-04-26,Caixa de som,Áudio,Ana Souza,WhatsApp,Sul,5,429.88,203.9,2149.4,1129.9
+1759,2026-04-26,Monitor 24pol,Informática,Bruno Lima,E-commerce,Sul,2,850.97,581.22,1701.94,539.5
+398,2026-04-27,Cadeira gamer,Móveis,Ana Souza,E-commerce,Sul,4,992.11,658.85,3968.44,1333.04
+1548,2026-04-27,Headset,Áudio,Carla Mendes,E-commerce,Norte,2,275.82,135.93,551.64,279.78
+104,2026-04-28,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Norte,3,89.15,35.99,267.45,159.48
+758,2026-04-28,Impressora,Informática,Ana Souza,Marketplace,Sul,3,1446.74,802.67,4340.22,1932.21
+1517,2026-04-28,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Nordeste,4,96.75,34.12,387.0,250.52
+25,2026-05-01,Caixa de som,Áudio,Bruno Lima,Marketplace,Centro-Oeste,1,449.24,209.42,449.24,239.82
+304,2026-05-01,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Norte,1,97.22,35.97,97.22,61.25
+456,2026-05-01,Caixa de som,Áudio,Ana Souza,WhatsApp,Centro-Oeste,1,457.82,218.15,457.82,239.67
+1175,2026-05-01,Notebook,Informática,Diego Rocha,WhatsApp,Centro-Oeste,5,2874.35,2041.89,14371.75,4162.3
+1444,2026-05-01,Caixa de som,Áudio,Ana Souza,Loja física,Sul,2,431.67,211.69,863.34,439.96
+212,2026-05-02,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Norte,5,891.0,438.74,4455.0,2261.3
+217,2026-05-02,Monitor 24pol,Informática,Carla Mendes,Loja física,Centro-Oeste,4,942.09,562.98,3768.36,1516.44
+384,2026-05-02,Notebook,Informática,Diego Rocha,Marketplace,Centro-Oeste,4,3233.77,2110.25,12935.08,4494.08
+745,2026-05-02,Monitor 24pol,Informática,Diego Rocha,Marketplace,Norte,5,1005.22,556.66,5026.1,2242.8
+761,2026-05-02,Caixa de som,Áudio,Ana Souza,Loja física,Norte,3,427.45,200.17,1282.35,681.84
+973,2026-05-02,Headset,Áudio,Diego Rocha,Loja física,Nordeste,5,307.58,124.41,1537.9,915.85
+1066,2026-05-02,Monitor 24pol,Informática,Bruno Lima,Loja física,Nordeste,1,901.09,577.37,901.09,323.72
+1123,2026-05-02,Suporte de notebook,Acessórios,Ana Souza,Loja física,Sul,5,83.78,35.31,418.9,242.35
+1655,2026-05-02,Monitor 24pol,Informática,Ana Souza,WhatsApp,Centro-Oeste,3,980.73,562.5,2942.19,1254.69
+1685,2026-05-02,Headset,Áudio,Elisa Prado,E-commerce,Centro-Oeste,1,276.33,126.26,276.33,150.07
+402,2026-05-03,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Centro-Oeste,1,1008.38,573.01,1008.38,435.37
+571,2026-05-03,Impressora,Informática,Diego Rocha,WhatsApp,Sudeste,1,1349.59,830.15,1349.59,519.44
+588,2026-05-03,Mesa de escritório,Móveis,Ana Souza,E-commerce,Nordeste,1,726.72,446.62,726.72,280.1
+783,2026-05-03,Mouse sem fio,Informática,Elisa Prado,Loja física,Norte,2,116.54,57.37,233.08,118.34
+1151,2026-05-03,Caixa de som,Áudio,Bruno Lima,E-commerce,Sul,2,438.95,219.29,877.9,439.32
+1337,2026-05-03,Caixa de som,Áudio,Carla Mendes,E-commerce,Sul,2,391.31,199.6,782.62,383.42
+1532,2026-05-03,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sudeste,2,747.02,438.17,1494.04,617.7
+246,2026-05-04,Notebook,Informática,Elisa Prado,E-commerce,Sudeste,4,3158.87,2000.38,12635.48,4633.96
+676,2026-05-04,Impressora,Informática,Bruno Lima,WhatsApp,Norte,4,1387.68,821.43,5550.72,2265.0
+1040,2026-05-04,Caixa de som,Áudio,Elisa Prado,E-commerce,Nordeste,5,378.91,210.82,1894.55,840.45
+1262,2026-05-04,Caixa de som,Áudio,Diego Rocha,Marketplace,Centro-Oeste,1,417.94,215.41,417.94,202.53
+1323,2026-05-04,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Nordeste,3,1016.29,634.61,3048.87,1145.04
+1514,2026-05-04,Monitor 24pol,Informática,Carla Mendes,E-commerce,Nordeste,5,1022.67,605.82,5113.35,2084.25
+1522,2026-05-04,Mouse sem fio,Informática,Elisa Prado,Marketplace,Sudeste,2,122.87,53.46,245.74,138.82
+1800,2026-05-04,Headset,Áudio,Elisa Prado,Marketplace,Sudeste,5,302.18,125.63,1510.9,882.75
+188,2026-05-05,Caixa de som,Áudio,Bruno Lima,Loja física,Norte,2,460.73,216.13,921.46,489.2
+682,2026-05-05,Caixa de som,Áudio,Bruno Lima,Marketplace,Nordeste,3,385.11,212.97,1155.33,516.42
+872,2026-05-05,Teclado mecânico,Informática,Carla Mendes,Loja física,Norte,5,335.22,175.32,1676.1,799.5
+986,2026-05-05,Headset,Áudio,Ana Souza,Loja física,Sudeste,2,304.57,132.66,609.14,343.82
+1751,2026-05-05,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Sul,1,1011.45,601.45,1011.45,410.0
+235,2026-05-06,Cadeira gamer,Móveis,Diego Rocha,Loja física,Sul,3,1097.63,638.17,3292.89,1378.38
+289,2026-05-06,Teclado mecânico,Informática,Elisa Prado,Marketplace,Sudeste,1,389.61,176.23,389.61,213.38
+546,2026-05-06,Mouse sem fio,Informática,Carla Mendes,Loja física,Centro-Oeste,2,117.7,55.16,235.4,125.08
+1302,2026-05-06,Headset,Áudio,Carla Mendes,Loja física,Sul,3,289.3,126.31,867.9,488.97
+1405,2026-05-06,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Norte,1,999.6,620.21,999.6,379.39
+1483,2026-05-06,Notebook,Informática,Diego Rocha,Loja física,Norte,2,3217.15,2081.75,6434.3,2270.8
+1712,2026-05-06,Mesa de escritório,Móveis,Bruno Lima,E-commerce,Sudeste,3,884.81,416.15,2654.43,1405.98
+1756,2026-05-06,Suporte de notebook,Acessórios,Ana Souza,E-commerce,Norte,1,100.13,34.69,100.13,65.44
+162,2026-05-07,Teclado mecânico,Informática,Ana Souza,WhatsApp,Norte,2,349.86,172.98,699.72,353.76
+382,2026-05-07,Mouse sem fio,Informática,Bruno Lima,Loja física,Nordeste,2,126.66,53.75,253.32,145.82
+448,2026-05-07,Teclado mecânico,Informática,Elisa Prado,Loja física,Nordeste,1,337.71,186.2,337.71,151.51
+704,2026-05-07,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Centro-Oeste,5,1225.02,668.69,6125.1,2781.65
+915,2026-05-07,Headset,Áudio,Carla Mendes,E-commerce,Sudeste,3,290.04,126.01,870.12,492.09
+1118,2026-05-07,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Centro-Oeste,3,83.23,34.42,249.69,146.43
+1264,2026-05-07,Headset,Áudio,Diego Rocha,E-commerce,Sudeste,1,291.78,127.15,291.78,164.63
+1390,2026-05-07,Impressora,Informática,Ana Souza,E-commerce,Centro-Oeste,5,1276.25,852.68,6381.25,2117.85
+1646,2026-05-07,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Norte,1,895.18,444.53,895.18,450.65
+32,2026-05-08,Monitor 24pol,Informática,Bruno Lima,Loja física,Nordeste,5,910.33,582.57,4551.65,1638.8
+690,2026-05-08,Monitor 24pol,Informática,Elisa Prado,Marketplace,Nordeste,4,980.48,581.14,3921.92,1597.36
+792,2026-05-08,Headset,Áudio,Diego Rocha,Marketplace,Sul,5,299.4,132.79,1497.0,833.05
+811,2026-05-08,Impressora,Informática,Diego Rocha,WhatsApp,Nordeste,5,1407.05,780.06,7035.25,3134.95
+1382,2026-05-08,Impressora,Informática,Bruno Lima,Marketplace,Nordeste,3,1238.45,801.37,3715.35,1311.24
+1571,2026-05-08,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Centro-Oeste,2,98.61,34.95,197.22,127.32
+1694,2026-05-08,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Sul,4,709.23,414.79,2836.92,1177.76
+430,2026-05-09,Caixa de som,Áudio,Bruno Lima,WhatsApp,Nordeste,1,380.34,204.51,380.34,175.83
+976,2026-05-09,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Centro-Oeste,2,120.29,55.18,240.58,130.22
+977,2026-05-09,Monitor 24pol,Informática,Carla Mendes,E-commerce,Nordeste,2,1026.8,603.32,2053.6,846.96
+1317,2026-05-09,Notebook,Informática,Diego Rocha,WhatsApp,Sudeste,5,2883.13,2041.84,14415.65,4206.45
+1457,2026-05-09,Notebook,Informática,Carla Mendes,Loja física,Sudeste,2,3409.36,2068.32,6818.72,2682.08
+1609,2026-05-09,Monitor 24pol,Informática,Bruno Lima,Loja física,Sudeste,4,983.19,587.66,3932.76,1582.12
+1165,2026-05-10,Notebook,Informática,Ana Souza,Marketplace,Centro-Oeste,3,3412.68,2027.66,10238.04,4155.06
+1724,2026-05-10,Headset,Áudio,Elisa Prado,Loja física,Norte,1,248.86,123.55,248.86,125.31
+346,2026-05-11,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Norte,5,796.82,418.24,3984.1,1892.9
+374,2026-05-11,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Norte,1,1096.19,675.41,1096.19,420.78
+963,2026-05-11,Mouse sem fio,Informática,Bruno Lima,Marketplace,Centro-Oeste,5,116.51,53.25,582.55,316.3
+1602,2026-05-11,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Sul,3,125.61,54.28,376.83,213.99
+592,2026-05-12,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Sudeste,1,985.29,583.97,985.29,401.32
+919,2026-05-12,Cadeira gamer,Móveis,Diego Rocha,Loja física,Norte,1,985.85,681.07,985.85,304.78
+1139,2026-05-12,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Nordeste,5,1145.68,666.52,5728.4,2395.8
+1492,2026-05-12,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Norte,3,88.76,35.66,266.28,159.3
+1530,2026-05-12,Notebook,Informática,Diego Rocha,E-commerce,Norte,1,2832.19,2172.31,2832.19,659.88
+467,2026-05-13,Headset,Áudio,Ana Souza,Marketplace,Centro-Oeste,5,300.9,134.57,1504.5,831.65
+1348,2026-05-13,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,4,269.47,124.06,1077.88,581.64
+1606,2026-05-13,Teclado mecânico,Informática,Elisa Prado,Marketplace,Sudeste,2,335.17,183.83,670.34,302.68
+1639,2026-05-13,Headset,Áudio,Bruno Lima,WhatsApp,Centro-Oeste,5,275.47,129.58,1377.35,729.45
+385,2026-05-14,Headset,Áudio,Diego Rocha,WhatsApp,Sul,4,311.78,128.53,1247.12,733.0
+608,2026-05-14,Mouse sem fio,Informática,Diego Rocha,E-commerce,Centro-Oeste,3,115.74,56.05,347.22,179.07
+903,2026-05-14,Caixa de som,Áudio,Bruno Lima,Loja física,Sudeste,4,454.94,205.71,1819.76,996.92
+1093,2026-05-14,Mouse sem fio,Informática,Bruno Lima,E-commerce,Sul,2,123.41,55.79,246.82,135.24
+1320,2026-05-14,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Nordeste,3,88.88,33.84,266.64,165.12
+1725,2026-05-14,Monitor 24pol,Informática,Bruno Lima,WhatsApp,Sudeste,1,929.18,572.07,929.18,357.11
+326,2026-05-15,Headset,Áudio,Diego Rocha,Loja física,Norte,5,291.78,130.88,1458.9,804.5
+355,2026-05-15,Suporte de notebook,Acessórios,Ana Souza,WhatsApp,Nordeste,3,100.16,35.67,300.48,193.47
+464,2026-05-15,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Centro-Oeste,4,81.54,34.16,326.16,189.52
+798,2026-05-15,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Norte,4,332.17,186.68,1328.68,581.96
+1412,2026-05-15,Teclado mecânico,Informática,Carla Mendes,E-commerce,Centro-Oeste,3,366.45,179.61,1099.35,560.52
+196,2026-05-16,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Sul,4,1056.1,681.48,4224.4,1498.48
+426,2026-05-16,Mesa de escritório,Móveis,Ana Souza,Marketplace,Sudeste,2,767.27,424.15,1534.54,686.24
+770,2026-05-16,Mesa de escritório,Móveis,Elisa Prado,Loja física,Nordeste,4,779.86,436.26,3119.44,1374.4
+816,2026-05-16,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Nordeste,5,877.91,603.66,4389.55,1371.25
+907,2026-05-16,Headset,Áudio,Bruno Lima,Marketplace,Centro-Oeste,2,299.84,129.62,599.68,340.44
+1016,2026-05-16,Mouse sem fio,Informática,Carla Mendes,E-commerce,Sul,2,115.66,55.62,231.32,120.08
+1250,2026-05-16,Notebook,Informática,Elisa Prado,Marketplace,Norte,3,2893.68,2115.58,8681.04,2334.3
+37,2026-05-17,Caixa de som,Áudio,Diego Rocha,WhatsApp,Norte,5,421.23,214.05,2106.15,1035.9
+49,2026-05-17,Monitor 24pol,Informática,Carla Mendes,Loja física,Sudeste,2,897.68,597.61,1795.36,600.14
+366,2026-05-17,Cadeira gamer,Móveis,Diego Rocha,Loja física,Nordeste,3,1002.81,618.09,3008.43,1154.16
+1622,2026-05-17,Headset,Áudio,Bruno Lima,E-commerce,Norte,3,257.26,127.24,771.78,390.06
+1767,2026-05-17,Caixa de som,Áudio,Carla Mendes,E-commerce,Centro-Oeste,2,460.28,217.34,920.56,485.88
+432,2026-05-18,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sudeste,2,1061.27,603.69,2122.54,915.16
+703,2026-05-18,Mesa de escritório,Móveis,Ana Souza,E-commerce,Nordeste,2,841.57,440.01,1683.14,803.12
+832,2026-05-18,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Norte,1,740.01,416.14,740.01,323.87
+1281,2026-05-18,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Nordeste,1,124.27,54.09,124.27,70.18
+1286,2026-05-18,Impressora,Informática,Diego Rocha,Loja física,Norte,4,1439.51,797.96,5758.04,2566.2
+1593,2026-05-18,Headset,Áudio,Diego Rocha,E-commerce,Sul,3,311.66,130.54,934.98,543.36
+1604,2026-05-18,Mesa de escritório,Móveis,Carla Mendes,Loja física,Sul,5,736.32,449.69,3681.6,1433.15
+828,2026-05-19,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sul,3,347.5,187.78,1042.5,479.16
+1240,2026-05-19,Teclado mecânico,Informática,Elisa Prado,Loja física,Nordeste,1,327.46,177.98,327.46,149.48
+1319,2026-05-19,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Centro-Oeste,1,756.68,441.68,756.68,315.0
+1385,2026-05-19,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Centro-Oeste,1,871.84,414.88,871.84,456.96
+1711,2026-05-19,Monitor 24pol,Informática,Elisa Prado,E-commerce,Norte,3,948.52,596.17,2845.56,1057.05
+101,2026-05-20,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Nordeste,1,1037.21,664.08,1037.21,373.13
+287,2026-05-20,Caixa de som,Áudio,Ana Souza,E-commerce,Centro-Oeste,3,466.37,209.91,1399.11,769.38
+846,2026-05-20,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Centro-Oeste,1,788.59,422.4,788.59,366.19
+1307,2026-05-20,Notebook,Informática,Ana Souza,WhatsApp,Centro-Oeste,1,3232.23,2004.13,3232.23,1228.1
+1549,2026-05-20,Mesa de escritório,Móveis,Ana Souza,Loja física,Norte,5,886.91,410.95,4434.55,2379.8
+138,2026-05-21,Teclado mecânico,Informática,Ana Souza,E-commerce,Centro-Oeste,4,343.09,177.55,1372.36,662.16
+590,2026-05-21,Headset,Áudio,Carla Mendes,Marketplace,Norte,5,278.02,135.2,1390.1,714.1
+615,2026-05-21,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Sul,5,105.95,57.15,529.75,244.0
+686,2026-05-22,Mesa de escritório,Móveis,Ana Souza,E-commerce,Nordeste,1,823.92,416.6,823.92,407.32
+819,2026-05-22,Impressora,Informática,Bruno Lima,WhatsApp,Nordeste,1,1213.34,797.81,1213.34,415.53
+1043,2026-05-22,Caixa de som,Áudio,Carla Mendes,Marketplace,Norte,4,447.34,203.99,1789.36,973.4
+1356,2026-05-22,Teclado mecânico,Informática,Elisa Prado,Loja física,Sul,3,328.29,175.28,984.87,459.03
+1682,2026-05-22,Headset,Áudio,Carla Mendes,Marketplace,Nordeste,2,286.74,131.27,573.48,310.94
+1705,2026-05-22,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Nordeste,2,1131.98,668.91,2263.96,926.14
+22,2026-05-23,Impressora,Informática,Carla Mendes,Loja física,Nordeste,5,1429.21,841.17,7146.05,2940.2
+159,2026-05-23,Mouse sem fio,Informática,Ana Souza,Marketplace,Sul,1,121.09,53.44,121.09,67.65
+280,2026-05-23,Notebook,Informática,Ana Souza,Loja física,Sudeste,5,2819.01,2058.94,14095.05,3800.35
+877,2026-05-23,Mesa de escritório,Móveis,Ana Souza,Marketplace,Norte,5,723.45,422.03,3617.25,1507.1
+1243,2026-05-23,Caixa de som,Áudio,Diego Rocha,Marketplace,Centro-Oeste,5,393.62,205.88,1968.1,938.7
+1702,2026-05-23,Impressora,Informática,Bruno Lima,E-commerce,Centro-Oeste,2,1249.75,817.12,2499.5,865.26
+715,2026-05-24,Teclado mecânico,Informática,Diego Rocha,E-commerce,Centro-Oeste,4,321.13,184.76,1284.52,545.48
+1072,2026-05-24,Teclado mecânico,Informática,Ana Souza,WhatsApp,Norte,3,371.17,181.36,1113.51,569.43
+1194,2026-05-24,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Nordeste,1,1224.12,679.26,1224.12,544.86
+1676,2026-05-24,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Sul,1,1125.33,635.6,1125.33,489.73
+423,2026-05-25,Caixa de som,Áudio,Bruno Lima,WhatsApp,Nordeste,4,459.25,218.67,1837.0,962.32
+628,2026-05-25,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Nordeste,5,754.36,434.77,3771.8,1597.95
+1057,2026-05-25,Monitor 24pol,Informática,Carla Mendes,Loja física,Nordeste,1,870.05,598.27,870.05,271.78
+1228,2026-05-25,Headset,Áudio,Bruno Lima,E-commerce,Norte,5,294.41,128.91,1472.05,827.5
+1238,2026-05-25,Suporte de notebook,Acessórios,Elisa Prado,E-commerce,Nordeste,3,89.3,33.85,267.9,166.35
+1771,2026-05-25,Impressora,Informática,Bruno Lima,Marketplace,Norte,4,1295.54,786.13,5182.16,2037.64
+394,2026-05-26,Mesa de escritório,Móveis,Ana Souza,Marketplace,Centro-Oeste,5,804.1,427.97,4020.5,1880.65
+480,2026-05-26,Monitor 24pol,Informática,Bruno Lima,Loja física,Norte,5,958.45,552.77,4792.25,2028.4
+533,2026-05-26,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Nordeste,3,851.54,591.8,2554.62,779.22
+554,2026-05-26,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,4,292.98,132.29,1171.92,642.76
+582,2026-05-26,Suporte de notebook,Acessórios,Carla Mendes,E-commerce,Nordeste,3,92.3,36.4,276.9,167.7
+1162,2026-05-26,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Centro-Oeste,4,87.08,34.02,348.32,212.24
+1247,2026-05-26,Caixa de som,Áudio,Carla Mendes,WhatsApp,Norte,5,420.52,211.26,2102.6,1046.3
+1508,2026-05-26,Notebook,Informática,Bruno Lima,WhatsApp,Sudeste,2,2953.13,2011.61,5906.26,1883.04
+122,2026-05-27,Monitor 24pol,Informática,Ana Souza,WhatsApp,Sudeste,1,1058.42,579.0,1058.42,479.42
+461,2026-05-27,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Sul,5,1098.88,620.64,5494.4,2391.2
+520,2026-05-27,Caixa de som,Áudio,Bruno Lima,Loja física,Sul,2,372.69,216.9,745.38,311.58
+677,2026-05-27,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Nordeste,1,1184.1,648.87,1184.1,535.23
+137,2026-05-28,Cadeira gamer,Móveis,Ana Souza,Loja física,Sul,5,1213.11,675.72,6065.55,2686.95
+1042,2026-05-28,Headset,Áudio,Bruno Lima,WhatsApp,Centro-Oeste,4,272.74,128.96,1090.96,575.12
+1628,2026-05-28,Mouse sem fio,Informática,Bruno Lima,Loja física,Centro-Oeste,5,115.25,56.3,576.25,294.75
+157,2026-06-01,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Norte,3,753.29,420.65,2259.87,997.92
+1722,2026-06-01,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Sudeste,5,759.27,432.94,3796.35,1631.65
+1248,2026-06-02,Impressora,Informática,Carla Mendes,WhatsApp,Centro-Oeste,2,1190.72,826.59,2381.44,728.26
+128,2026-06-03,Caixa de som,Áudio,Diego Rocha,Loja física,Sudeste,2,405.74,207.17,811.48,397.14
+277,2026-06-03,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Norte,3,802.42,413.25,2407.26,1167.51
+481,2026-06-03,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Norte,3,1159.28,655.52,3477.84,1511.28
+553,2026-06-03,Suporte de notebook,Acessórios,Elisa Prado,Marketplace,Nordeste,4,91.78,36.55,367.12,220.92
+575,2026-06-03,Mesa de escritório,Móveis,Ana Souza,Loja física,Nordeste,2,779.62,412.54,1559.24,734.16
+593,2026-06-03,Teclado mecânico,Informática,Carla Mendes,Loja física,Sul,2,351.99,185.77,703.98,332.44
+709,2026-06-03,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Nordeste,1,823.84,413.69,823.84,410.15
+282,2026-06-04,Monitor 24pol,Informática,Ana Souza,Loja física,Sudeste,2,871.74,595.05,1743.48,553.38
+661,2026-06-04,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Sudeste,5,1081.21,628.29,5406.05,2264.6
+1300,2026-06-04,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Sul,4,1082.29,627.42,4329.16,1819.48
+234,2026-06-05,Teclado mecânico,Informática,Ana Souza,Marketplace,Norte,3,343.13,175.44,1029.39,503.07
+376,2026-06-05,Teclado mecânico,Informática,Bruno Lima,Loja física,Sul,3,365.55,185.49,1096.65,540.18
+537,2026-06-05,Cadeira gamer,Móveis,Bruno Lima,Loja física,Centro-Oeste,2,1048.37,637.91,2096.74,820.92
+924,2026-06-05,Mesa de escritório,Móveis,Carla Mendes,Loja física,Sul,5,895.51,429.83,4477.55,2328.4
+1011,2026-06-05,Notebook,Informática,Carla Mendes,WhatsApp,Sudeste,1,3566.54,2110.48,3566.54,1456.06
+1260,2026-06-05,Caixa de som,Áudio,Diego Rocha,Marketplace,Nordeste,1,417.32,219.99,417.32,197.33
+1329,2026-06-05,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Centro-Oeste,5,88.18,36.06,440.9,260.6
+1699,2026-06-05,Caixa de som,Áudio,Diego Rocha,E-commerce,Sudeste,3,406.04,202.67,1218.12,610.11
+1703,2026-06-05,Suporte de notebook,Acessórios,Ana Souza,Loja física,Sudeste,5,83.97,36.53,419.85,237.2
+23,2026-06-06,Impressora,Informática,Elisa Prado,Marketplace,Sul,3,1384.84,822.67,4154.52,1686.51
+105,2026-06-06,Monitor 24pol,Informática,Diego Rocha,Marketplace,Sul,2,928.97,588.67,1857.94,680.6
+510,2026-06-06,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Nordeste,4,735.28,449.21,2941.12,1144.28
+642,2026-06-06,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Sudeste,2,876.59,428.69,1753.18,895.8
+790,2026-06-06,Mesa de escritório,Móveis,Ana Souza,Loja física,Centro-Oeste,2,743.82,448.61,1487.64,590.42
+803,2026-06-06,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Nordeste,2,99.49,35.32,198.98,128.34
+1218,2026-06-06,Teclado mecânico,Informática,Elisa Prado,Loja física,Nordeste,4,388.03,180.89,1552.12,828.56
+1744,2026-06-06,Monitor 24pol,Informática,Bruno Lima,Loja física,Norte,4,845.28,562.93,3381.12,1129.4
+310,2026-06-07,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Sul,3,730.34,438.01,2191.02,876.99
+1325,2026-06-07,Impressora,Informática,Diego Rocha,E-commerce,Centro-Oeste,4,1245.71,780.23,4982.84,1861.92
+1494,2026-06-07,Caixa de som,Áudio,Ana Souza,E-commerce,Norte,3,441.2,199.63,1323.6,724.71
+760,2026-06-08,Monitor 24pol,Informática,Diego Rocha,Loja física,Sul,1,971.33,577.8,971.33,393.53
+802,2026-06-08,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Nordeste,1,763.23,413.44,763.23,349.79
+1182,2026-06-08,Suporte de notebook,Acessórios,Elisa Prado,E-commerce,Centro-Oeste,4,92.08,33.28,368.32,235.2
+1237,2026-06-08,Mouse sem fio,Informática,Ana Souza,E-commerce,Sudeste,1,112.17,53.44,112.17,58.73
+1313,2026-06-08,Notebook,Informática,Bruno Lima,E-commerce,Sudeste,5,3394.52,2074.65,16972.6,6599.35
+1673,2026-06-08,Notebook,Informática,Elisa Prado,WhatsApp,Sul,5,2860.47,2083.28,14302.35,3885.95
+237,2026-06-09,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Sul,2,881.62,412.7,1763.24,937.84
+622,2026-06-09,Mesa de escritório,Móveis,Bruno Lima,E-commerce,Sul,4,748.67,450.41,2994.68,1193.04
+1129,2026-06-09,Notebook,Informática,Carla Mendes,Marketplace,Nordeste,4,3097.99,2032.07,12391.96,4263.68
+1343,2026-06-09,Teclado mecânico,Informática,Bruno Lima,E-commerce,Sudeste,4,355.18,172.58,1420.72,730.4
+1347,2026-06-09,Notebook,Informática,Diego Rocha,E-commerce,Sudeste,4,2944.11,2011.56,11776.44,3730.2
+1798,2026-06-09,Caixa de som,Áudio,Elisa Prado,Loja física,Norte,3,394.93,206.14,1184.79,566.37
+660,2026-06-10,Mouse sem fio,Informática,Bruno Lima,E-commerce,Sul,1,120.35,57.4,120.35,62.95
+1209,2026-06-10,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sul,5,129.8,53.98,649.0,379.1
+39,2026-06-11,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sudeste,1,124.93,54.61,124.93,70.32
+982,2026-06-11,Caixa de som,Áudio,Ana Souza,WhatsApp,Nordeste,3,466.4,201.31,1399.2,795.27
+1101,2026-06-11,Caixa de som,Áudio,Bruno Lima,WhatsApp,Sul,4,372.56,217.52,1490.24,620.16
+1285,2026-06-11,Monitor 24pol,Informática,Diego Rocha,Loja física,Nordeste,5,934.95,595.62,4674.75,1696.65
+52,2026-06-12,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sul,1,378.31,171.26,378.31,207.05
+1089,2026-06-12,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Sul,3,89.22,35.8,267.66,160.26
+1169,2026-06-12,Mouse sem fio,Informática,Elisa Prado,Marketplace,Norte,4,131.32,55.39,525.28,303.72
+1279,2026-06-12,Headset,Áudio,Diego Rocha,Loja física,Norte,3,308.57,136.42,925.71,516.45
+1478,2026-06-12,Teclado mecânico,Informática,Bruno Lima,E-commerce,Sul,2,328.94,186.98,657.88,283.92
+1586,2026-06-12,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Nordeste,2,1170.74,658.32,2341.48,1024.84
+17,2026-06-13,Impressora,Informática,Ana Souza,E-commerce,Sudeste,4,1176.3,831.01,4705.2,1381.16
+275,2026-06-13,Headset,Áudio,Bruno Lima,WhatsApp,Centro-Oeste,5,308.79,125.5,1543.95,916.45
+754,2026-06-13,Suporte de notebook,Acessórios,Elisa Prado,Marketplace,Norte,2,87.64,33.74,175.28,107.8
+1365,2026-06-13,Mesa de escritório,Móveis,Ana Souza,Marketplace,Sudeste,2,714.15,429.8,1428.3,568.7
+1012,2026-06-14,Caixa de som,Áudio,Carla Mendes,Loja física,Norte,3,410.16,210.44,1230.48,599.16
+223,2026-06-15,Cadeira gamer,Móveis,Carla Mendes,Loja física,Nordeste,5,1184.17,680.13,5920.85,2520.2
+230,2026-06-15,Caixa de som,Áudio,Ana Souza,WhatsApp,Sul,2,451.0,218.7,902.0,464.6
+1375,2026-06-15,Headset,Áudio,Elisa Prado,E-commerce,Sudeste,1,247.24,128.65,247.24,118.59
+560,2026-06-16,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Nordeste,3,1055.92,677.77,3167.76,1134.45
+804,2026-06-16,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Sudeste,4,977.81,649.97,3911.24,1311.36
+1439,2026-06-16,Monitor 24pol,Informática,Bruno Lima,E-commerce,Norte,1,1046.33,588.99,1046.33,457.34
+1686,2026-06-16,Caixa de som,Áudio,Bruno Lima,Marketplace,Sudeste,1,377.67,210.74,377.67,166.93
+43,2026-06-17,Notebook,Informática,Ana Souza,E-commerce,Sudeste,5,3042.91,2196.76,15214.55,4230.75
+396,2026-06-17,Teclado mecânico,Informática,Diego Rocha,Marketplace,Sudeste,2,360.31,180.42,720.62,359.78
+720,2026-06-17,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Nordeste,2,334.69,182.6,669.38,304.18
+1157,2026-06-17,Monitor 24pol,Informática,Elisa Prado,Loja física,Sudeste,4,1027.52,584.9,4110.08,1770.48
+1206,2026-06-17,Teclado mecânico,Informática,Carla Mendes,Loja física,Sul,3,358.08,182.33,1074.24,527.25
+656,2026-06-18,Caixa de som,Áudio,Bruno Lima,E-commerce,Sudeste,1,442.93,204.46,442.93,238.47
+998,2026-06-18,Headset,Áudio,Carla Mendes,WhatsApp,Centro-Oeste,1,297.72,130.93,297.72,166.79
+1311,2026-06-18,Suporte de notebook,Acessórios,Ana Souza,WhatsApp,Norte,4,95.89,34.07,383.56,247.28
+1466,2026-06-18,Teclado mecânico,Informática,Elisa Prado,Loja física,Nordeste,4,345.21,171.04,1380.84,696.68
+1792,2026-06-18,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,5,251.19,126.66,1255.95,622.65
+330,2026-06-19,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Nordeste,4,86.98,34.09,347.92,211.56
+473,2026-06-19,Headset,Áudio,Bruno Lima,E-commerce,Sul,3,299.17,132.33,897.51,500.52
+335,2026-06-20,Teclado mecânico,Informática,Ana Souza,Loja física,Norte,1,341.97,171.85,341.97,170.12
+1018,2026-06-20,Caixa de som,Áudio,Carla Mendes,WhatsApp,Nordeste,5,414.04,201.42,2070.2,1063.1
+1213,2026-06-20,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Sul,5,1088.31,621.02,5441.55,2336.45
+1520,2026-06-20,Caixa de som,Áudio,Elisa Prado,WhatsApp,Centro-Oeste,2,419.68,211.32,839.36,416.72
+1613,2026-06-20,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Sudeste,5,349.02,171.94,1745.1,885.4
+1717,2026-06-20,Caixa de som,Áudio,Diego Rocha,WhatsApp,Nordeste,2,429.45,204.98,858.9,448.94
+1750,2026-06-20,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Sudeste,1,80.74,35.71,80.74,45.03
+83,2026-06-21,Monitor 24pol,Informática,Ana Souza,E-commerce,Sudeste,4,934.46,569.1,3737.84,1461.44
+733,2026-06-21,Cadeira gamer,Móveis,Ana Souza,Marketplace,Sudeste,2,1005.68,643.05,2011.36,725.26
+1149,2026-06-21,Headset,Áudio,Elisa Prado,Loja física,Sul,4,256.78,136.22,1027.12,482.24
+1185,2026-06-21,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sudeste,3,115.79,55.93,347.37,179.58
+1358,2026-06-21,Monitor 24pol,Informática,Elisa Prado,Marketplace,Sul,5,937.94,584.12,4689.7,1769.1
+1556,2026-06-21,Teclado mecânico,Informática,Diego Rocha,Marketplace,Sudeste,3,390.27,179.48,1170.81,632.37
+482,2026-06-22,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,1,96.57,36.61,96.57,59.96
+1374,2026-06-22,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Norte,5,767.21,424.25,3836.05,1714.8
+1097,2026-06-23,Monitor 24pol,Informática,Ana Souza,E-commerce,Sul,2,1019.0,591.78,2038.0,854.44
+1239,2026-06-23,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Sudeste,2,849.99,419.81,1699.98,860.36
+1296,2026-06-23,Mouse sem fio,Informática,Bruno Lima,E-commerce,Sudeste,3,129.16,57.28,387.48,215.64
+1330,2026-06-23,Monitor 24pol,Informática,Ana Souza,Loja física,Norte,4,916.18,564.49,3664.72,1406.76
+1460,2026-06-23,Teclado mecânico,Informática,Carla Mendes,Marketplace,Sul,3,380.81,187.74,1142.43,579.21
+1781,2026-06-23,Mouse sem fio,Informática,Ana Souza,WhatsApp,Norte,2,117.71,53.24,235.42,128.94
+81,2026-06-24,Headset,Áudio,Ana Souza,WhatsApp,Nordeste,5,260.51,127.01,1302.55,667.5
+891,2026-06-24,Impressora,Informática,Bruno Lima,WhatsApp,Centro-Oeste,3,1381.26,826.06,4143.78,1665.6
+1282,2026-06-24,Impressora,Informática,Bruno Lima,E-commerce,Nordeste,5,1323.95,850.11,6619.75,2369.2
+1581,2026-06-24,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sul,1,843.55,606.88,843.55,236.67
+1181,2026-06-25,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Norte,5,93.78,34.73,468.9,295.25
+1220,2026-06-25,Impressora,Informática,Elisa Prado,E-commerce,Nordeste,2,1337.36,811.5,2674.72,1051.72
+1267,2026-06-25,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Nordeste,4,319.01,180.1,1276.04,555.64
+1768,2026-06-25,Mouse sem fio,Informática,Ana Souza,WhatsApp,Sul,5,117.15,53.19,585.75,319.8
+712,2026-06-26,Caixa de som,Áudio,Bruno Lima,Marketplace,Nordeste,4,453.22,219.23,1812.88,935.96
+727,2026-06-26,Monitor 24pol,Informática,Ana Souza,Loja física,Nordeste,4,862.01,563.96,3448.04,1192.2
+1174,2026-06-26,Monitor 24pol,Informática,Ana Souza,Marketplace,Sul,4,969.52,594.15,3878.08,1501.48
+1327,2026-06-26,Monitor 24pol,Informática,Diego Rocha,E-commerce,Nordeste,1,874.33,564.13,874.33,310.2
+393,2026-06-27,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Sudeste,4,727.62,415.12,2910.48,1250.0
+670,2026-06-27,Mesa de escritório,Móveis,Bruno Lima,Loja física,Sul,3,735.07,427.32,2205.21,923.25
+800,2026-06-27,Caixa de som,Áudio,Diego Rocha,E-commerce,Sudeste,2,412.65,199.92,825.3,425.46
+1470,2026-06-27,Monitor 24pol,Informática,Carla Mendes,Marketplace,Centro-Oeste,2,868.57,565.48,1737.14,606.18
+13,2026-06-28,Monitor 24pol,Informática,Elisa Prado,Marketplace,Sul,4,854.37,577.05,3417.48,1109.28
+73,2026-06-28,Mouse sem fio,Informática,Carla Mendes,Loja física,Nordeste,5,107.8,57.34,539.0,252.3
+1132,2026-06-28,Monitor 24pol,Informática,Bruno Lima,Loja física,Centro-Oeste,5,968.97,556.45,4844.85,2062.6
+1659,2026-06-28,Teclado mecânico,Informática,Ana Souza,WhatsApp,Nordeste,5,353.51,174.5,1767.55,895.05
+204,2026-07-01,Headset,Áudio,Bruno Lima,WhatsApp,Centro-Oeste,4,286.31,136.41,1145.24,599.6
+447,2026-07-01,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Centro-Oeste,1,1199.85,648.4,1199.85,551.45
+636,2026-07-01,Notebook,Informática,Ana Souza,E-commerce,Centro-Oeste,1,2878.81,2161.13,2878.81,717.68
+815,2026-07-01,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Norte,3,760.09,438.1,2280.27,965.97
+1394,2026-07-01,Monitor 24pol,Informática,Diego Rocha,Loja física,Sudeste,1,855.64,564.7,855.64,290.94
+1731,2026-07-01,Notebook,Informática,Elisa Prado,WhatsApp,Sul,1,3171.0,2069.02,3171.0,1101.98
+658,2026-07-02,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Norte,2,891.3,451.18,1782.6,880.24
+1193,2026-07-02,Impressora,Informática,Diego Rocha,Marketplace,Centro-Oeste,2,1359.47,821.15,2718.94,1076.64
+1298,2026-07-02,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Centro-Oeste,2,92.98,33.85,185.96,118.26
+1645,2026-07-02,Monitor 24pol,Informática,Diego Rocha,E-commerce,Sul,3,872.79,568.69,2618.37,912.3
+678,2026-07-03,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Nordeste,3,1161.61,630.98,3484.83,1591.89
+948,2026-07-03,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Norte,1,131.0,54.67,131.0,76.33
+1103,2026-07-03,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Nordeste,3,97.43,33.36,292.29,192.21
+18,2026-07-04,Monitor 24pol,Informática,Elisa Prado,E-commerce,Norte,3,972.97,556.94,2918.91,1248.09
+67,2026-07-04,Caixa de som,Áudio,Diego Rocha,Loja física,Nordeste,5,389.68,220.04,1948.4,848.2
+336,2026-07-04,Monitor 24pol,Informática,Elisa Prado,E-commerce,Norte,2,933.12,602.54,1866.24,661.16
+529,2026-07-04,Headset,Áudio,Diego Rocha,E-commerce,Nordeste,2,250.96,128.19,501.92,245.54
+722,2026-07-04,Impressora,Informática,Diego Rocha,Loja física,Norte,1,1449.86,850.45,1449.86,599.41
+1598,2026-07-05,Notebook,Informática,Ana Souza,WhatsApp,Sudeste,2,3140.27,2092.33,6280.54,2095.88
+1637,2026-07-05,Notebook,Informática,Ana Souza,Marketplace,Sul,5,2988.26,2162.42,14941.3,4129.2
+28,2026-07-06,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Centro-Oeste,4,1015.92,570.29,4063.68,1782.52
+54,2026-07-06,Notebook,Informática,Carla Mendes,Marketplace,Sul,3,3158.39,2050.28,9475.17,3324.33
+1154,2026-07-06,Notebook,Informática,Carla Mendes,Loja física,Sul,4,3267.28,2146.61,13069.12,4482.68
+56,2026-07-07,Cadeira gamer,Móveis,Carla Mendes,Loja física,Sul,2,1101.25,617.82,2202.5,966.86
+177,2026-07-07,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Centro-Oeste,4,90.26,35.49,361.04,219.08
+308,2026-07-07,Teclado mecânico,Informática,Elisa Prado,Marketplace,Sul,1,387.99,185.85,387.99,202.14
+1580,2026-07-07,Headset,Áudio,Carla Mendes,Loja física,Sudeste,5,267.56,127.91,1337.8,698.25
+89,2026-07-08,Monitor 24pol,Informática,Carla Mendes,Loja física,Sudeste,5,892.33,606.72,4461.65,1428.05
+1425,2026-07-08,Headset,Áudio,Diego Rocha,Loja física,Sul,5,312.87,134.67,1564.35,891.0
+1558,2026-07-08,Cadeira gamer,Móveis,Carla Mendes,Loja física,Sul,5,1178.76,658.12,5893.8,2603.2
+1544,2026-07-09,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Sudeste,1,1153.75,644.73,1153.75,509.02
+1603,2026-07-09,Teclado mecânico,Informática,Elisa Prado,Marketplace,Norte,5,369.82,186.02,1849.1,919.0
+1797,2026-07-09,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sudeste,3,724.59,415.04,2173.77,928.65
+158,2026-07-10,Impressora,Informática,Ana Souza,WhatsApp,Norte,5,1376.64,843.7,6883.2,2664.7
+192,2026-07-10,Suporte de notebook,Acessórios,Ana Souza,E-commerce,Nordeste,4,87.3,34.72,349.2,210.32
+474,2026-07-10,Monitor 24pol,Informática,Diego Rocha,Marketplace,Sul,1,1005.41,598.62,1005.41,406.79
+644,2026-07-10,Teclado mecânico,Informática,Carla Mendes,Loja física,Nordeste,3,340.34,180.85,1021.02,478.47
+645,2026-07-10,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Sul,4,979.52,583.66,3918.08,1583.44
+1087,2026-07-10,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sul,4,1063.51,593.58,4254.04,1879.72
+550,2026-07-11,Notebook,Informática,Bruno Lima,WhatsApp,Sudeste,2,3173.51,2063.1,6347.02,2220.82
+734,2026-07-11,Headset,Áudio,Bruno Lima,Loja física,Sudeste,5,286.53,127.88,1432.65,793.25
+1590,2026-07-11,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Centro-Oeste,2,726.94,420.0,1453.88,613.88
+681,2026-07-12,Teclado mecânico,Informática,Bruno Lima,Marketplace,Centro-Oeste,2,330.67,179.77,661.34,301.8
+822,2026-07-12,Caixa de som,Áudio,Ana Souza,Marketplace,Centro-Oeste,5,421.75,216.74,2108.75,1025.05
+947,2026-07-12,Notebook,Informática,Elisa Prado,Marketplace,Nordeste,5,2835.88,2093.73,14179.4,3710.75
+1099,2026-07-12,Notebook,Informática,Elisa Prado,Marketplace,Norte,4,2823.13,2171.07,11292.52,2608.24
+285,2026-07-13,Monitor 24pol,Informática,Elisa Prado,Loja física,Centro-Oeste,1,848.47,602.65,848.47,245.82
+781,2026-07-13,Monitor 24pol,Informática,Elisa Prado,Marketplace,Nordeste,3,871.01,577.0,2613.03,882.03
+974,2026-07-13,Headset,Áudio,Elisa Prado,Marketplace,Norte,5,289.31,125.86,1446.55,817.25
+1027,2026-07-13,Impressora,Informática,Elisa Prado,Loja física,Centro-Oeste,5,1155.65,835.75,5778.25,1599.5
+1616,2026-07-13,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Centro-Oeste,5,883.31,434.01,4416.55,2246.5
+1765,2026-07-13,Caixa de som,Áudio,Carla Mendes,Marketplace,Sudeste,5,401.75,215.5,2008.75,931.25
+1039,2026-07-14,Headset,Áudio,Diego Rocha,Loja física,Norte,2,292.77,124.95,585.54,335.64
+1437,2026-07-14,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Sudeste,4,1181.73,667.15,4726.92,2058.32
+1456,2026-07-14,Notebook,Informática,Bruno Lima,Marketplace,Centro-Oeste,5,3450.42,2084.23,17252.1,6830.95
+1518,2026-07-14,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Centro-Oeste,2,125.99,55.3,251.98,141.38
+1644,2026-07-14,Notebook,Informática,Bruno Lima,WhatsApp,Sudeste,3,3310.89,2035.05,9932.67,3827.52
+532,2026-07-15,Mouse sem fio,Informática,Diego Rocha,Marketplace,Sudeste,4,128.21,52.97,512.84,300.96
+606,2026-07-15,Headset,Áudio,Diego Rocha,E-commerce,Centro-Oeste,5,279.08,135.78,1395.4,716.5
+1200,2026-07-15,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Sudeste,5,706.35,431.21,3531.75,1375.7
+1249,2026-07-15,Cadeira gamer,Móveis,Bruno Lima,Loja física,Nordeste,1,971.37,645.01,971.37,326.36
+1454,2026-07-15,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Centro-Oeste,2,884.26,439.37,1768.52,889.78
+1472,2026-07-15,Caixa de som,Áudio,Ana Souza,Marketplace,Nordeste,4,419.39,199.94,1677.56,877.8
+1570,2026-07-15,Cadeira gamer,Móveis,Ana Souza,Loja física,Centro-Oeste,4,1150.72,652.78,4602.88,1991.76
+728,2026-07-16,Mouse sem fio,Informática,Ana Souza,Marketplace,Centro-Oeste,1,134.28,53.4,134.28,80.88
+1058,2026-07-16,Notebook,Informática,Elisa Prado,E-commerce,Nordeste,5,3391.38,2010.32,16956.9,6905.3
+1127,2026-07-16,Mesa de escritório,Móveis,Diego Rocha,Loja física,Centro-Oeste,1,784.37,443.81,784.37,340.56
+1266,2026-07-16,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sudeste,5,739.94,437.43,3699.7,1512.55
+250,2026-07-17,Caixa de som,Áudio,Bruno Lima,E-commerce,Sul,3,380.69,202.05,1142.07,535.92
+547,2026-07-17,Monitor 24pol,Informática,Elisa Prado,E-commerce,Centro-Oeste,5,991.0,572.43,4955.0,2092.85
+827,2026-07-17,Mouse sem fio,Informática,Ana Souza,E-commerce,Centro-Oeste,5,131.17,57.5,655.85,368.35
+1451,2026-07-17,Notebook,Informática,Diego Rocha,E-commerce,Sul,4,3018.64,2019.61,12074.56,3996.12
+1683,2026-07-17,Mouse sem fio,Informática,Ana Souza,E-commerce,Centro-Oeste,3,115.05,52.84,345.15,186.63
+1745,2026-07-17,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Nordeste,5,83.2,34.46,416.0,243.7
+6,2026-07-18,Monitor 24pol,Informática,Diego Rocha,Marketplace,Nordeste,4,1013.21,578.0,4052.84,1740.84
+955,2026-07-18,Teclado mecânico,Informática,Ana Souza,WhatsApp,Norte,1,387.57,179.44,387.57,208.13
+1392,2026-07-18,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Sudeste,4,115.72,53.84,462.88,247.52
+1510,2026-07-18,Teclado mecânico,Informática,Carla Mendes,Loja física,Centro-Oeste,3,379.15,171.07,1137.45,624.24
+1649,2026-07-18,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Centro-Oeste,5,1223.14,618.0,6115.7,3025.7
+1783,2026-07-18,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Nordeste,2,1034.18,678.78,2068.36,710.8
+219,2026-07-19,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Nordeste,2,740.32,416.77,1480.64,647.1
+315,2026-07-19,Mesa de escritório,Móveis,Ana Souza,Loja física,Centro-Oeste,3,759.59,432.47,2278.77,981.36
+495,2026-07-19,Caixa de som,Áudio,Ana Souza,WhatsApp,Sul,4,446.38,211.47,1785.52,939.64
+643,2026-07-19,Impressora,Informática,Carla Mendes,WhatsApp,Sudeste,3,1194.58,851.66,3583.74,1028.76
+766,2026-07-19,Caixa de som,Áudio,Bruno Lima,Loja física,Sul,3,462.33,213.96,1386.99,745.11
+812,2026-07-19,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Norte,2,1046.85,664.5,2093.7,764.7
+1230,2026-07-19,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Centro-Oeste,3,1180.54,644.56,3541.62,1607.94
+1363,2026-07-19,Caixa de som,Áudio,Elisa Prado,Loja física,Nordeste,3,383.4,215.15,1150.2,504.75
+276,2026-07-20,Headset,Áudio,Ana Souza,E-commerce,Nordeste,5,269.47,130.39,1347.35,695.4
+1145,2026-07-20,Notebook,Informática,Carla Mendes,E-commerce,Sul,1,3123.18,2111.32,3123.18,1011.86
+1780,2026-07-20,Headset,Áudio,Bruno Lima,WhatsApp,Sudeste,3,311.17,124.9,933.51,558.81
+1635,2026-07-21,Monitor 24pol,Informática,Bruno Lima,Marketplace,Norte,4,936.77,604.69,3747.08,1328.32
+78,2026-07-22,Cadeira gamer,Móveis,Ana Souza,E-commerce,Norte,4,999.61,659.31,3998.44,1361.2
+90,2026-07-22,Monitor 24pol,Informática,Diego Rocha,Marketplace,Sul,4,854.49,564.21,3417.96,1161.12
+334,2026-07-22,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Sudeste,4,121.28,57.57,485.12,254.84
+1619,2026-07-22,Teclado mecânico,Informática,Diego Rocha,Loja física,Sudeste,2,328.75,182.26,657.5,292.98
+1677,2026-07-22,Mouse sem fio,Informática,Bruno Lima,Marketplace,Centro-Oeste,5,117.22,55.13,586.1,310.45
+167,2026-07-23,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Sul,2,801.48,420.0,1602.96,762.96
+528,2026-07-23,Mouse sem fio,Informática,Diego Rocha,E-commerce,Sul,4,108.3,52.9,433.2,221.6
+637,2026-07-23,Suporte de notebook,Acessórios,Elisa Prado,E-commerce,Sul,1,94.95,34.45,94.95,60.5
+1283,2026-07-23,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Sudeste,1,792.1,428.44,792.1,363.66
+1310,2026-07-23,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,4,98.51,35.06,394.04,253.8
+1688,2026-07-23,Caixa de som,Áudio,Carla Mendes,E-commerce,Sul,1,417.41,211.61,417.41,205.8
+414,2026-07-24,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Sudeste,4,83.6,33.96,334.4,198.56
+427,2026-07-24,Impressora,Informática,Diego Rocha,WhatsApp,Sudeste,5,1179.24,792.23,5896.2,1935.05
+1709,2026-07-24,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Nordeste,2,885.37,446.91,1770.74,876.92
+775,2026-07-25,Suporte de notebook,Acessórios,Elisa Prado,Marketplace,Sudeste,3,80.19,36.32,240.57,131.61
+1475,2026-07-25,Caixa de som,Áudio,Elisa Prado,Loja física,Norte,4,378.3,202.46,1513.2,703.36
+1772,2026-07-25,Monitor 24pol,Informática,Diego Rocha,E-commerce,Sudeste,4,998.5,569.61,3994.0,1715.56
+10,2026-07-26,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Sudeste,4,80.69,33.58,322.76,188.44
+100,2026-07-26,Notebook,Informática,Elisa Prado,Marketplace,Nordeste,1,3013.39,2151.93,3013.39,861.46
+161,2026-07-26,Mouse sem fio,Informática,Elisa Prado,Marketplace,Norte,2,133.45,55.51,266.9,155.88
+239,2026-07-26,Teclado mecânico,Informática,Ana Souza,WhatsApp,Sul,5,332.06,177.48,1660.3,772.9
+1136,2026-07-26,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Norte,3,86.66,34.21,259.98,157.35
+629,2026-07-27,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Nordeste,1,109.89,56.44,109.89,53.45
+1176,2026-07-27,Headset,Áudio,Carla Mendes,Marketplace,Sul,2,270.78,128.96,541.56,283.64
+1217,2026-07-27,Cadeira gamer,Móveis,Ana Souza,Marketplace,Centro-Oeste,5,1215.73,662.74,6078.65,2764.95
+1342,2026-07-27,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Centro-Oeste,2,810.39,421.59,1620.78,777.6
+1608,2026-07-27,Monitor 24pol,Informática,Diego Rocha,Loja física,Norte,3,947.4,566.66,2842.2,1142.22
+1679,2026-07-27,Caixa de som,Áudio,Elisa Prado,Loja física,Centro-Oeste,5,445.71,206.91,2228.55,1194.0
+927,2026-07-28,Mouse sem fio,Informática,Bruno Lima,Loja física,Sul,1,126.66,55.64,126.66,71.02
+993,2026-07-28,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Centro-Oeste,3,106.98,56.12,320.94,152.58
+1737,2026-07-28,Impressora,Informática,Carla Mendes,Marketplace,Sudeste,1,1422.98,829.93,1422.98,593.05
+1785,2026-07-28,Caixa de som,Áudio,Carla Mendes,Marketplace,Nordeste,5,429.78,220.37,2148.9,1047.05
+34,2026-08-01,Teclado mecânico,Informática,Bruno Lima,E-commerce,Sul,4,373.23,181.95,1492.92,765.12
+255,2026-08-01,Monitor 24pol,Informática,Diego Rocha,Loja física,Sudeste,2,867.78,607.24,1735.56,521.08
+613,2026-08-01,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Sudeste,3,809.41,442.54,2428.23,1100.61
+1035,2026-08-01,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Nordeste,4,865.23,442.99,3460.92,1688.96
+1332,2026-08-01,Impressora,Informática,Elisa Prado,Marketplace,Sudeste,5,1294.16,833.13,6470.8,2305.15
+1573,2026-08-01,Mouse sem fio,Informática,Elisa Prado,E-commerce,Nordeste,3,108.33,57.03,324.99,153.9
+1618,2026-08-01,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Nordeste,1,80.88,34.06,80.88,46.82
+462,2026-08-02,Monitor 24pol,Informática,Carla Mendes,Loja física,Norte,2,906.22,581.19,1812.44,650.06
+609,2026-08-02,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Norte,4,86.86,35.45,347.44,205.64
+806,2026-08-02,Headset,Áudio,Ana Souza,WhatsApp,Sul,1,258.01,126.19,258.01,131.82
+952,2026-08-02,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Sul,5,92.05,36.15,460.25,279.5
+1113,2026-08-02,Impressora,Informática,Bruno Lima,Loja física,Centro-Oeste,5,1266.9,846.74,6334.5,2100.8
+1214,2026-08-02,Impressora,Informática,Bruno Lima,Marketplace,Sul,2,1154.02,813.91,2308.04,680.22
+1397,2026-08-02,Monitor 24pol,Informática,Elisa Prado,Loja física,Nordeste,1,1010.62,556.92,1010.62,453.7
+1551,2026-08-02,Notebook,Informática,Bruno Lima,Loja física,Sul,1,3187.13,2019.23,3187.13,1167.9
+409,2026-08-03,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Norte,3,1069.3,660.66,3207.9,1225.92
+897,2026-08-03,Cadeira gamer,Móveis,Carla Mendes,Loja física,Norte,5,1037.64,653.94,5188.2,1918.5
+1621,2026-08-03,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Sul,2,867.87,431.0,1735.74,873.74
+4,2026-08-05,Notebook,Informática,Elisa Prado,Marketplace,Norte,3,3137.9,2108.54,9413.7,3088.08
+240,2026-08-05,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Norte,2,1105.72,632.48,2211.44,946.48
+1029,2026-08-05,Monitor 24pol,Informática,Diego Rocha,Loja física,Sul,2,1061.52,580.3,2123.04,962.44
+1794,2026-08-05,Mesa de escritório,Móveis,Diego Rocha,Loja física,Nordeste,3,835.7,441.86,2507.1,1181.52
+650,2026-08-06,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Sul,1,91.58,36.71,91.58,54.87
+663,2026-08-06,Monitor 24pol,Informática,Diego Rocha,Loja física,Sul,2,988.67,576.13,1977.34,825.08
+994,2026-08-06,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sudeste,1,994.57,558.48,994.57,436.09
+1293,2026-08-06,Monitor 24pol,Informática,Ana Souza,Loja física,Centro-Oeste,4,936.8,567.68,3747.2,1476.48
+1406,2026-08-06,Caixa de som,Áudio,Ana Souza,Loja física,Nordeste,1,406.62,218.36,406.62,188.26
+195,2026-08-07,Impressora,Informática,Elisa Prado,Loja física,Nordeste,3,1279.78,813.64,3839.34,1398.42
+368,2026-08-07,Notebook,Informática,Elisa Prado,Marketplace,Sul,5,3413.02,2049.41,17065.1,6818.05
+723,2026-08-07,Mouse sem fio,Informática,Elisa Prado,E-commerce,Nordeste,3,123.76,55.52,371.28,204.72
+796,2026-08-07,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sudeste,1,348.42,177.88,348.42,170.54
+936,2026-08-07,Suporte de notebook,Acessórios,Ana Souza,Loja física,Sul,5,92.6,34.57,463.0,290.15
+1005,2026-08-07,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sul,1,908.61,580.8,908.61,327.81
+1084,2026-08-07,Monitor 24pol,Informática,Bruno Lima,E-commerce,Norte,4,837.12,581.21,3348.48,1023.64
+1414,2026-08-07,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Norte,1,704.74,424.66,704.74,280.08
+1465,2026-08-07,Impressora,Informática,Diego Rocha,WhatsApp,Nordeste,1,1429.18,822.69,1429.18,606.49
+1727,2026-08-07,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Nordeste,5,85.91,33.95,429.55,259.8
+294,2026-08-08,Caixa de som,Áudio,Carla Mendes,WhatsApp,Norte,4,437.67,219.28,1750.68,873.56
+523,2026-08-08,Mouse sem fio,Informática,Bruno Lima,Marketplace,Nordeste,1,107.47,52.33,107.47,55.14
+611,2026-08-08,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Sul,3,96.5,33.8,289.5,188.1
+1263,2026-08-08,Notebook,Informática,Ana Souza,Marketplace,Sudeste,3,3306.95,2201.8,9920.85,3315.45
+1288,2026-08-08,Monitor 24pol,Informática,Elisa Prado,E-commerce,Centro-Oeste,3,906.05,583.16,2718.15,968.67
+202,2026-08-09,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Norte,3,1016.78,619.73,3050.34,1191.15
+835,2026-08-09,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Sul,2,1089.79,630.97,2179.58,917.64
+1114,2026-08-09,Impressora,Informática,Bruno Lima,E-commerce,Norte,4,1373.76,810.26,5495.04,2254.0
+1255,2026-08-09,Headset,Áudio,Diego Rocha,Marketplace,Sul,3,280.6,125.65,841.8,464.85
+152,2026-08-10,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sul,2,925.28,584.95,1850.56,680.66
+353,2026-08-10,Headset,Áudio,Carla Mendes,Marketplace,Norte,2,285.83,125.37,571.66,320.92
+871,2026-08-10,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Sul,3,322.76,179.08,968.28,431.04
+1138,2026-08-10,Mouse sem fio,Informática,Ana Souza,Marketplace,Centro-Oeste,4,119.11,52.3,476.44,267.24
+1153,2026-08-10,Caixa de som,Áudio,Bruno Lima,WhatsApp,Norte,4,405.04,217.35,1620.16,750.76
+1305,2026-08-10,Caixa de som,Áudio,Diego Rocha,Marketplace,Centro-Oeste,1,378.0,213.5,378.0,164.5
+1315,2026-08-10,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Sudeste,4,84.72,34.3,338.88,201.68
+1463,2026-08-10,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Sul,5,813.74,439.25,4068.7,1872.45
+312,2026-08-11,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Norte,1,91.04,35.91,91.04,55.13
+362,2026-08-11,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sudeste,1,783.71,439.04,783.71,344.67
+431,2026-08-11,Impressora,Informática,Ana Souza,Marketplace,Nordeste,4,1220.74,825.61,4882.96,1580.52
+440,2026-08-11,Caixa de som,Áudio,Bruno Lima,Loja física,Nordeste,1,445.35,212.86,445.35,232.49
+566,2026-08-11,Headset,Áudio,Bruno Lima,Marketplace,Sul,1,248.48,132.92,248.48,115.56
+764,2026-08-11,Cadeira gamer,Móveis,Ana Souza,Loja física,Nordeste,1,1212.95,641.62,1212.95,571.33
+1585,2026-08-11,Impressora,Informática,Diego Rocha,WhatsApp,Nordeste,5,1290.33,823.91,6451.65,2332.1
+261,2026-08-12,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Nordeste,4,1039.33,568.61,4157.32,1882.88
+1112,2026-08-12,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Nordeste,3,997.2,586.04,2991.6,1233.48
+1314,2026-08-12,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Norte,4,817.3,448.97,3269.2,1473.32
+51,2026-08-13,Caixa de som,Áudio,Bruno Lima,Marketplace,Sul,5,400.62,204.02,2003.1,983.0
+220,2026-08-13,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Sudeste,5,97.71,34.11,488.55,318.0
+252,2026-08-13,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Centro-Oeste,1,95.98,34.43,95.98,61.55
+290,2026-08-13,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Nordeste,3,781.41,411.31,2344.23,1110.3
+295,2026-08-13,Mesa de escritório,Móveis,Ana Souza,Loja física,Norte,5,801.96,413.9,4009.8,1940.3
+542,2026-08-13,Impressora,Informática,Carla Mendes,WhatsApp,Sul,2,1225.45,825.09,2450.9,800.72
+551,2026-08-13,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Centro-Oeste,2,1041.22,564.48,2082.44,953.48
+949,2026-08-13,Cadeira gamer,Móveis,Elisa Prado,Loja física,Nordeste,5,1003.26,618.7,5016.3,1922.8
+1245,2026-08-13,Cadeira gamer,Móveis,Ana Souza,Marketplace,Sul,4,1208.99,644.4,4835.96,2258.36
+1364,2026-08-13,Impressora,Informática,Diego Rocha,Marketplace,Sudeste,2,1438.29,840.3,2876.58,1195.98
+1464,2026-08-13,Teclado mecânico,Informática,Elisa Prado,Loja física,Sudeste,4,385.06,186.9,1540.24,792.64
+140,2026-08-14,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Sul,5,761.82,414.25,3809.1,1737.85
+273,2026-08-14,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Centro-Oeste,5,1185.98,664.76,5929.9,2606.1
+327,2026-08-14,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sudeste,5,878.47,445.71,4392.35,2163.8
+483,2026-08-14,Caixa de som,Áudio,Elisa Prado,WhatsApp,Sul,4,467.29,217.99,1869.16,997.2
+671,2026-08-14,Mouse sem fio,Informática,Carla Mendes,Loja física,Sudeste,2,123.94,53.1,247.88,141.68
+926,2026-08-14,Headset,Áudio,Ana Souza,Marketplace,Norte,5,272.26,124.69,1361.3,737.85
+1538,2026-08-14,Monitor 24pol,Informática,Bruno Lima,WhatsApp,Sudeste,5,896.55,594.95,4482.75,1508.0
+79,2026-08-15,Caixa de som,Áudio,Bruno Lima,E-commerce,Sul,3,470.04,208.95,1410.12,783.27
+999,2026-08-15,Impressora,Informática,Bruno Lima,Loja física,Centro-Oeste,1,1160.52,784.94,1160.52,375.58
+1381,2026-08-15,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,5,1027.58,663.39,5137.9,1820.95
+1633,2026-08-15,Headset,Áudio,Ana Souza,WhatsApp,Centro-Oeste,5,309.36,135.13,1546.8,871.15
+391,2026-08-16,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Norte,5,746.48,414.61,3732.4,1659.35
+625,2026-08-16,Impressora,Informática,Ana Souza,Loja física,Nordeste,2,1358.77,791.84,2717.54,1133.86
+826,2026-08-16,Headset,Áudio,Ana Souza,Marketplace,Nordeste,2,249.43,127.97,498.86,242.92
+45,2026-08-17,Teclado mecânico,Informática,Carla Mendes,Loja física,Sul,5,349.55,176.89,1747.75,863.3
+607,2026-08-17,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Centro-Oeste,2,84.23,34.48,168.46,99.5
+688,2026-08-17,Notebook,Informática,Bruno Lima,E-commerce,Centro-Oeste,5,2885.13,2091.65,14425.65,3967.4
+714,2026-08-17,Caixa de som,Áudio,Carla Mendes,WhatsApp,Sul,4,372.28,215.32,1489.12,627.84
+1372,2026-08-17,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Nordeste,3,329.8,172.56,989.4,471.72
+1453,2026-08-17,Caixa de som,Áudio,Elisa Prado,E-commerce,Norte,3,432.07,211.05,1296.21,663.06
+218,2026-08-18,Caixa de som,Áudio,Elisa Prado,Marketplace,Norte,3,447.43,204.39,1342.29,729.12
+885,2026-08-18,Caixa de som,Áudio,Diego Rocha,Marketplace,Norte,2,370.5,209.54,741.0,321.92
+888,2026-08-18,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Sudeste,3,1096.42,672.65,3289.26,1271.31
+1061,2026-08-18,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Nordeste,5,1085.71,628.56,5428.55,2285.75
+1197,2026-08-18,Caixa de som,Áudio,Bruno Lima,WhatsApp,Sul,5,455.45,204.33,2277.25,1255.6
+1502,2026-08-18,Headset,Áudio,Elisa Prado,Marketplace,Sul,5,292.56,135.56,1462.8,785.0
+271,2026-08-19,Headset,Áudio,Carla Mendes,E-commerce,Nordeste,2,252.31,135.46,504.62,233.7
+348,2026-08-19,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Sul,2,100.63,33.37,201.26,134.52
+1284,2026-08-19,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Nordeste,5,106.77,57.03,533.85,248.7
+1718,2026-08-19,Headset,Áudio,Ana Souza,Loja física,Sudeste,2,298.27,126.48,596.54,343.58
+928,2026-08-20,Suporte de notebook,Acessórios,Carla Mendes,E-commerce,Nordeste,5,88.29,34.09,441.45,271.0
+1786,2026-08-20,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Centro-Oeste,1,86.45,35.78,86.45,50.67
+145,2026-08-21,Monitor 24pol,Informática,Elisa Prado,E-commerce,Norte,5,983.65,575.08,4918.25,2042.85
+329,2026-08-21,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sul,1,866.84,418.07,866.84,448.77
+534,2026-08-21,Teclado mecânico,Informática,Ana Souza,E-commerce,Centro-Oeste,5,383.82,182.58,1919.1,1006.2
+1056,2026-08-21,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Sul,2,1211.89,678.65,2423.78,1066.48
+1418,2026-08-21,Caixa de som,Áudio,Carla Mendes,WhatsApp,Sul,3,378.76,200.75,1136.28,534.03
+175,2026-08-22,Headset,Áudio,Ana Souza,WhatsApp,Centro-Oeste,2,306.51,127.76,613.02,357.5
+405,2026-08-22,Headset,Áudio,Diego Rocha,Loja física,Sudeste,3,283.62,133.5,850.86,450.36
+1050,2026-08-22,Mouse sem fio,Informática,Bruno Lima,Loja física,Nordeste,2,110.45,56.86,220.9,107.18
+576,2026-08-23,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Sul,1,334.54,185.73,334.54,148.81
+630,2026-08-23,Suporte de notebook,Acessórios,Ana Souza,WhatsApp,Nordeste,1,81.08,35.97,81.08,45.11
+695,2026-08-23,Mesa de escritório,Móveis,Ana Souza,Marketplace,Nordeste,2,723.24,431.2,1446.48,584.08
+165,2026-08-25,Teclado mecânico,Informática,Carla Mendes,E-commerce,Centro-Oeste,5,362.29,177.27,1811.45,925.1
+705,2026-08-25,Mesa de escritório,Móveis,Bruno Lima,Loja física,Sudeste,3,798.77,432.14,2396.31,1099.89
+882,2026-08-25,Headset,Áudio,Elisa Prado,WhatsApp,Centro-Oeste,2,256.9,130.36,513.8,253.08
+339,2026-08-26,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Nordeste,5,725.69,448.29,3628.45,1387.0
+782,2026-08-26,Notebook,Informática,Ana Souza,WhatsApp,Norte,4,2856.26,2020.66,11425.04,3342.4
+1096,2026-08-26,Notebook,Informática,Elisa Prado,E-commerce,Norte,3,3391.1,2002.94,10173.3,4164.48
+1452,2026-08-26,Impressora,Informática,Carla Mendes,Marketplace,Nordeste,5,1372.19,782.67,6860.95,2947.6
+392,2026-08-27,Monitor 24pol,Informática,Diego Rocha,E-commerce,Sudeste,3,890.41,561.0,2671.23,988.23
+502,2026-08-27,Notebook,Informática,Elisa Prado,Loja física,Sudeste,1,3201.9,2125.17,3201.9,1076.73
+762,2026-08-27,Caixa de som,Áudio,Carla Mendes,Marketplace,Centro-Oeste,4,385.16,210.84,1540.64,697.28
+777,2026-08-27,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Centro-Oeste,5,1073.47,675.16,5367.35,1991.55
+938,2026-08-27,Monitor 24pol,Informática,Diego Rocha,Loja física,Centro-Oeste,4,899.44,562.44,3597.76,1348.0
+1120,2026-08-27,Caixa de som,Áudio,Carla Mendes,E-commerce,Sudeste,4,419.26,199.6,1677.04,878.64
+1471,2026-08-27,Headset,Áudio,Carla Mendes,Loja física,Sudeste,4,310.03,134.19,1240.12,703.36
+333,2026-08-28,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Norte,4,93.88,36.05,375.52,231.32
+795,2026-08-28,Mouse sem fio,Informática,Ana Souza,E-commerce,Norte,4,112.98,53.67,451.92,237.24
+863,2026-08-28,Teclado mecânico,Informática,Diego Rocha,E-commerce,Sul,5,314.56,182.32,1572.8,661.2
+425,2026-09-01,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Sul,3,83.4,33.78,250.2,148.86
+1732,2026-09-01,Headset,Áudio,Carla Mendes,E-commerce,Centro-Oeste,1,251.76,127.69,251.76,124.07
+139,2026-09-02,Monitor 24pol,Informática,Carla Mendes,Loja física,Norte,1,848.4,583.89,848.4,264.51
+706,2026-09-02,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sudeste,5,132.5,57.6,662.5,374.5
+886,2026-09-02,Notebook,Informática,Diego Rocha,Marketplace,Sul,1,3176.2,2013.58,3176.2,1162.62
+959,2026-09-02,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Norte,3,1198.16,628.2,3594.48,1709.88
+1026,2026-09-02,Monitor 24pol,Informática,Diego Rocha,Marketplace,Sudeste,5,854.73,592.08,4273.65,1313.25
+1383,2026-09-02,Headset,Áudio,Elisa Prado,WhatsApp,Nordeste,5,256.92,135.89,1284.6,605.15
+1707,2026-09-02,Notebook,Informática,Bruno Lima,Marketplace,Sudeste,2,2914.32,2105.77,5828.64,1617.1
+1779,2026-09-02,Cadeira gamer,Móveis,Carla Mendes,Loja física,Sul,4,1099.14,668.42,4396.56,1722.88
+8,2026-09-03,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Centro-Oeste,1,1103.15,628.22,1103.15,474.93
+185,2026-09-03,Headset,Áudio,Diego Rocha,Loja física,Sudeste,3,256.67,127.44,770.01,387.69
+497,2026-09-03,Caixa de som,Áudio,Ana Souza,WhatsApp,Norte,2,450.24,218.17,900.48,464.14
+744,2026-09-03,Monitor 24pol,Informática,Diego Rocha,Marketplace,Norte,2,902.03,607.19,1804.06,589.68
+992,2026-09-03,Mesa de escritório,Móveis,Carla Mendes,Loja física,Sudeste,3,795.87,411.05,2387.61,1154.46
+1019,2026-09-03,Mouse sem fio,Informática,Carla Mendes,Marketplace,Nordeste,4,127.89,57.0,511.56,283.56
+1111,2026-09-03,Notebook,Informática,Ana Souza,WhatsApp,Sudeste,1,3268.67,2110.86,3268.67,1157.81
+1202,2026-09-03,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Norte,2,828.79,441.03,1657.58,775.52
+1316,2026-09-03,Mesa de escritório,Móveis,Ana Souza,Loja física,Sudeste,5,805.54,440.02,4027.7,1827.6
+35,2026-09-04,Caixa de som,Áudio,Elisa Prado,WhatsApp,Sudeste,5,375.82,213.83,1879.1,809.95
+148,2026-09-04,Monitor 24pol,Informática,Carla Mendes,Loja física,Nordeste,3,1039.21,604.66,3117.63,1303.65
+258,2026-09-04,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Sudeste,1,818.1,449.61,818.1,368.49
+436,2026-09-04,Mouse sem fio,Informática,Bruno Lima,Marketplace,Nordeste,1,111.79,56.5,111.79,55.29
+484,2026-09-04,Mesa de escritório,Móveis,Ana Souza,Loja física,Centro-Oeste,4,735.79,441.16,2943.16,1178.52
+1107,2026-09-04,Impressora,Informática,Bruno Lima,E-commerce,Sul,5,1250.86,796.13,6254.3,2273.65
+1420,2026-09-04,Notebook,Informática,Diego Rocha,E-commerce,Norte,5,3196.11,2052.89,15980.55,5716.1
+259,2026-09-05,Caixa de som,Áudio,Carla Mendes,WhatsApp,Norte,4,382.09,202.26,1528.36,719.32
+675,2026-09-05,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Sudeste,5,973.91,645.43,4869.55,1642.4
+874,2026-09-05,Cadeira gamer,Móveis,Elisa Prado,Loja física,Sudeste,3,1053.02,643.99,3159.06,1227.09
+1428,2026-09-05,Headset,Áudio,Carla Mendes,Loja física,Sudeste,3,258.5,131.82,775.5,380.04
+1489,2026-09-05,Impressora,Informática,Bruno Lima,Marketplace,Sul,2,1354.25,812.27,2708.5,1083.96
+303,2026-09-06,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Centro-Oeste,5,1189.62,654.56,5948.1,2675.3
+522,2026-09-06,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Nordeste,1,1005.93,623.81,1005.93,382.12
+556,2026-09-06,Cadeira gamer,Móveis,Elisa Prado,Loja física,Sul,1,1126.7,672.73,1126.7,453.97
+567,2026-09-06,Caixa de som,Áudio,Carla Mendes,E-commerce,Sul,2,469.01,220.4,938.02,497.22
+768,2026-09-06,Notebook,Informática,Diego Rocha,Loja física,Sudeste,1,2950.01,2010.96,2950.01,939.05
+1275,2026-09-06,Teclado mecânico,Informática,Carla Mendes,Marketplace,Centro-Oeste,4,374.81,187.94,1499.24,747.48
+345,2026-09-07,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Centro-Oeste,2,96.89,35.8,193.78,122.18
+1171,2026-09-07,Headset,Áudio,Bruno Lima,WhatsApp,Centro-Oeste,5,305.35,132.88,1526.75,862.35
+1368,2026-09-07,Caixa de som,Áudio,Diego Rocha,WhatsApp,Centro-Oeste,4,457.71,215.54,1830.84,968.68
+1527,2026-09-07,Notebook,Informática,Bruno Lima,Marketplace,Norte,4,3563.21,2172.97,14252.84,5560.96
+1730,2026-09-07,Caixa de som,Áudio,Bruno Lima,WhatsApp,Nordeste,1,445.7,211.99,445.7,233.71
+1746,2026-09-07,Headset,Áudio,Elisa Prado,Loja física,Sul,1,287.93,134.06,287.93,153.87
+214,2026-09-08,Headset,Áudio,Carla Mendes,Marketplace,Centro-Oeste,4,265.44,123.52,1061.76,567.68
+286,2026-09-08,Notebook,Informática,Bruno Lima,Marketplace,Sudeste,2,2849.78,2190.47,5699.56,1318.62
+801,2026-09-08,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Centro-Oeste,3,116.41,54.53,349.23,185.64
+1190,2026-09-08,Monitor 24pol,Informática,Bruno Lima,Loja física,Norte,3,860.99,585.58,2582.97,826.23
+1191,2026-09-08,Caixa de som,Áudio,Carla Mendes,Marketplace,Centro-Oeste,2,418.32,211.26,836.64,414.12
+1205,2026-09-08,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Nordeste,1,787.31,413.03,787.31,374.28
+1791,2026-09-08,Mouse sem fio,Informática,Bruno Lima,Loja física,Sul,3,132.18,57.49,396.54,224.07
+475,2026-09-09,Headset,Áudio,Elisa Prado,Marketplace,Norte,1,298.25,131.36,298.25,166.89
+548,2026-09-09,Mouse sem fio,Informática,Carla Mendes,E-commerce,Centro-Oeste,5,116.6,56.98,583.0,298.1
+1665,2026-09-09,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Nordeste,1,824.02,450.65,824.02,373.37
+126,2026-09-10,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Norte,5,1033.8,642.8,5169.0,1955.0
+328,2026-09-10,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Nordeste,5,813.66,449.47,4068.3,1820.95
+1650,2026-09-10,Monitor 24pol,Informática,Diego Rocha,Marketplace,Sul,1,871.58,556.95,871.58,314.63
+354,2026-09-11,Impressora,Informática,Ana Souza,E-commerce,Nordeste,1,1431.42,826.83,1431.42,604.59
+361,2026-09-11,Mouse sem fio,Informática,Diego Rocha,Loja física,Sudeste,4,134.05,54.45,536.2,318.4
+1015,2026-09-11,Headset,Áudio,Carla Mendes,WhatsApp,Centro-Oeste,3,261.43,131.09,784.29,391.02
+1055,2026-09-11,Mesa de escritório,Móveis,Carla Mendes,Loja física,Nordeste,1,851.39,433.15,851.39,418.24
+1121,2026-09-11,Headset,Áudio,Elisa Prado,Marketplace,Centro-Oeste,3,274.63,130.55,823.89,432.24
+1340,2026-09-11,Headset,Áudio,Carla Mendes,WhatsApp,Norte,4,275.57,127.89,1102.28,590.72
+163,2026-09-12,Mouse sem fio,Informática,Ana Souza,WhatsApp,Sudeste,1,117.16,54.42,117.16,62.74
+320,2026-09-12,Teclado mecânico,Informática,Carla Mendes,Marketplace,Sul,3,327.34,173.45,982.02,461.67
+370,2026-09-12,Monitor 24pol,Informática,Ana Souza,Loja física,Sudeste,4,940.9,569.78,3763.6,1484.48
+865,2026-09-12,Headset,Áudio,Bruno Lima,Marketplace,Nordeste,5,266.36,124.81,1331.8,707.75
+894,2026-09-12,Notebook,Informática,Carla Mendes,Marketplace,Nordeste,4,3275.01,2018.59,13100.04,5025.68
+1706,2026-09-12,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sudeste,4,386.05,173.42,1544.2,850.52
+57,2026-09-13,Headset,Áudio,Ana Souza,E-commerce,Norte,1,266.54,131.69,266.54,134.85
+135,2026-09-13,Impressora,Informática,Elisa Prado,E-commerce,Nordeste,3,1226.6,860.22,3679.8,1099.14
+151,2026-09-13,Mesa de escritório,Móveis,Ana Souza,Loja física,Centro-Oeste,5,794.14,444.61,3970.7,1747.65
+172,2026-09-13,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Sul,1,1163.61,676.52,1163.61,487.09
+323,2026-09-13,Caixa de som,Áudio,Diego Rocha,E-commerce,Sul,1,468.29,217.36,468.29,250.93
+360,2026-09-13,Notebook,Informática,Ana Souza,WhatsApp,Sudeste,5,3337.44,2065.93,16687.2,6357.55
+1233,2026-09-13,Mouse sem fio,Informática,Ana Souza,E-commerce,Centro-Oeste,3,124.97,57.04,374.91,203.79
+1629,2026-09-13,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Sul,2,80.56,36.72,161.12,87.68
+557,2026-09-14,Notebook,Informática,Ana Souza,E-commerce,Sudeste,5,3025.23,2009.71,15126.15,5077.6
+631,2026-09-14,Mouse sem fio,Informática,Ana Souza,WhatsApp,Nordeste,4,131.02,56.7,524.08,297.28
+771,2026-09-14,Notebook,Informática,Ana Souza,Loja física,Sudeste,2,2986.12,2202.21,5972.24,1567.82
+1022,2026-09-14,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Nordeste,2,1080.15,626.97,2160.3,906.36
+1306,2026-09-14,Monitor 24pol,Informática,Bruno Lima,WhatsApp,Norte,1,916.19,584.96,916.19,331.23
+1350,2026-09-14,Monitor 24pol,Informática,Carla Mendes,Marketplace,Nordeste,5,885.5,554.92,4427.5,1652.9
+1424,2026-09-14,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Sudeste,2,930.24,585.33,1860.48,689.82
+503,2026-09-15,Impressora,Informática,Bruno Lima,Loja física,Sul,4,1353.26,824.91,5413.04,2113.4
+605,2026-09-15,Teclado mecânico,Informática,Ana Souza,Marketplace,Sul,1,319.97,181.62,319.97,138.35
+640,2026-09-15,Impressora,Informática,Carla Mendes,Loja física,Centro-Oeste,2,1174.68,853.93,2349.36,641.5
+873,2026-09-15,Mesa de escritório,Móveis,Elisa Prado,Loja física,Norte,1,850.93,431.54,850.93,419.39
+1373,2026-09-15,Headset,Áudio,Bruno Lima,WhatsApp,Centro-Oeste,2,308.7,127.95,617.4,361.5
+1567,2026-09-15,Teclado mecânico,Informática,Carla Mendes,E-commerce,Sul,5,345.04,177.82,1725.2,836.1
+20,2026-09-16,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Centro-Oeste,1,726.15,429.49,726.15,296.66
+589,2026-09-16,Mouse sem fio,Informática,Diego Rocha,Marketplace,Centro-Oeste,1,111.32,54.79,111.32,56.53
+641,2026-09-16,Monitor 24pol,Informática,Bruno Lima,Loja física,Norte,5,1055.34,604.55,5276.7,2253.95
+717,2026-09-16,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Centro-Oeste,3,776.36,433.38,2329.08,1028.94
+844,2026-09-16,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Centro-Oeste,5,1167.81,654.72,5839.05,2565.45
+96,2026-09-17,Teclado mecânico,Informática,Diego Rocha,Marketplace,Nordeste,4,310.68,182.96,1242.72,510.88
+278,2026-09-17,Headset,Áudio,Bruno Lima,WhatsApp,Sul,3,301.25,126.2,903.75,525.15
+325,2026-09-17,Mouse sem fio,Informática,Ana Souza,E-commerce,Sul,4,131.25,52.59,525.0,314.64
+914,2026-09-17,Mouse sem fio,Informática,Bruno Lima,E-commerce,Nordeste,4,111.01,57.66,444.04,213.4
+942,2026-09-17,Mouse sem fio,Informática,Elisa Prado,Loja física,Sudeste,1,106.37,52.77,106.37,53.6
+1064,2026-09-17,Headset,Áudio,Diego Rocha,E-commerce,Nordeste,5,282.58,135.88,1412.9,733.5
+1137,2026-09-17,Notebook,Informática,Carla Mendes,E-commerce,Sul,5,2998.8,2007.68,14994.0,4955.6
+1188,2026-09-17,Caixa de som,Áudio,Diego Rocha,Marketplace,Centro-Oeste,5,435.72,209.93,2178.6,1128.95
+1777,2026-09-17,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Nordeste,1,92.56,35.54,92.56,57.02
+424,2026-09-18,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Sudeste,1,1021.15,648.08,1021.15,373.07
+729,2026-09-18,Headset,Áudio,Elisa Prado,WhatsApp,Centro-Oeste,4,261.44,128.93,1045.76,530.04
+1036,2026-09-18,Headset,Áudio,Ana Souza,E-commerce,Centro-Oeste,5,305.11,123.91,1525.55,906.0
+1446,2026-09-18,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Nordeste,1,963.98,583.97,963.98,380.01
+1542,2026-09-18,Caixa de som,Áudio,Diego Rocha,WhatsApp,Norte,4,392.71,206.73,1570.84,743.92
+1568,2026-09-18,Mouse sem fio,Informática,Diego Rocha,Loja física,Nordeste,3,123.95,55.9,371.85,204.15
+1599,2026-09-18,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Centro-Oeste,5,845.93,445.73,4229.65,2001.0
+1697,2026-09-18,Cadeira gamer,Móveis,Carla Mendes,Loja física,Nordeste,4,1130.8,634.95,4523.2,1983.4
+1775,2026-09-18,Caixa de som,Áudio,Bruno Lima,E-commerce,Centro-Oeste,4,434.08,205.88,1736.32,912.8
+487,2026-09-19,Mesa de escritório,Móveis,Ana Souza,E-commerce,Nordeste,3,894.36,421.65,2683.08,1418.13
+778,2026-09-19,Impressora,Informática,Elisa Prado,Loja física,Nordeste,2,1338.47,818.2,2676.94,1040.54
+902,2026-09-19,Headset,Áudio,Elisa Prado,Loja física,Sul,2,252.11,136.23,504.22,231.76
+27,2026-09-20,Caixa de som,Áudio,Ana Souza,Loja física,Centro-Oeste,1,417.93,213.21,417.93,204.72
+279,2026-09-20,Notebook,Informática,Ana Souza,WhatsApp,Sudeste,1,3087.25,2203.69,3087.25,883.56
+978,2026-09-20,Mouse sem fio,Informática,Carla Mendes,Marketplace,Norte,1,106.35,57.11,106.35,49.24
+997,2026-09-20,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sudeste,3,114.09,56.72,342.27,172.11
+1030,2026-09-20,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sudeste,1,1061.97,589.29,1061.97,472.68
+1435,2026-09-20,Teclado mecânico,Informática,Elisa Prado,E-commerce,Nordeste,3,319.75,185.92,959.25,401.49
+1614,2026-09-20,Headset,Áudio,Carla Mendes,Marketplace,Centro-Oeste,3,294.19,123.96,882.57,510.69
+61,2026-09-21,Notebook,Informática,Ana Souza,WhatsApp,Sudeste,5,3338.75,2097.75,16693.75,6205.0
+349,2026-09-21,Headset,Áudio,Bruno Lima,E-commerce,Sudeste,1,270.79,127.16,270.79,143.63
+887,2026-09-21,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Norte,1,1085.41,652.54,1085.41,432.87
+940,2026-09-21,Teclado mecânico,Informática,Bruno Lima,WhatsApp,Norte,2,352.07,186.36,704.14,331.42
+1100,2026-09-21,Teclado mecânico,Informática,Ana Souza,E-commerce,Norte,5,346.45,188.86,1732.25,787.95
+1290,2026-09-21,Headset,Áudio,Bruno Lima,Loja física,Norte,3,262.29,132.16,786.87,390.39
+1624,2026-09-21,Teclado mecânico,Informática,Ana Souza,Loja física,Centro-Oeste,1,358.13,181.49,358.13,176.64
+378,2026-09-22,Mesa de escritório,Móveis,Ana Souza,E-commerce,Sul,4,873.33,450.62,3493.32,1690.84
+860,2026-09-22,Teclado mecânico,Informática,Diego Rocha,E-commerce,Sudeste,5,330.28,183.13,1651.4,735.75
+1563,2026-09-22,Caixa de som,Áudio,Elisa Prado,Marketplace,Norte,4,397.45,205.77,1589.8,766.72
+1638,2026-09-22,Monitor 24pol,Informática,Ana Souza,E-commerce,Sudeste,4,912.49,603.54,3649.96,1235.8
+1698,2026-09-22,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Sudeste,4,924.08,593.38,3696.32,1322.8
+65,2026-09-23,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,3,1131.98,626.17,3395.94,1517.43
+87,2026-09-23,Impressora,Informática,Elisa Prado,E-commerce,Centro-Oeste,1,1175.03,803.63,1175.03,371.4
+113,2026-09-23,Mouse sem fio,Informática,Carla Mendes,E-commerce,Sudeste,5,115.67,52.46,578.35,316.05
+200,2026-09-23,Teclado mecânico,Informática,Ana Souza,WhatsApp,Sul,5,381.61,172.49,1908.05,1045.6
+421,2026-09-23,Monitor 24pol,Informática,Bruno Lima,WhatsApp,Nordeste,1,881.18,559.64,881.18,321.54
+619,2026-09-23,Mouse sem fio,Informática,Ana Souza,Loja física,Sudeste,2,122.79,57.62,245.58,130.34
+652,2026-09-23,Mouse sem fio,Informática,Carla Mendes,E-commerce,Centro-Oeste,4,108.78,56.35,435.12,209.72
+697,2026-09-23,Mouse sem fio,Informática,Elisa Prado,Marketplace,Sul,3,129.89,54.26,389.67,226.89
+879,2026-09-23,Cadeira gamer,Móveis,Ana Souza,Marketplace,Norte,2,1141.42,645.49,2282.84,991.86
+1033,2026-09-23,Caixa de som,Áudio,Ana Souza,WhatsApp,Nordeste,4,465.41,205.7,1861.64,1038.84
+1070,2026-09-23,Mouse sem fio,Informática,Diego Rocha,E-commerce,Sul,3,112.16,57.0,336.48,165.48
+1493,2026-09-23,Impressora,Informática,Elisa Prado,E-commerce,Centro-Oeste,4,1451.85,809.13,5807.4,2570.88
+1545,2026-09-23,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Sul,3,95.82,33.78,287.46,186.12
+347,2026-09-24,Notebook,Informática,Elisa Prado,Marketplace,Nordeste,2,3025.41,2052.4,6050.82,1946.02
+498,2026-09-24,Monitor 24pol,Informática,Bruno Lima,Loja física,Sudeste,1,891.32,603.66,891.32,287.66
+797,2026-09-24,Impressora,Informática,Carla Mendes,WhatsApp,Norte,1,1432.05,833.13,1432.05,598.92
+1098,2026-09-24,Notebook,Informática,Ana Souza,E-commerce,Nordeste,3,2937.87,2108.07,8813.61,2489.4
+1186,2026-09-24,Headset,Áudio,Carla Mendes,Loja física,Nordeste,1,255.4,124.12,255.4,131.28
+1547,2026-09-24,Teclado mecânico,Informática,Carla Mendes,Loja física,Norte,5,387.29,175.09,1936.45,1061.0
+229,2026-09-25,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Nordeste,1,89.37,34.55,89.37,54.82
+692,2026-09-25,Suporte de notebook,Acessórios,Diego Rocha,E-commerce,Sudeste,5,97.39,35.17,486.95,311.1
+1346,2026-09-25,Impressora,Informática,Carla Mendes,E-commerce,Centro-Oeste,5,1266.55,786.0,6332.75,2402.75
+1627,2026-09-25,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Centro-Oeste,5,365.58,185.07,1827.9,902.55
+221,2026-09-26,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Norte,1,733.98,434.18,733.98,299.8
+599,2026-09-26,Teclado mecânico,Informática,Carla Mendes,Marketplace,Sul,1,343.6,181.84,343.6,161.76
+1339,2026-09-26,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,5,91.97,35.38,459.85,282.95
+1675,2026-09-26,Mouse sem fio,Informática,Bruno Lima,Marketplace,Centro-Oeste,4,132.91,56.01,531.64,307.6
+33,2026-09-27,Caixa de som,Áudio,Elisa Prado,E-commerce,Norte,5,412.0,218.77,2060.0,966.15
+215,2026-09-27,Teclado mecânico,Informática,Elisa Prado,E-commerce,Nordeste,1,332.24,173.53,332.24,158.71
+591,2026-09-27,Mouse sem fio,Informática,Ana Souza,E-commerce,Sul,5,107.57,54.7,537.85,264.35
+638,2026-09-27,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Sul,5,113.1,53.15,565.5,299.75
+1273,2026-09-27,Headset,Áudio,Diego Rocha,Loja física,Centro-Oeste,5,262.77,130.85,1313.85,659.6
+1793,2026-09-27,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Nordeste,1,339.86,178.81,339.86,161.05
+496,2026-09-28,Headset,Áudio,Diego Rocha,E-commerce,Sudeste,2,294.57,129.6,589.14,329.94
+912,2026-09-28,Impressora,Informática,Carla Mendes,Loja física,Sudeste,2,1207.45,807.33,2414.9,800.24
+340,2026-10-01,Monitor 24pol,Informática,Diego Rocha,Loja física,Sudeste,5,936.29,596.89,4681.45,1697.0
+536,2026-10-01,Teclado mecânico,Informática,Diego Rocha,E-commerce,Sudeste,5,346.51,184.03,1732.55,812.4
+538,2026-10-01,Notebook,Informática,Diego Rocha,Marketplace,Norte,3,3544.37,2043.95,10633.11,4501.26
+969,2026-10-01,Monitor 24pol,Informática,Ana Souza,Loja física,Sudeste,5,866.58,595.56,4332.9,1355.1
+1148,2026-10-01,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Nordeste,3,1011.15,658.98,3033.45,1056.51
+450,2026-10-02,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sul,4,1023.63,561.68,4094.52,1847.8
+569,2026-10-02,Impressora,Informática,Carla Mendes,E-commerce,Sul,5,1242.44,803.06,6212.2,2196.9
+586,2026-10-02,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Norte,3,876.01,415.92,2628.03,1380.27
+848,2026-10-02,Caixa de som,Áudio,Carla Mendes,WhatsApp,Centro-Oeste,2,453.92,204.56,907.84,498.72
+1469,2026-10-02,Monitor 24pol,Informática,Carla Mendes,Loja física,Centro-Oeste,3,1032.52,578.46,3097.56,1362.18
+1620,2026-10-02,Impressora,Informática,Elisa Prado,Marketplace,Norte,5,1235.21,817.08,6176.05,2090.65
+850,2026-10-03,Headset,Áudio,Elisa Prado,E-commerce,Sudeste,4,291.13,129.66,1164.52,645.88
+985,2026-10-03,Mouse sem fio,Informática,Ana Souza,Marketplace,Centro-Oeste,5,127.94,53.31,639.7,373.15
+1741,2026-10-03,Caixa de som,Áudio,Diego Rocha,Loja física,Sul,1,464.6,210.71,464.6,253.89
+48,2026-10-04,Impressora,Informática,Carla Mendes,Marketplace,Norte,2,1225.71,793.85,2451.42,863.72
+206,2026-10-04,Notebook,Informática,Diego Rocha,Loja física,Nordeste,1,2983.61,2020.48,2983.61,963.13
+249,2026-10-04,Monitor 24pol,Informática,Ana Souza,Marketplace,Sudeste,3,1034.25,592.59,3102.75,1324.98
+648,2026-10-04,Mouse sem fio,Informática,Ana Souza,Marketplace,Sudeste,2,125.13,56.17,250.26,137.92
+698,2026-10-04,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Centro-Oeste,3,734.99,409.47,2204.97,976.56
+719,2026-10-04,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Sudeste,4,1183.21,645.88,4732.84,2149.32
+752,2026-10-04,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Sudeste,3,363.5,172.88,1090.5,571.86
+788,2026-10-04,Notebook,Informática,Carla Mendes,Marketplace,Sudeste,2,3413.82,2155.93,6827.64,2515.78
+967,2026-10-04,Mesa de escritório,Móveis,Carla Mendes,Loja física,Nordeste,4,724.38,410.75,2897.52,1254.52
+1068,2026-10-04,Mesa de escritório,Móveis,Ana Souza,Loja física,Sul,1,704.91,419.88,704.91,285.03
+1512,2026-10-04,Mouse sem fio,Informática,Carla Mendes,E-commerce,Norte,3,125.94,52.45,377.82,220.47
+1716,2026-10-04,Mouse sem fio,Informática,Ana Souza,E-commerce,Centro-Oeste,3,133.51,52.59,400.53,242.76
+31,2026-10-05,Impressora,Informática,Bruno Lima,Loja física,Nordeste,4,1451.8,794.97,5807.2,2627.32
+358,2026-10-05,Monitor 24pol,Informática,Elisa Prado,Marketplace,Sul,5,847.08,555.26,4235.4,1459.1
+418,2026-10-05,Caixa de som,Áudio,Bruno Lima,WhatsApp,Nordeste,1,462.72,202.3,462.72,260.42
+454,2026-10-05,Impressora,Informática,Elisa Prado,Marketplace,Centro-Oeste,3,1351.89,785.22,4055.67,1700.01
+457,2026-10-05,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Sul,5,1165.95,619.78,5829.75,2730.85
+524,2026-10-05,Impressora,Informática,Carla Mendes,E-commerce,Norte,3,1389.85,799.63,4169.55,1770.66
+990,2026-10-05,Impressora,Informática,Carla Mendes,E-commerce,Centro-Oeste,4,1312.62,799.96,5250.48,2050.64
+1092,2026-10-05,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sudeste,1,1056.38,588.89,1056.38,467.49
+1159,2026-10-05,Headset,Áudio,Carla Mendes,E-commerce,Sul,4,287.43,134.99,1149.72,609.76
+1333,2026-10-05,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Sudeste,1,313.77,171.59,313.77,142.18
+1351,2026-10-05,Caixa de som,Áudio,Ana Souza,Marketplace,Centro-Oeste,1,433.01,204.39,433.01,228.62
+1710,2026-10-05,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Centro-Oeste,5,791.93,412.16,3959.65,1898.85
+29,2026-10-06,Mouse sem fio,Informática,Diego Rocha,E-commerce,Norte,2,106.39,55.5,212.78,101.78
+123,2026-10-06,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Sul,2,92.61,35.4,185.22,114.42
+166,2026-10-06,Impressora,Informática,Elisa Prado,E-commerce,Sul,4,1280.9,842.42,5123.6,1753.92
+1187,2026-10-06,Teclado mecânico,Informática,Ana Souza,Marketplace,Sudeste,4,342.4,172.0,1369.6,681.6
+1312,2026-10-06,Monitor 24pol,Informática,Elisa Prado,E-commerce,Centro-Oeste,5,910.61,569.41,4553.05,1706.0
+1441,2026-10-06,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sul,3,708.08,414.39,2124.24,881.07
+1459,2026-10-06,Suporte de notebook,Acessórios,Ana Souza,Marketplace,Nordeste,4,80.39,36.21,321.56,176.72
+1529,2026-10-06,Mesa de escritório,Móveis,Diego Rocha,Loja física,Sul,3,884.9,442.91,2654.7,1325.97
+1577,2026-10-06,Caixa de som,Áudio,Bruno Lima,E-commerce,Norte,2,401.06,201.48,802.12,399.16
+1672,2026-10-06,Caixa de som,Áudio,Diego Rocha,Loja física,Sudeste,1,401.96,200.75,401.96,201.21
+1678,2026-10-06,Impressora,Informática,Ana Souza,E-commerce,Sudeste,2,1358.34,859.9,2716.68,996.88
+1733,2026-10-06,Headset,Áudio,Carla Mendes,Loja física,Sul,2,292.61,125.31,585.22,334.6
+63,2026-10-07,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Sudeste,2,1004.68,607.59,2009.36,794.18
+539,2026-10-07,Caixa de som,Áudio,Diego Rocha,E-commerce,Nordeste,5,460.93,203.54,2304.65,1286.95
+626,2026-10-07,Headset,Áudio,Carla Mendes,WhatsApp,Norte,5,271.97,132.12,1359.85,699.25
+1292,2026-10-07,Impressora,Informática,Elisa Prado,Marketplace,Centro-Oeste,3,1279.44,854.99,3838.32,1273.35
+1738,2026-10-07,Mesa de escritório,Móveis,Bruno Lima,Loja física,Sul,4,860.37,448.33,3441.48,1648.16
+1762,2026-10-07,Monitor 24pol,Informática,Diego Rocha,Loja física,Sul,1,873.56,569.9,873.56,303.66
+143,2026-10-08,Impressora,Informática,Elisa Prado,Loja física,Centro-Oeste,2,1425.89,782.61,2851.78,1286.56
+305,2026-10-08,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Centro-Oeste,1,80.0,34.36,80.0,45.64
+824,2026-10-08,Suporte de notebook,Acessórios,Elisa Prado,E-commerce,Sul,2,98.36,33.37,196.72,129.98
+1140,2026-10-08,Caixa de som,Áudio,Diego Rocha,Marketplace,Sul,3,403.47,200.8,1210.41,608.01
+38,2026-10-09,Monitor 24pol,Informática,Diego Rocha,E-commerce,Centro-Oeste,5,1039.55,562.75,5197.75,2384.0
+521,2026-10-09,Mesa de escritório,Móveis,Ana Souza,E-commerce,Norte,5,705.88,416.67,3529.4,1446.05
+602,2026-10-09,Suporte de notebook,Acessórios,Ana Souza,WhatsApp,Sudeste,4,99.18,33.43,396.72,263.0
+679,2026-10-09,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Norte,5,715.69,424.01,3578.45,1458.4
+1640,2026-10-09,Headset,Áudio,Carla Mendes,Marketplace,Nordeste,2,261.6,132.19,523.2,258.82
+11,2026-10-10,Notebook,Informática,Carla Mendes,WhatsApp,Nordeste,5,3578.7,2167.6,17893.5,7055.5
+269,2026-10-10,Caixa de som,Áudio,Elisa Prado,WhatsApp,Nordeste,3,399.13,207.7,1197.39,574.29
+400,2026-10-10,Notebook,Informática,Carla Mendes,Marketplace,Sul,4,3146.98,2122.56,12587.92,4097.68
+410,2026-10-10,Headset,Áudio,Diego Rocha,Marketplace,Nordeste,3,263.1,128.44,789.3,403.98
+1082,2026-10-10,Teclado mecânico,Informática,Bruno Lima,WhatsApp,Norte,4,327.44,179.58,1309.76,591.44
+1393,2026-10-11,Impressora,Informática,Ana Souza,WhatsApp,Nordeste,2,1330.47,800.78,2660.94,1059.38
+876,2026-10-12,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Sudeste,3,1058.63,627.49,3175.89,1293.42
+878,2026-10-12,Headset,Áudio,Carla Mendes,E-commerce,Sudeste,5,283.71,128.21,1418.55,777.5
+1180,2026-10-12,Suporte de notebook,Acessórios,Ana Souza,Loja física,Norte,2,95.39,34.56,190.78,121.66
+1189,2026-10-12,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Nordeste,3,86.46,36.29,259.38,150.51
+1714,2026-10-12,Teclado mecânico,Informática,Elisa Prado,Marketplace,Sul,3,322.9,174.46,968.7,445.32
+198,2026-10-13,Headset,Áudio,Ana Souza,Loja física,Sudeste,5,284.98,128.68,1424.9,781.5
+1261,2026-10-13,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Centro-Oeste,4,79.25,33.7,317.0,182.2
+71,2026-10-14,Cadeira gamer,Móveis,Carla Mendes,Loja física,Nordeste,3,1067.29,625.36,3201.87,1325.79
+981,2026-10-14,Impressora,Informática,Ana Souza,WhatsApp,Sudeste,4,1149.55,807.85,4598.2,1366.8
+1259,2026-10-14,Headset,Áudio,Bruno Lima,Marketplace,Norte,5,280.04,124.09,1400.2,779.75
+1270,2026-10-14,Mouse sem fio,Informática,Bruno Lima,Marketplace,Nordeste,4,108.95,52.84,435.8,224.44
+1400,2026-10-14,Suporte de notebook,Acessórios,Diego Rocha,E-commerce,Sul,3,80.32,35.77,240.96,133.65
+1403,2026-10-14,Monitor 24pol,Informática,Elisa Prado,E-commerce,Sul,2,868.37,600.37,1736.74,536.0
+147,2026-10-15,Headset,Áudio,Bruno Lima,Loja física,Nordeste,1,296.25,129.38,296.25,166.87
+208,2026-10-15,Impressora,Informática,Ana Souza,Loja física,Sudeste,3,1429.02,783.32,4287.06,1937.1
+251,2026-10-15,Teclado mecânico,Informática,Diego Rocha,WhatsApp,Norte,4,321.8,185.87,1287.2,543.72
+388,2026-10-15,Impressora,Informática,Diego Rocha,Marketplace,Norte,5,1144.29,840.19,5721.45,1520.5
+1063,2026-10-15,Impressora,Informática,Carla Mendes,E-commerce,Norte,4,1425.39,844.87,5701.56,2322.08
+1246,2026-10-15,Cadeira gamer,Móveis,Bruno Lima,Loja física,Centro-Oeste,4,1085.01,673.3,4340.04,1646.84
+1574,2026-10-15,Caixa de som,Áudio,Elisa Prado,E-commerce,Sul,1,448.08,214.84,448.08,233.24
+216,2026-10-16,Impressora,Informática,Diego Rocha,WhatsApp,Sul,3,1310.78,823.28,3932.34,1462.5
+407,2026-10-16,Monitor 24pol,Informática,Elisa Prado,E-commerce,Centro-Oeste,1,961.49,594.38,961.49,367.11
+825,2026-10-16,Impressora,Informática,Ana Souza,E-commerce,Sul,3,1412.6,809.62,4237.8,1808.94
+934,2026-10-16,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Sul,1,1139.7,622.72,1139.7,516.98
+1059,2026-10-16,Suporte de notebook,Acessórios,Elisa Prado,Marketplace,Sudeste,2,82.69,34.88,165.38,95.62
+1308,2026-10-16,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Sudeste,5,384.41,176.25,1922.05,1040.8
+1752,2026-10-16,Monitor 24pol,Informática,Ana Souza,WhatsApp,Nordeste,4,1006.78,576.91,4027.12,1719.48
+769,2026-10-17,Caixa de som,Áudio,Ana Souza,WhatsApp,Sul,1,411.29,217.35,411.29,193.94
+837,2026-10-17,Headset,Áudio,Ana Souza,WhatsApp,Sul,1,279.89,131.1,279.89,148.79
+1065,2026-10-17,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Centro-Oeste,5,1015.7,651.2,5078.5,1822.5
+1376,2026-10-17,Impressora,Informática,Elisa Prado,WhatsApp,Sul,5,1453.47,818.12,7267.35,3176.75
+1615,2026-10-17,Notebook,Informática,Elisa Prado,WhatsApp,Nordeste,3,2940.29,2051.27,8820.87,2667.06
+50,2026-10-18,Notebook,Informática,Diego Rocha,Loja física,Centro-Oeste,2,3210.93,2046.59,6421.86,2328.68
+654,2026-10-18,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Sul,2,772.93,447.2,1545.86,651.46
+1379,2026-10-18,Impressora,Informática,Carla Mendes,Marketplace,Sudeste,3,1453.09,853.61,4359.27,1798.44
+1578,2026-10-18,Teclado mecânico,Informática,Ana Souza,Loja física,Centro-Oeste,3,367.07,180.51,1101.21,559.68
+1104,2026-10-19,Teclado mecânico,Informática,Bruno Lima,E-commerce,Sul,5,371.24,173.41,1856.2,989.15
+1426,2026-10-19,Impressora,Informática,Elisa Prado,E-commerce,Sul,5,1409.05,780.1,7045.25,3144.75
+1443,2026-10-19,Notebook,Informática,Carla Mendes,E-commerce,Centro-Oeste,5,3516.71,2136.6,17583.55,6900.55
+1539,2026-10-19,Caixa de som,Áudio,Bruno Lima,E-commerce,Nordeste,2,370.86,201.9,741.72,337.92
+102,2026-10-20,Notebook,Informática,Diego Rocha,WhatsApp,Centro-Oeste,1,2834.63,2044.11,2834.63,790.52
+168,2026-10-20,Monitor 24pol,Informática,Bruno Lima,Marketplace,Sudeste,5,915.49,564.7,4577.45,1753.95
+922,2026-10-20,Mouse sem fio,Informática,Elisa Prado,E-commerce,Norte,1,125.43,55.1,125.43,70.33
+1047,2026-10-20,Impressora,Informática,Bruno Lima,WhatsApp,Sul,2,1427.76,828.79,2855.52,1197.94
+1691,2026-10-20,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Sul,3,855.87,438.46,2567.61,1252.23
+228,2026-10-21,Impressora,Informática,Ana Souza,E-commerce,Nordeste,4,1161.4,790.87,4645.6,1482.12
+459,2026-10-21,Teclado mecânico,Informática,Elisa Prado,Loja física,Centro-Oeste,3,360.69,175.35,1082.07,556.02
+514,2026-10-21,Impressora,Informática,Ana Souza,Marketplace,Centro-Oeste,1,1346.11,796.88,1346.11,549.23
+765,2026-10-21,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Centro-Oeste,3,1142.9,678.43,3428.7,1393.41
+1155,2026-10-21,Caixa de som,Áudio,Elisa Prado,Marketplace,Centro-Oeste,3,375.09,205.18,1125.27,509.73
+1681,2026-10-21,Caixa de som,Áudio,Ana Souza,WhatsApp,Nordeste,1,400.76,206.67,400.76,194.09
+149,2026-10-22,Impressora,Informática,Bruno Lima,Loja física,Norte,5,1447.23,803.24,7236.15,3219.95
+351,2026-10-22,Notebook,Informática,Elisa Prado,Marketplace,Sul,3,3494.65,2159.34,10483.95,4005.93
+416,2026-10-22,Monitor 24pol,Informática,Bruno Lima,E-commerce,Sul,3,1018.84,582.0,3056.52,1310.52
+1038,2026-10-22,Mesa de escritório,Móveis,Carla Mendes,Loja física,Norte,4,855.62,409.61,3422.48,1784.04
+1355,2026-10-22,Teclado mecânico,Informática,Carla Mendes,E-commerce,Nordeste,4,349.55,180.22,1398.2,677.32
+1630,2026-10-22,Teclado mecânico,Informática,Carla Mendes,Marketplace,Sudeste,1,319.74,181.14,319.74,138.6
+297,2026-10-23,Headset,Áudio,Bruno Lima,Loja física,Sudeste,2,298.56,126.51,597.12,344.1
+332,2026-10-23,Impressora,Informática,Elisa Prado,Loja física,Norte,4,1214.82,816.57,4859.28,1593.0
+634,2026-10-23,Headset,Áudio,Bruno Lima,Marketplace,Sudeste,4,310.8,124.1,1243.2,746.8
+862,2026-10-23,Mesa de escritório,Móveis,Ana Souza,Loja física,Sudeste,1,838.04,446.55,838.04,391.49
+1085,2026-10-23,Impressora,Informática,Diego Rocha,Loja física,Norte,5,1163.19,853.21,5815.95,1549.9
+1216,2026-10-23,Notebook,Informática,Ana Souza,E-commerce,Sul,3,2966.82,2153.24,8900.46,2440.74
+1670,2026-10-23,Mesa de escritório,Móveis,Carla Mendes,Loja física,Nordeste,2,857.49,428.5,1714.98,857.98
+429,2026-10-24,Mesa de escritório,Móveis,Ana Souza,Marketplace,Sudeste,2,773.01,437.0,1546.02,672.02
+579,2026-10-24,Headset,Áudio,Diego Rocha,Loja física,Norte,2,296.73,135.4,593.46,322.66
+1168,2026-10-24,Caixa de som,Áudio,Diego Rocha,WhatsApp,Sudeste,4,403.35,215.8,1613.4,750.2
+1192,2026-10-24,Caixa de som,Áudio,Diego Rocha,E-commerce,Nordeste,4,432.62,209.79,1730.48,891.32
+1208,2026-10-24,Impressora,Informática,Diego Rocha,E-commerce,Sul,4,1348.39,780.9,5393.56,2269.96
+1252,2026-10-24,Headset,Áudio,Ana Souza,E-commerce,Centro-Oeste,1,249.12,131.92,249.12,117.2
+1589,2026-10-24,Teclado mecânico,Informática,Bruno Lima,E-commerce,Norte,2,308.25,173.76,616.5,268.98
+1601,2026-10-24,Teclado mecânico,Informática,Ana Souza,Loja física,Sudeste,2,316.6,174.81,633.2,283.58
+1648,2026-10-24,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Sudeste,1,92.44,35.06,92.44,57.38
+296,2026-10-25,Cadeira gamer,Móveis,Bruno Lima,Marketplace,Sudeste,4,975.58,664.18,3902.32,1245.6
+1013,2026-10-25,Monitor 24pol,Informática,Carla Mendes,Loja física,Nordeste,5,1046.43,562.22,5232.15,2421.05
+1701,2026-10-25,Cadeira gamer,Móveis,Ana Souza,WhatsApp,Sudeste,5,981.51,666.01,4907.55,1577.5
+59,2026-10-26,Headset,Áudio,Elisa Prado,Loja física,Norte,5,255.76,130.31,1278.8,627.25
+84,2026-10-26,Headset,Áudio,Ana Souza,WhatsApp,Norte,4,311.47,129.87,1245.88,726.4
+875,2026-10-26,Teclado mecânico,Informática,Carla Mendes,Loja física,Sul,4,374.87,186.86,1499.48,752.04
+1048,2026-10-26,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Norte,2,107.4,54.54,214.8,105.72
+1161,2026-10-26,Mouse sem fio,Informática,Ana Souza,Marketplace,Nordeste,3,114.73,53.86,344.19,182.61
+1657,2026-10-26,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Sul,2,93.14,34.94,186.28,116.4
+1719,2026-10-26,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Norte,2,984.58,638.82,1969.16,691.52
+182,2026-10-27,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Centro-Oeste,4,793.88,421.16,3175.52,1490.88
+307,2026-10-27,Impressora,Informática,Bruno Lima,WhatsApp,Norte,4,1302.7,834.48,5210.8,1872.88
+527,2026-10-27,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sudeste,3,112.36,52.41,337.08,179.85
+1164,2026-10-27,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Sul,2,880.48,449.5,1760.96,861.96
+201,2026-10-28,Mouse sem fio,Informática,Ana Souza,Marketplace,Sul,1,117.74,52.8,117.74,64.94
+364,2026-10-28,Impressora,Informática,Elisa Prado,Marketplace,Sul,5,1191.86,859.47,5959.3,1661.95
+444,2026-10-28,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Centro-Oeste,2,1031.39,655.7,2062.78,751.38
+581,2026-10-28,Teclado mecânico,Informática,Ana Souza,Loja física,Sul,3,365.34,182.87,1096.02,547.41
+1062,2026-10-28,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Sudeste,4,1200.83,622.07,4803.32,2315.04
+1124,2026-10-28,Headset,Áudio,Carla Mendes,E-commerce,Norte,4,270.73,134.16,1082.92,546.28
+1232,2026-10-28,Impressora,Informática,Bruno Lima,Marketplace,Sul,1,1291.74,856.16,1291.74,435.58
+86,2026-11-01,Impressora,Informática,Carla Mendes,E-commerce,Nordeste,2,1216.56,854.43,2433.12,724.26
+142,2026-11-01,Headset,Áudio,Carla Mendes,WhatsApp,Norte,1,289.74,130.81,289.74,158.93
+580,2026-11-01,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Nordeste,3,802.46,443.51,2407.38,1076.85
+1106,2026-11-01,Cadeira gamer,Móveis,Diego Rocha,Loja física,Sudeste,3,1109.02,622.32,3327.06,1460.1
+1562,2026-11-01,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Sul,4,98.35,35.99,393.4,249.44
+413,2026-11-02,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Norte,3,83.95,34.79,251.85,147.48
+961,2026-11-02,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Centro-Oeste,3,1228.02,621.98,3684.06,1818.12
+1147,2026-11-02,Monitor 24pol,Informática,Carla Mendes,Marketplace,Centro-Oeste,3,958.94,583.95,2876.82,1124.97
+1720,2026-11-02,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Nordeste,3,82.77,35.19,248.31,142.74
+743,2026-11-03,Teclado mecânico,Informática,Ana Souza,Loja física,Norte,1,310.28,180.07,310.28,130.21
+810,2026-11-03,Headset,Áudio,Carla Mendes,E-commerce,Sudeste,2,266.81,128.21,533.62,277.2
+909,2026-11-03,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Sul,5,833.81,426.23,4169.05,2037.9
+983,2026-11-03,Monitor 24pol,Informática,Elisa Prado,Loja física,Norte,4,842.99,591.64,3371.96,1005.4
+1007,2026-11-03,Teclado mecânico,Informática,Bruno Lima,Marketplace,Centro-Oeste,3,348.44,184.37,1045.32,492.21
+1401,2026-11-03,Cadeira gamer,Móveis,Ana Souza,E-commerce,Sul,1,1209.35,673.52,1209.35,535.83
+1693,2026-11-03,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Sul,2,1073.05,623.98,2146.1,898.14
+1787,2026-11-03,Caixa de som,Áudio,Diego Rocha,Marketplace,Sudeste,2,376.69,218.83,753.38,315.72
+72,2026-11-04,Mesa de escritório,Móveis,Carla Mendes,Marketplace,Nordeste,2,840.9,447.27,1681.8,787.26
+746,2026-11-04,Notebook,Informática,Elisa Prado,Marketplace,Centro-Oeste,4,2865.16,2140.65,11460.64,2898.04
+843,2026-11-04,Monitor 24pol,Informática,Carla Mendes,E-commerce,Sudeste,2,936.52,557.8,1873.04,757.44
+956,2026-11-04,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,1,1062.25,670.42,1062.25,391.83
+1244,2026-11-04,Impressora,Informática,Diego Rocha,E-commerce,Centro-Oeste,3,1292.24,784.79,3876.72,1522.35
+1380,2026-11-04,Mesa de escritório,Móveis,Ana Souza,Loja física,Sudeste,5,737.71,438.82,3688.55,1494.45
+1669,2026-11-04,Teclado mecânico,Informática,Bruno Lima,Marketplace,Sudeste,2,388.75,181.39,777.5,414.72
+1747,2026-11-04,Headset,Áudio,Diego Rocha,WhatsApp,Sudeste,5,300.58,123.5,1502.9,885.4
+401,2026-11-05,Headset,Áudio,Elisa Prado,Marketplace,Sudeste,5,259.28,136.13,1296.4,615.75
+420,2026-11-05,Impressora,Informática,Diego Rocha,E-commerce,Nordeste,2,1266.15,781.7,2532.3,968.9
+438,2026-11-05,Mouse sem fio,Informática,Carla Mendes,E-commerce,Sul,5,125.15,53.08,625.75,360.35
+859,2026-11-05,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Sul,3,1231.62,670.73,3694.86,1682.67
+931,2026-11-05,Impressora,Informática,Bruno Lima,Loja física,Sul,1,1178.91,797.23,1178.91,381.68
+933,2026-11-05,Monitor 24pol,Informática,Bruno Lima,Loja física,Norte,4,896.02,569.95,3584.08,1304.28
+966,2026-11-05,Notebook,Informática,Diego Rocha,Marketplace,Sudeste,5,3206.56,2094.49,16032.8,5560.35
+1117,2026-11-05,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Sul,1,720.0,430.99,720.0,289.01
+1163,2026-11-05,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Nordeste,4,1026.28,623.68,4105.12,1610.4
+1507,2026-11-05,Monitor 24pol,Informática,Ana Souza,E-commerce,Norte,2,850.89,562.94,1701.78,575.9
+264,2026-11-06,Notebook,Informática,Diego Rocha,Loja física,Norte,5,2867.3,2177.97,14336.5,3446.65
+838,2026-11-06,Caixa de som,Áudio,Bruno Lima,WhatsApp,Nordeste,2,447.97,207.98,895.94,479.98
+901,2026-11-06,Caixa de som,Áudio,Carla Mendes,WhatsApp,Nordeste,5,451.15,219.15,2255.75,1160.0
+971,2026-11-06,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Sudeste,5,83.42,34.72,417.1,243.5
+1231,2026-11-06,Impressora,Informática,Elisa Prado,WhatsApp,Centro-Oeste,2,1234.74,782.9,2469.48,903.68
+1582,2026-11-06,Mesa de escritório,Móveis,Ana Souza,E-commerce,Norte,1,791.47,410.75,791.47,380.72
+1690,2026-11-06,Mouse sem fio,Informática,Elisa Prado,Marketplace,Sul,2,133.05,54.35,266.1,157.4
+1134,2026-11-07,Impressora,Informática,Ana Souza,Loja física,Centro-Oeste,5,1159.74,855.79,5798.7,1519.75
+1631,2026-11-07,Notebook,Informática,Elisa Prado,E-commerce,Norte,5,2991.51,2081.39,14957.55,4550.6
+183,2026-11-08,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Centro-Oeste,3,839.21,438.06,2517.63,1203.45
+292,2026-11-08,Mesa de escritório,Móveis,Bruno Lima,WhatsApp,Centro-Oeste,2,721.79,420.1,1443.58,603.38
+541,2026-11-08,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Centro-Oeste,1,733.72,443.4,733.72,290.32
+594,2026-11-08,Suporte de notebook,Acessórios,Diego Rocha,E-commerce,Centro-Oeste,3,98.28,36.72,294.84,184.68
+669,2026-11-08,Mouse sem fio,Informática,Carla Mendes,Marketplace,Sul,1,111.96,57.47,111.96,54.49
+1287,2026-11-08,Monitor 24pol,Informática,Carla Mendes,Loja física,Sudeste,3,985.68,601.67,2957.04,1152.03
+1528,2026-11-08,Caixa de som,Áudio,Carla Mendes,WhatsApp,Nordeste,3,431.84,217.97,1295.52,641.61
+1534,2026-11-08,Headset,Áudio,Diego Rocha,Loja física,Centro-Oeste,3,291.33,127.19,873.99,492.42
+1700,2026-11-08,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Nordeste,2,87.16,33.37,174.32,107.58
+14,2026-11-09,Headset,Áudio,Diego Rocha,E-commerce,Sul,4,312.69,132.38,1250.76,721.24
+740,2026-11-09,Headset,Áudio,Diego Rocha,E-commerce,Nordeste,3,256.66,130.25,769.98,379.23
+1225,2026-11-09,Notebook,Informática,Carla Mendes,Loja física,Sudeste,4,2959.89,2101.62,11839.56,3433.08
+1409,2026-11-09,Caixa de som,Áudio,Bruno Lima,WhatsApp,Sudeste,3,424.13,216.35,1272.39,623.34
+1531,2026-11-09,Teclado mecânico,Informática,Elisa Prado,E-commerce,Centro-Oeste,5,342.2,171.05,1711.0,855.75
+98,2026-11-10,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Norte,4,720.85,438.83,2883.4,1128.08
+238,2026-11-10,Notebook,Informática,Elisa Prado,Marketplace,Norte,2,3567.59,1998.37,7135.18,3138.44
+442,2026-11-10,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Centro-Oeste,1,1164.67,671.61,1164.67,493.06
+807,2026-11-10,Impressora,Informática,Diego Rocha,E-commerce,Sudeste,3,1164.88,824.37,3494.64,1021.53
+857,2026-11-10,Headset,Áudio,Bruno Lima,Marketplace,Sudeste,4,303.71,136.25,1214.84,669.84
+937,2026-11-10,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Sudeste,1,98.35,33.65,98.35,64.7
+1184,2026-11-10,Notebook,Informática,Bruno Lima,WhatsApp,Nordeste,3,3059.46,2176.77,9178.38,2648.07
+1728,2026-11-10,Teclado mecânico,Informática,Elisa Prado,Marketplace,Nordeste,3,343.63,173.1,1030.89,511.59
+197,2026-11-11,Caixa de som,Áudio,Elisa Prado,Loja física,Sudeste,2,401.56,205.78,803.12,391.56
+253,2026-11-11,Suporte de notebook,Acessórios,Elisa Prado,E-commerce,Nordeste,4,97.51,33.44,390.04,256.28
+786,2026-11-11,Impressora,Informática,Diego Rocha,E-commerce,Norte,2,1431.34,804.71,2862.68,1253.26
+830,2026-11-11,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,2,81.41,35.99,162.82,90.84
+905,2026-11-11,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Centro-Oeste,1,80.5,34.17,80.5,46.33
+1505,2026-11-11,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Norte,2,132.72,57.29,265.44,150.86
+1696,2026-11-11,Notebook,Informática,Bruno Lima,WhatsApp,Sudeste,3,3181.04,2013.71,9543.12,3501.99
+111,2026-11-12,Monitor 24pol,Informática,Ana Souza,E-commerce,Norte,1,1035.93,564.51,1035.93,471.42
+265,2026-11-12,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,1,281.41,136.36,281.41,145.05
+471,2026-11-12,Caixa de som,Áudio,Elisa Prado,WhatsApp,Nordeste,2,441.39,202.51,882.78,477.76
+1295,2026-11-12,Mouse sem fio,Informática,Diego Rocha,E-commerce,Sul,3,133.37,54.6,400.11,236.31
+1495,2026-11-12,Cadeira gamer,Móveis,Elisa Prado,Loja física,Centro-Oeste,2,988.97,655.56,1977.94,666.82
+1523,2026-11-12,Notebook,Informática,Bruno Lima,WhatsApp,Nordeste,4,3346.18,2170.91,13384.72,4701.08
+1572,2026-11-12,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Sul,3,845.88,427.17,2537.64,1256.13
+1749,2026-11-12,Impressora,Informática,Elisa Prado,WhatsApp,Centro-Oeste,1,1151.94,801.73,1151.94,350.21
+313,2026-11-13,Caixa de som,Áudio,Carla Mendes,WhatsApp,Sul,2,381.14,205.58,762.28,351.12
+371,2026-11-13,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sul,3,107.33,55.35,321.99,155.94
+813,2026-11-13,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Nordeste,1,893.41,408.93,893.41,484.48
+892,2026-11-13,Caixa de som,Áudio,Carla Mendes,E-commerce,Norte,1,379.43,219.39,379.43,160.04
+1173,2026-11-13,Monitor 24pol,Informática,Carla Mendes,Marketplace,Norte,5,972.2,583.66,4861.0,1942.7
+171,2026-11-14,Headset,Áudio,Diego Rocha,Loja física,Sul,2,280.03,131.72,560.06,296.62
+946,2026-11-14,Caixa de som,Áudio,Diego Rocha,Marketplace,Centro-Oeste,3,442.66,220.28,1327.98,667.14
+1410,2026-11-14,Mouse sem fio,Informática,Bruno Lima,Loja física,Sul,4,112.45,54.37,449.8,232.32
+1468,2026-11-14,Notebook,Informática,Elisa Prado,Loja física,Centro-Oeste,5,3119.18,2049.02,15595.9,5350.8
+1566,2026-11-14,Suporte de notebook,Acessórios,Bruno Lima,WhatsApp,Nordeste,4,81.81,35.68,327.24,184.52
+1666,2026-11-14,Mesa de escritório,Móveis,Ana Souza,WhatsApp,Sul,1,866.31,428.8,866.31,437.51
+1715,2026-11-14,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Centro-Oeste,2,851.45,598.35,1702.9,506.2
+47,2026-11-15,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Sudeste,1,1057.54,653.45,1057.54,404.09
+136,2026-11-15,Mesa de escritório,Móveis,Ana Souza,Marketplace,Norte,2,737.94,440.47,1475.88,594.94
+437,2026-11-15,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Sudeste,5,132.12,52.31,660.6,399.05
+504,2026-11-15,Impressora,Informática,Bruno Lima,WhatsApp,Sudeste,2,1182.11,832.3,2364.22,699.62
+700,2026-11-15,Teclado mecânico,Informática,Ana Souza,Loja física,Centro-Oeste,2,377.88,177.75,755.76,400.26
+784,2026-11-15,Mouse sem fio,Informática,Ana Souza,E-commerce,Sul,5,127.23,54.93,636.15,361.5
+1017,2026-11-15,Monitor 24pol,Informática,Carla Mendes,Loja física,Sudeste,2,995.75,594.28,1991.5,802.94
+1222,2026-11-15,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Centro-Oeste,3,87.9,34.98,263.7,158.76
+1318,2026-11-15,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Norte,1,1206.53,617.91,1206.53,588.62
+1490,2026-11-15,Mesa de escritório,Móveis,Carla Mendes,E-commerce,Norte,2,858.37,447.09,1716.74,822.56
+1642,2026-11-15,Caixa de som,Áudio,Diego Rocha,E-commerce,Nordeste,4,395.65,213.71,1582.6,727.76
+199,2026-11-16,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Norte,5,1010.64,554.49,5053.2,2280.75
+691,2026-11-16,Caixa de som,Áudio,Diego Rocha,WhatsApp,Sul,4,469.09,200.64,1876.36,1073.8
+772,2026-11-16,Headset,Áudio,Elisa Prado,WhatsApp,Norte,4,311.32,134.38,1245.28,707.76
+910,2026-11-16,Suporte de notebook,Acessórios,Ana Souza,E-commerce,Nordeste,2,99.28,34.26,198.56,130.04
+964,2026-11-16,Notebook,Informática,Bruno Lima,E-commerce,Sudeste,1,2866.08,2012.44,2866.08,853.64
+1041,2026-11-16,Caixa de som,Áudio,Carla Mendes,E-commerce,Centro-Oeste,2,456.12,203.42,912.24,505.4
+1167,2026-11-16,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Norte,5,82.66,34.74,413.3,239.6
+1591,2026-11-16,Notebook,Informática,Ana Souza,Loja física,Norte,5,3074.71,2085.91,15373.55,4944.0
+572,2026-11-17,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Norte,2,1086.7,672.9,2173.4,827.6
+1278,2026-11-17,Impressora,Informática,Diego Rocha,E-commerce,Sudeste,2,1357.02,800.42,2714.04,1113.2
+823,2026-11-18,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Nordeste,2,89.47,34.4,178.94,110.14
+1004,2026-11-18,Notebook,Informática,Carla Mendes,WhatsApp,Sudeste,5,2873.06,2010.93,14365.3,4310.65
+1009,2026-11-18,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Norte,2,825.05,427.42,1650.1,795.26
+1143,2026-11-18,Notebook,Informática,Ana Souza,E-commerce,Sul,1,3120.53,2175.12,3120.53,945.41
+1198,2026-11-18,Mouse sem fio,Informática,Elisa Prado,Loja física,Sudeste,5,126.92,56.32,634.6,353.0
+1362,2026-11-18,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Norte,5,317.75,176.39,1588.75,706.8
+406,2026-11-19,Monitor 24pol,Informática,Bruno Lima,WhatsApp,Sudeste,1,859.19,556.12,859.19,303.07
+989,2026-11-19,Mouse sem fio,Informática,Ana Souza,Marketplace,Sul,5,116.5,54.23,582.5,311.35
+1032,2026-11-19,Headset,Áudio,Diego Rocha,E-commerce,Centro-Oeste,5,277.57,124.05,1387.85,767.6
+1224,2026-11-19,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Norte,2,94.35,34.96,188.7,118.78
+1345,2026-11-19,Notebook,Informática,Carla Mendes,Marketplace,Sul,3,3358.26,2088.6,10074.78,3808.98
+1617,2026-11-19,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Centro-Oeste,4,112.67,53.88,450.68,235.16
+1671,2026-11-19,Monitor 24pol,Informática,Elisa Prado,Loja física,Sul,1,977.5,600.9,977.5,376.6
+130,2026-11-20,Notebook,Informática,Diego Rocha,Marketplace,Sul,1,2964.77,2201.16,2964.77,763.61
+213,2026-11-20,Notebook,Informática,Bruno Lima,WhatsApp,Centro-Oeste,3,3265.03,2200.04,9795.09,3194.97
+241,2026-11-20,Mouse sem fio,Informática,Bruno Lima,E-commerce,Norte,4,127.52,53.21,510.08,297.24
+256,2026-11-20,Notebook,Informática,Elisa Prado,Loja física,Norte,3,3520.97,2125.93,10562.91,4185.12
+452,2026-11-20,Impressora,Informática,Diego Rocha,Loja física,Sudeste,2,1411.3,858.4,2822.6,1105.8
+1605,2026-11-20,Headset,Áudio,Bruno Lima,Marketplace,Centro-Oeste,5,309.1,129.04,1545.5,900.3
+156,2026-11-21,Mouse sem fio,Informática,Bruno Lima,Marketplace,Nordeste,3,119.34,52.98,358.02,199.08
+225,2026-11-21,Mouse sem fio,Informática,Ana Souza,Marketplace,Nordeste,4,132.16,56.14,528.64,304.08
+623,2026-11-21,Teclado mecânico,Informática,Ana Souza,WhatsApp,Norte,1,345.42,182.2,345.42,163.22
+858,2026-11-21,Headset,Áudio,Carla Mendes,E-commerce,Centro-Oeste,3,258.25,135.41,774.75,368.52
+1025,2026-11-21,Impressora,Informática,Bruno Lima,Loja física,Sul,2,1261.46,821.02,2522.92,880.88
+1080,2026-11-21,Caixa de som,Áudio,Ana Souza,WhatsApp,Sudeste,5,399.82,216.72,1999.1,915.5
+1257,2026-11-21,Mouse sem fio,Informática,Elisa Prado,Marketplace,Nordeste,1,114.35,56.45,114.35,57.9
+1384,2026-11-21,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Sudeste,1,79.34,35.49,79.34,43.85
+1447,2026-11-21,Cadeira gamer,Móveis,Bruno Lima,WhatsApp,Sudeste,3,1018.71,655.83,3056.13,1088.64
+173,2026-11-22,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,2,93.06,34.84,186.12,116.44
+319,2026-11-22,Impressora,Informática,Carla Mendes,Marketplace,Centro-Oeste,2,1175.88,837.95,2351.76,675.86
+1086,2026-11-22,Notebook,Informática,Carla Mendes,Marketplace,Nordeste,4,2907.83,2049.4,11631.32,3433.72
+1258,2026-11-22,Impressora,Informática,Diego Rocha,Marketplace,Sudeste,1,1406.03,836.08,1406.03,569.95
+1366,2026-11-22,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Nordeste,4,818.42,419.22,3273.68,1596.8
+1417,2026-11-22,Mouse sem fio,Informática,Diego Rocha,Marketplace,Sul,1,108.13,55.9,108.13,52.23
+1445,2026-11-22,Mouse sem fio,Informática,Elisa Prado,E-commerce,Nordeste,1,124.77,56.53,124.77,68.24
+1758,2026-11-22,Headset,Áudio,Bruno Lima,WhatsApp,Sul,4,252.84,135.58,1011.36,469.04
+7,2026-11-23,Monitor 24pol,Informática,Diego Rocha,Marketplace,Centro-Oeste,2,854.66,568.41,1709.32,572.5
+267,2026-11-23,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,2,1077.04,624.22,2154.08,905.64
+508,2026-11-23,Notebook,Informática,Diego Rocha,Loja física,Sul,1,3330.65,2023.36,3330.65,1307.29
+881,2026-11-23,Suporte de notebook,Acessórios,Ana Souza,E-commerce,Sul,1,99.3,33.43,99.3,65.87
+1179,2026-11-23,Notebook,Informática,Ana Souza,Marketplace,Nordeste,5,3031.79,2005.09,15158.95,5133.5
+1458,2026-11-23,Teclado mecânico,Informática,Elisa Prado,Loja física,Nordeste,1,359.23,174.14,359.23,185.09
+58,2026-11-24,Headset,Áudio,Bruno Lima,Loja física,Norte,4,256.44,132.91,1025.76,494.12
+485,2026-11-24,Monitor 24pol,Informática,Carla Mendes,Loja física,Norte,2,1012.32,562.67,2024.64,899.3
+491,2026-11-24,Headset,Áudio,Diego Rocha,E-commerce,Sul,4,257.22,135.15,1028.88,488.28
+573,2026-11-24,Caixa de som,Áudio,Diego Rocha,Loja física,Nordeste,3,431.97,201.7,1295.91,690.81
+673,2026-11-24,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Nordeste,5,870.1,433.79,4350.5,2181.55
+693,2026-11-24,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Sul,4,1215.85,674.57,4863.4,2165.12
+780,2026-11-24,Headset,Áudio,Elisa Prado,E-commerce,Sudeste,5,312.22,133.51,1561.1,893.55
+1796,2026-11-24,Mouse sem fio,Informática,Carla Mendes,E-commerce,Nordeste,1,132.0,52.54,132.0,79.46
+24,2026-11-25,Suporte de notebook,Acessórios,Bruno Lima,E-commerce,Norte,2,96.61,36.11,193.22,121.0
+987,2026-11-25,Impressora,Informática,Elisa Prado,Marketplace,Sul,5,1281.42,856.12,6407.1,2126.5
+1034,2026-11-25,Impressora,Informática,Ana Souza,Loja física,Sul,5,1331.19,800.45,6655.95,2653.7
+1429,2026-11-25,Impressora,Informática,Carla Mendes,Loja física,Nordeste,5,1246.58,800.28,6232.9,2231.5
+184,2026-11-26,Notebook,Informática,Carla Mendes,WhatsApp,Centro-Oeste,3,3090.93,2132.42,9272.79,2875.53
+387,2026-11-26,Mouse sem fio,Informática,Elisa Prado,Marketplace,Centro-Oeste,1,131.77,52.52,131.77,79.25
+443,2026-11-26,Headset,Áudio,Elisa Prado,Loja física,Sudeste,5,266.49,135.99,1332.45,652.5
+564,2026-11-26,Caixa de som,Áudio,Diego Rocha,WhatsApp,Sul,2,432.34,216.82,864.68,431.04
+662,2026-11-26,Teclado mecânico,Informática,Ana Souza,Loja física,Norte,1,331.93,171.71,331.93,160.22
+725,2026-11-26,Impressora,Informática,Ana Souza,E-commerce,Sul,1,1162.69,825.95,1162.69,336.74
+920,2026-11-26,Headset,Áudio,Ana Souza,Marketplace,Sudeste,4,300.79,133.76,1203.16,668.12
+1000,2026-11-26,Cadeira gamer,Móveis,Carla Mendes,Marketplace,Norte,1,1058.02,678.44,1058.02,379.58
+1006,2026-11-26,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Norte,2,885.89,439.32,1771.78,893.14
+1524,2026-11-26,Caixa de som,Áudio,Elisa Prado,E-commerce,Centro-Oeste,1,451.08,203.97,451.08,247.11
+587,2026-11-27,Notebook,Informática,Diego Rocha,WhatsApp,Sul,5,3568.01,2193.69,17840.05,6871.6
+730,2026-11-27,Suporte de notebook,Acessórios,Diego Rocha,E-commerce,Sudeste,4,85.13,36.15,340.52,195.92
+893,2026-11-27,Notebook,Informática,Carla Mendes,Loja física,Nordeste,4,3482.48,2043.51,13929.92,5755.88
+995,2026-11-27,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Nordeste,4,89.84,34.59,359.36,221.0
+243,2026-11-28,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Nordeste,4,991.85,644.12,3967.4,1390.92
+270,2026-11-28,Notebook,Informática,Elisa Prado,Marketplace,Sul,4,3108.36,2058.0,12433.44,4201.44
+526,2026-11-28,Monitor 24pol,Informática,Carla Mendes,Loja física,Sudeste,3,890.92,602.79,2672.76,864.39
+1067,2026-11-28,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Norte,2,84.75,36.51,169.5,96.48
+1183,2026-11-28,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Sudeste,2,89.57,34.0,179.14,111.14
+1378,2026-11-28,Mouse sem fio,Informática,Diego Rocha,Loja física,Sul,1,113.64,55.36,113.64,58.28
+272,2026-12-01,Monitor 24pol,Informática,Diego Rocha,Marketplace,Norte,1,846.82,583.77,846.82,263.05
+342,2026-12-01,Cadeira gamer,Móveis,Elisa Prado,WhatsApp,Sudeste,1,1058.39,627.31,1058.39,431.08
+653,2026-12-01,Mesa de escritório,Móveis,Elisa Prado,WhatsApp,Sul,1,894.84,451.22,894.84,443.62
+732,2026-12-01,Headset,Áudio,Bruno Lima,WhatsApp,Sul,3,288.54,131.72,865.62,470.46
+853,2026-12-01,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Sudeste,1,752.08,448.76,752.08,303.32
+1020,2026-12-01,Impressora,Informática,Elisa Prado,E-commerce,Nordeste,2,1413.25,784.29,2826.5,1257.92
+1049,2026-12-01,Impressora,Informática,Diego Rocha,Marketplace,Centro-Oeste,5,1230.63,829.73,6153.15,2004.5
+1130,2026-12-01,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Sul,2,81.1,35.63,162.2,90.94
+1322,2026-12-01,Caixa de som,Áudio,Elisa Prado,Marketplace,Nordeste,3,428.21,217.96,1284.63,630.75
+114,2026-12-02,Monitor 24pol,Informática,Ana Souza,Marketplace,Centro-Oeste,5,1002.95,604.01,5014.75,1994.7
+203,2026-12-02,Suporte de notebook,Acessórios,Ana Souza,WhatsApp,Norte,4,91.46,33.39,365.84,232.28
+1028,2026-12-02,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Norte,3,99.5,35.95,298.5,190.65
+1221,2026-12-02,Headset,Áudio,Diego Rocha,Loja física,Sudeste,5,278.53,130.17,1392.65,741.8
+1499,2026-12-02,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Nordeste,5,374.08,188.79,1870.4,926.45
+1535,2026-12-02,Mesa de escritório,Móveis,Diego Rocha,WhatsApp,Sul,4,818.34,433.43,3273.36,1539.64
+62,2026-12-03,Impressora,Informática,Carla Mendes,Loja física,Nordeste,5,1164.61,839.42,5823.05,1625.95
+106,2026-12-03,Headset,Áudio,Diego Rocha,WhatsApp,Centro-Oeste,3,288.37,126.21,865.11,486.48
+155,2026-12-03,Impressora,Informática,Ana Souza,Loja física,Sudeste,4,1177.42,795.87,4709.68,1526.2
+618,2026-12-03,Impressora,Informática,Diego Rocha,WhatsApp,Centro-Oeste,2,1279.42,794.82,2558.84,969.2
+710,2026-12-03,Cadeira gamer,Móveis,Carla Mendes,Loja física,Sudeste,2,1229.31,646.11,2458.62,1166.4
+900,2026-12-03,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Centro-Oeste,5,94.25,34.47,471.25,298.9
+1474,2026-12-03,Notebook,Informática,Diego Rocha,Marketplace,Nordeste,4,3454.24,2062.48,13816.96,5567.04
+1674,2026-12-03,Mouse sem fio,Informática,Bruno Lima,E-commerce,Sudeste,1,117.65,55.26,117.65,62.39
+66,2026-12-04,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Centro-Oeste,2,1146.39,636.41,2292.78,1019.96
+169,2026-12-04,Teclado mecânico,Informática,Carla Mendes,Marketplace,Centro-Oeste,2,340.28,188.71,680.56,303.14
+301,2026-12-04,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Sudeste,2,759.96,420.15,1519.92,679.62
+469,2026-12-04,Mouse sem fio,Informática,Ana Souza,Marketplace,Sul,5,125.13,54.52,625.65,353.05
+737,2026-12-04,Headset,Áudio,Diego Rocha,WhatsApp,Sudeste,5,277.58,129.83,1387.9,738.75
+742,2026-12-04,Mouse sem fio,Informática,Ana Souza,WhatsApp,Nordeste,4,114.28,56.19,457.12,232.36
+868,2026-12-04,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Sul,5,82.96,34.1,414.8,244.3
+935,2026-12-04,Caixa de som,Áudio,Ana Souza,Marketplace,Sul,5,415.31,220.26,2076.55,975.25
+1399,2026-12-04,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sul,2,117.26,55.3,234.52,123.92
+1766,2026-12-04,Impressora,Informática,Carla Mendes,WhatsApp,Nordeste,3,1274.67,795.37,3824.01,1437.9
+82,2026-12-05,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Nordeste,5,90.63,36.02,453.15,273.05
+352,2026-12-05,Monitor 24pol,Informática,Diego Rocha,WhatsApp,Centro-Oeste,2,882.82,602.55,1765.64,560.54
+408,2026-12-05,Notebook,Informática,Ana Souza,E-commerce,Norte,3,3072.77,2103.83,9218.31,2906.82
+543,2026-12-05,Teclado mecânico,Informática,Bruno Lima,E-commerce,Centro-Oeste,5,334.98,184.56,1674.9,752.1
+1079,2026-12-05,Mesa de escritório,Móveis,Elisa Prado,Loja física,Norte,1,838.2,445.97,838.2,392.23
+1408,2026-12-05,Cadeira gamer,Móveis,Ana Souza,Marketplace,Centro-Oeste,2,1162.5,656.49,2325.0,1012.02
+41,2026-12-06,Headset,Áudio,Elisa Prado,WhatsApp,Nordeste,2,257.25,129.11,514.5,256.28
+211,2026-12-06,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Norte,4,795.58,441.96,3182.32,1414.48
+515,2026-12-06,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Sul,5,118.21,56.03,591.05,310.9
+856,2026-12-06,Monitor 24pol,Informática,Bruno Lima,Marketplace,Sul,5,879.86,558.64,4399.3,1606.1
+929,2026-12-06,Caixa de som,Áudio,Ana Souza,Marketplace,Sul,4,396.23,210.2,1584.92,744.12
+1455,2026-12-06,Caixa de som,Áudio,Elisa Prado,WhatsApp,Sul,2,436.55,202.1,873.1,468.9
+1536,2026-12-06,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Nordeste,5,988.4,561.01,4942.0,2136.95
+1689,2026-12-06,Monitor 24pol,Informática,Ana Souza,Marketplace,Centro-Oeste,5,988.99,590.71,4944.95,1991.4
+375,2026-12-07,Suporte de notebook,Acessórios,Carla Mendes,Loja física,Centro-Oeste,5,80.33,35.99,401.65,221.7
+595,2026-12-07,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Norte,3,114.29,54.06,342.87,180.69
+925,2026-12-07,Mesa de escritório,Móveis,Carla Mendes,Loja física,Nordeste,4,838.91,446.67,3355.64,1568.96
+1010,2026-12-07,Caixa de som,Áudio,Diego Rocha,WhatsApp,Sudeste,2,422.98,201.29,845.96,443.38
+1044,2026-12-07,Cadeira gamer,Móveis,Ana Souza,E-commerce,Sudeste,1,992.24,640.64,992.24,351.6
+1395,2026-12-07,Suporte de notebook,Acessórios,Elisa Prado,WhatsApp,Norte,3,99.99,34.77,299.97,195.66
+1479,2026-12-07,Impressora,Informática,Bruno Lima,E-commerce,Centro-Oeste,2,1313.91,830.99,2627.82,965.84
+1594,2026-12-07,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Sudeste,1,130.61,54.17,130.61,76.44
+1651,2026-12-07,Impressora,Informática,Elisa Prado,E-commerce,Sudeste,2,1324.99,847.42,2649.98,955.14
+1654,2026-12-07,Caixa de som,Áudio,Bruno Lima,Marketplace,Centro-Oeste,5,406.35,216.19,2031.75,950.8
+85,2026-12-08,Caixa de som,Áudio,Ana Souza,WhatsApp,Sudeste,1,392.16,202.69,392.16,189.47
+247,2026-12-08,Monitor 24pol,Informática,Carla Mendes,Loja física,Sudeste,5,877.59,556.96,4387.95,1603.15
+367,2026-12-08,Teclado mecânico,Informática,Ana Souza,E-commerce,Sudeste,4,371.55,172.62,1486.2,795.72
+389,2026-12-08,Impressora,Informática,Elisa Prado,Marketplace,Norte,4,1254.82,784.26,5019.28,1882.24
+570,2026-12-08,Teclado mecânico,Informática,Elisa Prado,Marketplace,Centro-Oeste,4,310.54,176.77,1242.16,535.08
+604,2026-12-08,Monitor 24pol,Informática,Diego Rocha,Marketplace,Nordeste,2,1034.2,571.68,2068.4,925.04
+776,2026-12-08,Caixa de som,Áudio,Carla Mendes,Loja física,Nordeste,3,427.76,207.46,1283.28,660.9
+1081,2026-12-08,Mouse sem fio,Informática,Ana Souza,Loja física,Centro-Oeste,2,131.96,56.4,263.92,151.12
+1131,2026-12-08,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Centro-Oeste,1,95.64,34.72,95.64,60.92
+1334,2026-12-08,Suporte de notebook,Acessórios,Diego Rocha,Marketplace,Norte,5,88.96,35.43,444.8,267.65
+1431,2026-12-08,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Norte,4,80.65,35.62,322.6,180.12
+46,2026-12-09,Headset,Áudio,Ana Souza,E-commerce,Sudeste,1,289.03,133.92,289.03,155.11
+458,2026-12-09,Notebook,Informática,Elisa Prado,Loja física,Centro-Oeste,2,2960.12,2187.78,5920.24,1544.68
+519,2026-12-09,Teclado mecânico,Informática,Bruno Lima,WhatsApp,Sudeste,3,341.16,183.54,1023.48,472.86
+549,2026-12-09,Mesa de escritório,Móveis,Diego Rocha,E-commerce,Nordeste,1,838.6,410.95,838.6,427.65
+685,2026-12-09,Headset,Áudio,Ana Souza,Marketplace,Sudeste,1,272.74,125.92,272.74,146.82
+899,2026-12-09,Notebook,Informática,Bruno Lima,WhatsApp,Sudeste,1,3098.02,2117.18,3098.02,980.84
+1150,2026-12-09,Headset,Áudio,Carla Mendes,E-commerce,Norte,4,289.18,134.13,1156.72,620.2
+1695,2026-12-09,Impressora,Informática,Ana Souza,Marketplace,Nordeste,4,1259.44,789.29,5037.76,1880.6
+1726,2026-12-09,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Centro-Oeste,5,89.47,34.01,447.35,277.3
+55,2026-12-10,Notebook,Informática,Diego Rocha,Loja física,Centro-Oeste,2,3089.86,1995.22,6179.72,2189.28
+64,2026-12-10,Caixa de som,Áudio,Ana Souza,E-commerce,Nordeste,1,431.79,213.0,431.79,218.79
+399,2026-12-10,Headset,Áudio,Diego Rocha,WhatsApp,Nordeste,5,298.89,135.47,1494.45,817.1
+476,2026-12-10,Monitor 24pol,Informática,Ana Souza,Marketplace,Sudeste,1,918.02,584.0,918.02,334.02
+583,2026-12-10,Cadeira gamer,Móveis,Carla Mendes,Loja física,Sul,3,1131.11,643.14,3393.33,1463.91
+718,2026-12-10,Notebook,Informática,Elisa Prado,E-commerce,Sul,3,3425.12,2023.95,10275.36,4203.51
+736,2026-12-10,Mouse sem fio,Informática,Bruno Lima,WhatsApp,Norte,1,128.04,57.29,128.04,70.75
+1003,2026-12-10,Headset,Áudio,Carla Mendes,Marketplace,Sul,5,271.25,133.74,1356.25,687.55
+1211,2026-12-10,Notebook,Informática,Bruno Lima,Marketplace,Sul,1,3313.17,2163.67,3313.17,1149.5
+1497,2026-12-10,Impressora,Informática,Diego Rocha,E-commerce,Nordeste,3,1452.39,779.65,4357.17,2018.22
+1660,2026-12-10,Suporte de notebook,Acessórios,Diego Rocha,WhatsApp,Norte,1,79.75,35.67,79.75,44.08
+350,2026-12-11,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Nordeste,3,1102.35,658.79,3307.05,1330.68
+489,2026-12-11,Caixa de som,Áudio,Bruno Lima,Loja física,Norte,3,417.61,216.76,1252.83,602.55
+701,2026-12-11,Monitor 24pol,Informática,Diego Rocha,E-commerce,Norte,4,990.06,579.83,3960.24,1640.92
+1045,2026-12-11,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Norte,2,1143.33,629.73,2286.66,1027.2
+1196,2026-12-11,Mouse sem fio,Informática,Diego Rocha,Loja física,Nordeste,2,121.05,55.48,242.1,131.14
+1203,2026-12-11,Impressora,Informática,Bruno Lima,WhatsApp,Sudeste,4,1154.35,819.13,4617.4,1340.88
+1242,2026-12-11,Monitor 24pol,Informática,Elisa Prado,Marketplace,Centro-Oeste,1,907.86,555.3,907.86,352.56
+1277,2026-12-11,Caixa de som,Áudio,Ana Souza,WhatsApp,Norte,3,462.82,202.84,1388.46,779.94
+12,2026-12-12,Notebook,Informática,Bruno Lima,Marketplace,Sul,2,3285.19,2098.68,6570.38,2373.02
+26,2026-12-12,Mesa de escritório,Móveis,Bruno Lima,Marketplace,Sul,1,746.33,418.25,746.33,328.08
+455,2026-12-12,Cadeira gamer,Móveis,Diego Rocha,Loja física,Centro-Oeste,3,1142.55,658.58,3427.65,1451.91
+657,2026-12-12,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Centro-Oeste,2,1012.38,599.42,2024.76,825.92
+689,2026-12-12,Cadeira gamer,Móveis,Diego Rocha,E-commerce,Centro-Oeste,1,1206.21,625.04,1206.21,581.17
+951,2026-12-12,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Norte,2,341.55,177.94,683.1,327.22
+954,2026-12-12,Headset,Áudio,Bruno Lima,WhatsApp,Nordeste,2,264.92,135.12,529.84,259.6
+1636,2026-12-12,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Centro-Oeste,3,1112.2,675.59,3336.6,1309.83
+1,2026-12-13,Mesa de escritório,Móveis,Carla Mendes,Loja física,Norte,1,717.91,431.54,717.91,286.37
+224,2026-12-13,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Centro-Oeste,1,842.27,553.02,842.27,289.25
+232,2026-12-13,Mouse sem fio,Informática,Carla Mendes,Marketplace,Sul,1,123.7,54.74,123.7,68.96
+738,2026-12-13,Headset,Áudio,Diego Rocha,WhatsApp,Norte,2,268.02,131.9,536.04,272.24
+753,2026-12-13,Monitor 24pol,Informática,Elisa Prado,Marketplace,Centro-Oeste,4,992.22,562.35,3968.88,1719.48
+898,2026-12-13,Impressora,Informática,Ana Souza,Marketplace,Centro-Oeste,5,1224.1,846.32,6120.5,1888.9
+1088,2026-12-13,Cadeira gamer,Móveis,Carla Mendes,E-commerce,Centro-Oeste,5,1199.64,669.74,5998.2,2649.5
+1128,2026-12-13,Suporte de notebook,Acessórios,Carla Mendes,E-commerce,Norte,5,89.91,33.62,449.55,281.45
+1274,2026-12-13,Mesa de escritório,Móveis,Carla Mendes,WhatsApp,Norte,1,730.86,449.4,730.86,281.46
+1370,2026-12-13,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Centro-Oeste,5,1074.46,680.68,5372.3,1968.9
+1596,2026-12-13,Headset,Áudio,Bruno Lima,Loja física,Norte,4,280.4,135.8,1121.6,578.4
+76,2026-12-14,Notebook,Informática,Carla Mendes,WhatsApp,Sudeste,4,3288.25,2024.1,13153.0,5056.6
+119,2026-12-14,Headset,Áudio,Carla Mendes,WhatsApp,Sul,1,301.53,128.78,301.53,172.75
+584,2026-12-14,Notebook,Informática,Ana Souza,E-commerce,Sul,5,3396.29,2046.32,16981.45,6749.85
+759,2026-12-14,Headset,Áudio,Diego Rocha,Loja física,Sudeste,2,271.93,123.66,543.86,296.54
+869,2026-12-14,Impressora,Informática,Ana Souza,Loja física,Nordeste,5,1290.12,782.44,6450.6,2538.4
+1142,2026-12-14,Caixa de som,Áudio,Bruno Lima,Marketplace,Sudeste,3,435.24,213.3,1305.72,665.82
+1353,2026-12-14,Impressora,Informática,Carla Mendes,Marketplace,Sul,1,1430.67,844.38,1430.67,586.29
+404,2026-12-15,Teclado mecânico,Informática,Ana Souza,E-commerce,Sul,4,349.27,180.21,1397.08,676.24
+509,2026-12-15,Suporte de notebook,Acessórios,Carla Mendes,Marketplace,Sudeste,3,94.46,34.13,283.38,180.99
+756,2026-12-15,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Sul,4,1055.76,656.59,4223.04,1596.68
+834,2026-12-15,Impressora,Informática,Ana Souza,WhatsApp,Norte,5,1350.13,799.76,6750.65,2751.85
+960,2026-12-15,Impressora,Informática,Elisa Prado,Marketplace,Nordeste,2,1290.64,790.55,2581.28,1000.18
+988,2026-12-15,Mesa de escritório,Móveis,Bruno Lima,E-commerce,Sudeste,1,876.06,445.04,876.06,431.02
+1133,2026-12-15,Notebook,Informática,Carla Mendes,WhatsApp,Norte,2,3350.4,2200.28,6700.8,2300.24
+1386,2026-12-15,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Sudeste,4,112.04,53.6,448.16,233.76
+1634,2026-12-15,Suporte de notebook,Acessórios,Diego Rocha,Loja física,Sul,3,95.27,33.46,285.81,185.43
+1661,2026-12-15,Caixa de som,Áudio,Elisa Prado,WhatsApp,Sudeste,4,402.73,203.59,1610.92,796.56
+1680,2026-12-15,Notebook,Informática,Elisa Prado,Marketplace,Norte,2,2956.39,2150.5,5912.78,1611.78
+373,2026-12-16,Cadeira gamer,Móveis,Diego Rocha,Marketplace,Sul,2,1227.08,668.9,2454.16,1116.36
+1031,2026-12-16,Headset,Áudio,Ana Souza,E-commerce,Sudeste,1,260.78,135.8,260.78,124.98
+1597,2026-12-16,Mouse sem fio,Informática,Ana Souza,Marketplace,Sul,4,112.77,56.93,451.08,223.36
+1641,2026-12-16,Impressora,Informática,Diego Rocha,E-commerce,Sudeste,3,1414.59,789.58,4243.77,1875.03
+245,2026-12-17,Impressora,Informática,Carla Mendes,WhatsApp,Norte,1,1181.68,837.6,1181.68,344.08
+531,2026-12-17,Notebook,Informática,Carla Mendes,E-commerce,Sudeste,1,3000.12,2030.84,3000.12,969.28
+633,2026-12-17,Impressora,Informática,Carla Mendes,WhatsApp,Nordeste,4,1383.89,835.8,5535.56,2192.36
+707,2026-12-17,Teclado mecânico,Informática,Diego Rocha,Loja física,Centro-Oeste,1,309.32,187.02,309.32,122.3
+896,2026-12-17,Mesa de escritório,Móveis,Diego Rocha,Marketplace,Nordeste,1,704.41,417.77,704.41,286.64
+1122,2026-12-17,Impressora,Informática,Diego Rocha,Marketplace,Centro-Oeste,5,1255.93,857.0,6279.65,1994.65
+1407,2026-12-17,Teclado mecânico,Informática,Elisa Prado,WhatsApp,Norte,5,388.65,176.27,1943.25,1061.9
+493,2026-12-18,Monitor 24pol,Informática,Elisa Prado,WhatsApp,Centro-Oeste,1,1031.74,570.63,1031.74,461.11
+505,2026-12-18,Suporte de notebook,Acessórios,Bruno Lima,Loja física,Sudeste,5,86.81,33.58,434.05,266.15
+597,2026-12-18,Notebook,Informática,Ana Souza,E-commerce,Norte,1,3482.99,2070.96,3482.99,1412.03
+603,2026-12-18,Mouse sem fio,Informática,Bruno Lima,Marketplace,Centro-Oeste,4,109.69,54.78,438.76,219.64
+635,2026-12-18,Suporte de notebook,Acessórios,Bruno Lima,Marketplace,Norte,2,86.8,36.23,173.6,101.14
+1051,2026-12-18,Mesa de escritório,Móveis,Ana Souza,Loja física,Sudeste,1,858.75,414.04,858.75,444.71
+268,2026-12-19,Headset,Áudio,Elisa Prado,Loja física,Centro-Oeste,2,274.48,133.69,548.96,281.58
+953,2026-12-19,Impressora,Informática,Diego Rocha,WhatsApp,Nordeste,1,1424.82,804.28,1424.82,620.54
+1054,2026-12-19,Mouse sem fio,Informática,Ana Souza,E-commerce,Sul,5,110.12,53.44,550.6,283.4
+1075,2026-12-19,Caixa de som,Áudio,Bruno Lima,WhatsApp,Nordeste,5,466.13,206.35,2330.65,1298.9
+1442,2026-12-19,Teclado mecânico,Informática,Ana Souza,E-commerce,Centro-Oeste,5,364.61,183.91,1823.05,903.5
+1764,2026-12-19,Impressora,Informática,Ana Souza,E-commerce,Norte,1,1342.49,793.08,1342.49,549.41
+19,2026-12-20,Mouse sem fio,Informática,Diego Rocha,E-commerce,Nordeste,1,107.63,53.39,107.63,54.24
+306,2026-12-20,Headset,Áudio,Diego Rocha,WhatsApp,Nordeste,2,265.29,124.67,530.58,281.24
+322,2026-12-20,Teclado mecânico,Informática,Bruno Lima,E-commerce,Sul,5,360.63,173.55,1803.15,935.4
+344,2026-12-20,Monitor 24pol,Informática,Bruno Lima,Marketplace,Sul,5,853.3,570.1,4266.5,1416.0
+659,2026-12-20,Monitor 24pol,Informática,Carla Mendes,Loja física,Nordeste,2,881.19,566.07,1762.38,630.24
+1116,2026-12-20,Mouse sem fio,Informática,Ana Souza,Loja física,Sul,1,132.7,54.71,132.7,77.99
+1309,2026-12-20,Mouse sem fio,Informática,Carla Mendes,WhatsApp,Sul,5,116.95,53.69,584.75,316.3
+1367,2026-12-20,Monitor 24pol,Informática,Bruno Lima,Loja física,Sul,1,913.83,588.69,913.83,325.14
+1482,2026-12-20,Monitor 24pol,Informática,Elisa Prado,Marketplace,Norte,3,1017.78,582.5,3053.34,1305.84
+1491,2026-12-20,Impressora,Informática,Elisa Prado,E-commerce,Sul,4,1416.05,795.09,5664.2,2483.84
+1754,2026-12-20,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Norte,2,940.26,592.71,1880.52,695.1
+3,2026-12-21,Mouse sem fio,Informática,Diego Rocha,Loja física,Sul,5,132.89,55.42,664.45,387.35
+40,2026-12-21,Teclado mecânico,Informática,Diego Rocha,E-commerce,Sudeste,3,320.01,186.89,960.03,399.36
+187,2026-12-21,Monitor 24pol,Informática,Bruno Lima,E-commerce,Sul,3,893.01,556.89,2679.03,1008.36
+460,2026-12-21,Impressora,Informática,Diego Rocha,WhatsApp,Nordeste,1,1395.13,834.47,1395.13,560.66
+470,2026-12-21,Teclado mecânico,Informática,Carla Mendes,WhatsApp,Centro-Oeste,1,373.07,178.1,373.07,194.97
+906,2026-12-21,Monitor 24pol,Informática,Diego Rocha,Loja física,Nordeste,2,860.55,563.93,1721.1,593.24
+1546,2026-12-21,Headset,Áudio,Ana Souza,Marketplace,Centro-Oeste,3,265.56,128.77,796.68,410.37
+1773,2026-12-21,Headset,Áudio,Bruno Lima,Loja física,Norte,2,271.94,132.44,543.88,279.0
+30,2026-12-22,Suporte de notebook,Acessórios,Ana Souza,Loja física,Sudeste,3,82.57,35.17,247.71,142.2
+117,2026-12-22,Headset,Áudio,Elisa Prado,Marketplace,Centro-Oeste,3,274.48,124.17,823.44,450.93
+209,2026-12-22,Notebook,Informática,Elisa Prado,E-commerce,Centro-Oeste,5,2877.19,2060.32,14385.95,4084.35
+254,2026-12-22,Monitor 24pol,Informática,Ana Souza,Marketplace,Centro-Oeste,1,919.09,581.79,919.09,337.3
+439,2026-12-22,Monitor 24pol,Informática,Ana Souza,WhatsApp,Sudeste,3,997.56,554.88,2992.68,1328.04
+445,2026-12-22,Suporte de notebook,Acessórios,Carla Mendes,WhatsApp,Centro-Oeste,1,87.67,35.99,87.67,51.68
+646,2026-12-22,Impressora,Informática,Carla Mendes,Marketplace,Sul,2,1256.43,828.59,2512.86,855.68
+789,2026-12-22,Cadeira gamer,Móveis,Diego Rocha,Loja física,Sudeste,4,1180.88,652.62,4723.52,2113.04
+836,2026-12-22,Notebook,Informática,Carla Mendes,Loja física,Centro-Oeste,5,3023.08,2097.21,15115.4,4629.35
+884,2026-12-22,Headset,Áudio,Elisa Prado,Marketplace,Sudeste,5,276.68,130.82,1383.4,729.3
+1069,2026-12-22,Impressora,Informática,Elisa Prado,Loja física,Sudeste,2,1379.11,837.33,2758.22,1083.56
+1199,2026-12-22,Mesa de escritório,Móveis,Bruno Lima,E-commerce,Norte,4,746.14,409.72,2984.56,1345.68
+1212,2026-12-22,Impressora,Informática,Ana Souza,Marketplace,Norte,1,1242.13,849.71,1242.13,392.42
+1235,2026-12-22,Cadeira gamer,Móveis,Diego Rocha,WhatsApp,Centro-Oeste,1,1124.56,643.95,1124.56,480.61
+1411,2026-12-22,Headset,Áudio,Ana Souza,Marketplace,Norte,2,293.5,126.8,587.0,333.4
+1533,2026-12-22,Monitor 24pol,Informática,Carla Mendes,Marketplace,Centro-Oeste,3,893.86,570.17,2681.58,971.07
+395,2026-12-23,Cadeira gamer,Móveis,Bruno Lima,E-commerce,Sudeste,1,1086.62,648.59,1086.62,438.03
+545,2026-12-23,Cadeira gamer,Móveis,Ana Souza,Loja física,Nordeste,4,993.04,645.81,3972.16,1388.92
+944,2026-12-23,Impressora,Informática,Ana Souza,Marketplace,Sul,2,1384.1,823.17,2768.2,1121.86
+1160,2026-12-23,Teclado mecânico,Informática,Elisa Prado,Marketplace,Sudeste,1,372.04,172.21,372.04,199.83
+1254,2026-12-23,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sul,4,912.32,578.06,3649.28,1337.04
+1477,2026-12-23,Notebook,Informática,Elisa Prado,Marketplace,Sul,4,3425.53,2019.51,13702.12,5624.08
+248,2026-12-24,Mouse sem fio,Informática,Elisa Prado,WhatsApp,Norte,2,113.13,56.86,226.26,112.54
+916,2026-12-24,Monitor 24pol,Informática,Ana Souza,Loja física,Sudeste,5,849.21,589.63,4246.05,1297.9
+1269,2026-12-24,Impressora,Informática,Elisa Prado,WhatsApp,Sul,3,1416.27,794.13,4248.81,1866.42
+1419,2026-12-24,Monitor 24pol,Informática,Carla Mendes,Marketplace,Sul,4,1020.02,559.22,4080.08,1843.2
+1592,2026-12-24,Monitor 24pol,Informática,Diego Rocha,E-commerce,Norte,2,882.91,577.78,1765.82,610.26
+1632,2026-12-24,Suporte de notebook,Acessórios,Ana Souza,Loja física,Norte,2,82.45,33.63,164.9,97.64
+1735,2026-12-24,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Sudeste,3,763.61,431.1,2290.83,997.53
+463,2026-12-25,Cadeira gamer,Móveis,Carla Mendes,WhatsApp,Sul,3,1222.0,629.66,3666.0,1777.02
+555,2026-12-25,Mouse sem fio,Informática,Bruno Lima,E-commerce,Nordeste,3,129.66,55.78,388.98,221.64
+864,2026-12-25,Caixa de som,Áudio,Carla Mendes,Marketplace,Sudeste,3,415.4,217.32,1246.2,594.24
+1195,2026-12-25,Mouse sem fio,Informática,Diego Rocha,WhatsApp,Centro-Oeste,1,108.98,52.79,108.98,56.19
+1234,2026-12-25,Mesa de escritório,Móveis,Elisa Prado,Marketplace,Sudeste,4,757.37,422.62,3029.48,1339.0
+1335,2026-12-25,Mouse sem fio,Informática,Bruno Lima,Marketplace,Sudeste,3,109.6,54.38,328.8,165.66
+1504,2026-12-25,Teclado mecânico,Informática,Ana Souza,Loja física,Nordeste,5,337.61,185.82,1688.05,758.95
+186,2026-12-26,Suporte de notebook,Acessórios,Elisa Prado,Loja física,Sudeste,2,90.66,34.46,181.32,112.4
+298,2026-12-26,Impressora,Informática,Carla Mendes,Loja física,Sul,5,1380.64,794.81,6903.2,2929.15
+419,2026-12-26,Monitor 24pol,Informática,Carla Mendes,Marketplace,Nordeste,3,997.18,592.72,2991.54,1213.38
+488,2026-12-26,Headset,Áudio,Bruno Lima,Marketplace,Centro-Oeste,4,298.33,127.96,1193.32,681.48
+512,2026-12-26,Monitor 24pol,Informática,Carla Mendes,WhatsApp,Nordeste,1,957.3,557.08,957.3,400.22
+525,2026-12-26,Mouse sem fio,Informática,Ana Souza,E-commerce,Sul,2,113.82,54.34,227.64,118.96
+1170,2026-12-26,Mouse sem fio,Informática,Diego Rocha,Loja física,Centro-Oeste,5,111.77,54.24,558.85,287.65
+1172,2026-12-26,Impressora,Informática,Diego Rocha,E-commerce,Sul,4,1395.07,814.17,5580.28,2323.6
+1178,2026-12-26,Headset,Áudio,Elisa Prado,WhatsApp,Sul,2,297.74,125.12,595.48,345.24
+1321,2026-12-26,Teclado mecânico,Informática,Ana Souza,Loja física,Norte,1,355.9,176.43,355.9,179.47
+1588,2026-12-26,Cadeira gamer,Móveis,Elisa Prado,Marketplace,Sul,5,976.76,620.65,4883.8,1780.55
+103,2026-12-27,Cadeira gamer,Móveis,Ana Souza,Marketplace,Sul,4,1003.03,649.78,4012.12,1413.0
+125,2026-12-27,Notebook,Informática,Diego Rocha,WhatsApp,Norte,1,3328.94,2063.08,3328.94,1265.86
+917,2026-12-27,Headset,Áudio,Ana Souza,WhatsApp,Sul,4,296.54,128.13,1186.16,673.64
+1021,2026-12-27,Caixa de som,Áudio,Carla Mendes,Marketplace,Norte,4,372.07,202.22,1488.28,679.4
+1326,2026-12-27,Caixa de som,Áudio,Carla Mendes,Loja física,Norte,1,463.54,219.9,463.54,243.64
+1402,2026-12-27,Mesa de escritório,Móveis,Elisa Prado,E-commerce,Sul,3,760.05,442.94,2280.15,951.33
+337,2026-12-28,Mouse sem fio,Informática,Carla Mendes,Loja física,Nordeste,3,110.44,56.35,331.32,162.27
+369,2026-12-28,Teclado mecânico,Informática,Bruno Lima,WhatsApp,Centro-Oeste,2,352.39,177.31,704.78,350.16
+598,2026-12-28,Notebook,Informática,Elisa Prado,E-commerce,Sul,2,3208.29,2190.85,6416.58,2034.88
+680,2026-12-28,Impressora,Informática,Carla Mendes,WhatsApp,Sudeste,3,1394.98,797.8,4184.94,1791.54
+683,2026-12-28,Notebook,Informática,Ana Souza,WhatsApp,Centro-Oeste,2,3070.59,2173.85,6141.18,1793.48
+750,2026-12-28,Cadeira gamer,Móveis,Elisa Prado,E-commerce,Norte,5,1179.62,626.27,5898.1,2766.75
+1002,2026-12-28,Mesa de escritório,Móveis,Bruno Lima,Loja física,Sul,1,842.26,434.34,842.26,407.92
+1074,2026-12-28,Impressora,Informática,Carla Mendes,Loja física,Sudeste,1,1233.96,809.26,1233.96,424.7
+1077,2026-12-28,Notebook,Informática,Carla Mendes,WhatsApp,Sudeste,5,3567.42,2203.43,17837.1,6819.95
+1324,2026-12-28,Monitor 24pol,Informática,Elisa Prado,Loja física,Sul,3,959.75,597.66,2879.25,1086.27
+1488,2026-12-28,Mouse sem fio,Informática,Ana Souza,E-commerce,Norte,3,112.05,52.51,336.15,178.62
+1734,2026-12-28,Cadeira gamer,Móveis,Ana Souza,Marketplace,Norte,4,1112.32,663.08,4449.28,1796.96
